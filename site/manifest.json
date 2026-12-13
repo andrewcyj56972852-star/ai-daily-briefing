@@ -1,0 +1,17 @@
+{
+  "name": "AI 世界趋势观测 · 每日早报",
+  "short_name": "AI早报",
+  "description": "每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090d1a",
+  "theme_color": "#090d1a",
+  "icons": [
+    {
+      "src": "./cover.png",
+      "sizes": "1400x1400",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

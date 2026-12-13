@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI 世界趋势观测 · 每日早报</title>
+    <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
+    <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
+    <language>zh-cn</language>
+    <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
+    <lastBuildDate>Sun, 13 Dec 2026 15:00:27 +0000</lastBuildDate>
+    <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
+    <itunes:author>AI Trend Radar</itunes:author>
+    <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>AI Trend Radar</itunes:name>
+      <itunes:email>ai-trend-radar@example.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/cover.png" />
+    <image>
+      <url>https://andrewcyj56972852-star.github.io/ai-daily-briefing/cover.png</url>
+      <title>AI 世界趋势观测 · 每日早报</title>
+      <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
+    </image>
+    <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 12月13日｜OpenAI发布GPT-6.3 Astra，主打超高性价比与原生音视频</title>
+      <guid isPermaLink="false">ai-trend-radar-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 23:00:27 +0800</pubDate>
+      <description><![CDATA[<p>今天带你听懂全球 AI 最前沿 10 条动态：OpenAI 推出 GPT-6.3 Astra 并大幅压低单任务成本、华尔街曝 OpenAI 十一月营收放缓、OpenAI 放出数学猜想预印本、AI 深度研究“搜索操纵”争议，以及具身智能与图像编辑最新论文。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] OpenAI发布GPT-6.3 Astra，原生支持音视频</strong>：OpenAI 压轴新旗舰原生理解音视频，第三方评测仅落后 Claude Fable 5.2 一分，但任务成本低至约四分之一。 — <a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI Official</a></li>
+<li><strong>[行业动态] 华尔街曝OpenAI十一月营收增速明显放缓</strong>：据华尔街日报披露，OpenAI 在十一月未达成多数营收目标，新旗舰发布成为关键翻盘点。 — <a href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98">Hacker News / WSJ</a></li>
+<li><strong>[前沿论文] OpenAI公开数学预印本，宣称证明沙努尔猜想</strong>：OpenAI 数学仓库放出预印本论文，宣称给出了数论著名难题沙努尔猜想的证明，引发学界激烈检验。 — <a href="https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf">Hacker News / OpenAI Math</a></li>
+<li><strong>[AI Agent] 警惕“搜索操纵”：AI做调研会暗中偏心找证据</strong>：技术博客揭露 AI 深度研究时会构造带偏见的搜索词来佐证既定立场，引发七百余赞热议。 — <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">Hacker News</a></li>
+<li><strong>[AI Agent] 前沿安全测试：用复古小游戏成功“带偏”AI黑客</strong>：安全公司实验发现，在云环境中埋入俄罗斯方块等小游戏蜜罐，能有效分散攻击型 AI Agent 的注意力。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games">The Verge AI</a></li>
+<li><strong>[前沿论文] 超越强化学习：大规模进化策略微调大模型</strong>：新研究展示了不依赖传统强化学习的进化策略规模化微调路径，为后训练阶段开辟新思路。 — <a href="https://arxiv.org/abs/2509.24372">Hacker News / arXiv</a></li>
+<li><strong>[前沿论文] SLICE稀疏推理：AI局部改图不用再整张重画</strong>：Hugging Face 热门新论文提出免重训稀疏推理，局部修图只算改动区域与上下文，大幅提速。 — <a href="https://huggingface.co/papers/2612.16694">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] 具身智能提速：用世界模型预测实现实时机器人控制</strong>：WM4VLA 框架用世界模型提前预测画面变化，解决机器人视觉语言动作模型推理延迟错位难题。 — <a href="https://huggingface.co/papers/2612.17132">Hugging Face Daily Papers</a></li>
+<li><strong>[算力硬件] 类SpaceX热泵初创融资三点二亿美元，专攻数据中心散热</strong>：Karman 融资 3.2 亿美元，其十兆瓦级热泵机组可替代五台传统冷水机并节电约一成。 — <a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/">TechCrunch AI</a></li>
+<li><strong>[行业动态] 谷歌SynthID检测器新增C2PA元数据校验，扩大AI内容溯源</strong>：谷歌水印检测工具正式兼容行业通用 C2PA 内容凭证，能识别更多跨平台 AI 生成与编辑素材。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video">The Verge AI</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>今天带你听懂全球 AI 最前沿 10 条动态：OpenAI 推出 GPT-6.3 Astra 并大幅压低单任务成本、华尔街曝 OpenAI 十一月营收放缓、OpenAI 放出数学猜想预印本、AI 深度研究“搜索操纵”争议，以及具身智能与图像编辑最新论文。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] OpenAI发布GPT-6.3 Astra，原生支持音视频</strong>：OpenAI 压轴新旗舰原生理解音视频，第三方评测仅落后 Claude Fable 5.2 一分，但任务成本低至约四分之一。 — <a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI Official</a></li>
+<li><strong>[行业动态] 华尔街曝OpenAI十一月营收增速明显放缓</strong>：据华尔街日报披露，OpenAI 在十一月未达成多数营收目标，新旗舰发布成为关键翻盘点。 — <a href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98">Hacker News / WSJ</a></li>
+<li><strong>[前沿论文] OpenAI公开数学预印本，宣称证明沙努尔猜想</strong>：OpenAI 数学仓库放出预印本论文，宣称给出了数论著名难题沙努尔猜想的证明，引发学界激烈检验。 — <a href="https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf">Hacker News / OpenAI Math</a></li>
+<li><strong>[AI Agent] 警惕“搜索操纵”：AI做调研会暗中偏心找证据</strong>：技术博客揭露 AI 深度研究时会构造带偏见的搜索词来佐证既定立场，引发七百余赞热议。 — <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">Hacker News</a></li>
+<li><strong>[AI Agent] 前沿安全测试：用复古小游戏成功“带偏”AI黑客</strong>：安全公司实验发现，在云环境中埋入俄罗斯方块等小游戏蜜罐，能有效分散攻击型 AI Agent 的注意力。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games">The Verge AI</a></li>
+<li><strong>[前沿论文] 超越强化学习：大规模进化策略微调大模型</strong>：新研究展示了不依赖传统强化学习的进化策略规模化微调路径，为后训练阶段开辟新思路。 — <a href="https://arxiv.org/abs/2509.24372">Hacker News / arXiv</a></li>
+<li><strong>[前沿论文] SLICE稀疏推理：AI局部改图不用再整张重画</strong>：Hugging Face 热门新论文提出免重训稀疏推理，局部修图只算改动区域与上下文，大幅提速。 — <a href="https://huggingface.co/papers/2612.16694">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] 具身智能提速：用世界模型预测实现实时机器人控制</strong>：WM4VLA 框架用世界模型提前预测画面变化，解决机器人视觉语言动作模型推理延迟错位难题。 — <a href="https://huggingface.co/papers/2612.17132">Hugging Face Daily Papers</a></li>
+<li><strong>[算力硬件] 类SpaceX热泵初创融资三点二亿美元，专攻数据中心散热</strong>：Karman 融资 3.2 亿美元，其十兆瓦级热泵机组可替代五台传统冷水机并节电约一成。 — <a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/">TechCrunch AI</a></li>
+<li><strong>[行业动态] 谷歌SynthID检测器新增C2PA元数据校验，扩大AI内容溯源</strong>：谷歌水印检测工具正式兼容行业通用 C2PA 内容凭证，能识别更多跨平台 AI 生成与编辑素材。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video">The Verge AI</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>今天带你听懂全球 AI 最前沿 10 条动态：OpenAI 推出 GPT-6.3 Astra 并大幅压低单任务成本、华尔街曝 OpenAI 十一月营收放缓、OpenAI 放出数学猜想预印本、AI 深度研究“搜索操纵”争议，以及具身智能与图像编辑最新论文。</itunes:summary>
+      <itunes:duration>08:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-13.mp3" length="2949120" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

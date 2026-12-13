@@ -1,0 +1,93 @@
+name: Daily AI Briefing Podcast
+
+on:
+  schedule:
+    # 每天 UTC 23:00 = 北京时间 07:00 自动生成并发布当日早报
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+    inputs:
+      voice:
+        description: "可选：覆盖主播音色（如 zh-CN-YunxiNeural / zh-CN-XiaoxiaoNeural）"
+        required: false
+        default: ""
+      deploy_only:
+        description: "仅发布现有 site/ 到 GitHub Pages（跳过重新抓取和配音）"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  models: read
+
+concurrency:
+  group: "daily-ai-podcast"
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        if: ${{ !inputs.deploy_only }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        if: ${{ !inputs.deploy_only }}
+        run: pip install -r requirements.txt
+
+      - name: Generate daily AI Top 10 audio briefing
+        if: ${{ !inputs.deploy_only }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_MODEL: ${{ vars.GITHUB_MODEL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          TTS_VOICE: ${{ inputs.voice || vars.TTS_VOICE || 'zh-CN-YunxiNeural' }}
+          TTS_RATE: ${{ vars.TTS_RATE || '+5%' }}
+          SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
+        run: python -m src.run_daily
+
+      - name: Commit updated episodes and site data
+        if: ${{ !inputs.deploy_only }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ site/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: publish daily AI audio briefing $(TZ=Asia/Shanghai date +%Y-%m-%d)"
+            git push
+          else
+            echo "No changes to commit."
+          fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "./site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

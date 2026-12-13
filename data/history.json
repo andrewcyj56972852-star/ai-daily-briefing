@@ -1,0 +1,36 @@
+{
+  "urls": {
+    "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-13",
+    "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98": "2026-12-13",
+    "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf": "2026-12-13",
+    "https://danshapiro.com/blog/2026/12/search-smuggling": "2026-12-13",
+    "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": "2026-12-13",
+    "https://arxiv.org/abs/2509.24372": "2026-12-13",
+    "https://huggingface.co/papers/2612.16694": "2026-12-13",
+    "https://huggingface.co/papers/2612.17132": "2026-12-13",
+    "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers": "2026-12-13",
+    "https://theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": "2026-12-13"
+  },
+  "titles": {
+    "gpt 6 3 astra": "2026-12-13",
+    "openai发布gpt 6 3 astra 原生支持音视频": "2026-12-13",
+    "openai reportedly sees major revenue slowdown": "2026-12-13",
+    "华尔街曝openai十一月营收增速明显放缓": "2026-12-13",
+    "openai claims a proof of schanuel s conjecture pdf": "2026-12-13",
+    "openai公开数学预印本 宣称证明沙努尔猜想": "2026-12-13",
+    "search smuggling ai rigs its research to prove its point": "2026-12-13",
+    "警惕 搜索操纵 ai做调研会暗中偏心找证据": "2026-12-13",
+    "researchers derailed ai cyberattacks with video games": "2026-12-13",
+    "前沿安全测试 用复古小游戏成功 带偏 ai黑客": "2026-12-13",
+    "evolution strategies at scale llm fine tuning beyond reinforcement learning": "2026-12-13",
+    "超越强化学习 大规模进化策略微调大模型": "2026-12-13",
+    "edit what matters context aware sparse inference for visual editing": "2026-12-13",
+    "slice稀疏推理 ai局部改图不用再整张重画": "2026-12-13",
+    "real time vlas with world model foresight": "2026-12-13",
+    "具身智能提速 用世界模型预测实现实时机器人控制": "2026-12-13",
+    "spacex inspired heat pump startup raises 320m to cool data centers": "2026-12-13",
+    "类spacex热泵初创融资三点二亿美元 专攻数据中心散热": "2026-12-13",
+    "google s synthid detector is checking for c2pa metadata now": "2026-12-13",
+    "谷歌synthid检测器新增c2pa元数据校验 扩大ai内容溯源": "2026-12-13"
+  }
+}
