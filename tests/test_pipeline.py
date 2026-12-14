@@ -337,6 +337,7 @@ class TestFeedXml(unittest.TestCase):
             enc = it.find("enclosure")
             self.assertIsNotNone(enc, "缺少 enclosure")
             self.assertEqual(enc.get("type"), "audio/mpeg")
+            self.assertTrue(enc.get("url", "").startswith("https://"), f"enclosure 必须使用绝对 HTTPS 地址: {enc.get('url')!r}")
             self.assertTrue(enc.get("url", "").endswith(".mp3"))
             self.assertTrue(int(enc.get("length", "0")) >= 0)
             dur = it.find(f"{{{ITUNES_NS}}}duration")
@@ -365,6 +366,22 @@ class TestFeedXml(unittest.TestCase):
                 contextlib.redirect_stdout(io.StringIO()):
             out = build_site.build_rss_feed([ep], base_url="https://example.github.io/demo")
             self.assertEqual(out.parent, Path(tmp))
+            self._assert_podcast_feed(out.read_text(encoding="utf-8"))
+
+    def test_empty_base_url_falls_back_to_absolute_https(self):
+        ep = {
+            "date": "2026-12-14",
+            "title": "空 SITE_BASE_URL 回退测试",
+            "summary": "验证 GitHub Actions 未设 vars.SITE_BASE_URL 导出空串时仍生成绝对 HTTPS 链接",
+            "published_at": "2026-12-14T06:30:00+08:00",
+            "audio_file": "episodes/2026-12-14.mp3",
+            "audio_bytes": 123456,
+            "duration_sec": 512,
+            "items": [_make_item(1)],
+        }
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(build_site, "SITE_DIR", Path(tmp)), \
+                contextlib.redirect_stdout(io.StringIO()):
+            out = build_site.build_rss_feed([ep], base_url="")
             self._assert_podcast_feed(out.read_text(encoding="utf-8"))
 
 

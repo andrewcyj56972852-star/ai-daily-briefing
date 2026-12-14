@@ -92,7 +92,7 @@ def main() -> None:
     ensure_podcast_cover()
 
     if args.rebuild_site_only:
-        rebuild_all_site_files(base_url=os.getenv("SITE_BASE_URL", SITE_BASE_URL))
+        rebuild_all_site_files(base_url=os.getenv("SITE_BASE_URL", "").strip() or SITE_BASE_URL)
         print("[done] 仅重建站点与 RSS 完成。")
         return
 
@@ -135,7 +135,7 @@ def main() -> None:
 
     upsert_episode(episode_record)
     save_history(episode_data["items"], date_str=date_str)
-    rebuild_all_site_files(base_url=os.getenv("SITE_BASE_URL", SITE_BASE_URL))
+    rebuild_all_site_files(base_url=os.getenv("SITE_BASE_URL", "").strip() or SITE_BASE_URL)
 
     print("========== 本期早报全部生成完毕！ ==========")
     print(f"音频文件: {mp3_path}")

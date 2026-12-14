@@ -100,7 +100,7 @@ def _render_show_notes_html(ep: dict[str, Any]) -> str:
 
 def build_rss_feed(episodes: list[dict[str, Any]], base_url: str = SITE_BASE_URL) -> Path:
     """生成符合 Apple Podcasts 规范的 site/feed.xml。"""
-    base = base_url.rstrip("/")
+    base = (base_url or "").strip().rstrip("/") or SITE_BASE_URL.rstrip("/")
     feed_url = f"{base}/feed.xml"
     cover_url = f"{base}/cover.png"
     build_date = format_datetime(datetime.now(timezone.utc))
@@ -199,7 +199,7 @@ def build_manifest(base_url: str = SITE_BASE_URL) -> Path:
 
 def build_web_player(episodes: list[dict[str, Any]], base_url: str = SITE_BASE_URL) -> Path:
     """生成手机端优先的静态 H5 播客播放器（支持锁屏播放、倍速、Apple 播客一键订阅）。"""
-    base = base_url.rstrip("/")
+    base = (base_url or "").strip().rstrip("/") or SITE_BASE_URL.rstrip("/")
     rss_url = f"{base}/feed.xml"
     apple_podcast_scheme = rss_url.replace("https://", "podcast://").replace("http://", "podcast://")
 
@@ -608,7 +608,8 @@ def build_web_player(episodes: list[dict[str, Any]], base_url: str = SITE_BASE_U
 
 
 def rebuild_all_site_files(base_url: str = SITE_BASE_URL) -> None:
+    resolved_base = (base_url or "").strip().rstrip("/") or SITE_BASE_URL.rstrip("/")
     episodes = load_episodes()
-    build_manifest(base_url=base_url)
-    build_rss_feed(episodes, base_url=base_url)
-    build_web_player(episodes, base_url=base_url)
+    build_manifest(base_url=resolved_base)
+    build_rss_feed(episodes, base_url=resolved_base)
+    build_web_player(episodes, base_url=resolved_base)
