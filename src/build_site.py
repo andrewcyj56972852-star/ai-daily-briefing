@@ -197,6 +197,357 @@ def build_manifest(base_url: str = SITE_BASE_URL) -> Path:
     return out
 
 
+
+# ---------------------------------------------------------------------------
+# 「分享海报」：纯前端 Canvas 渲染（普通字符串，非 f-string，避免花括号转义）
+# 所有图片均为同源相对路径 ./cover.png、./qr.png，避免 Canvas 跨域污染。
+# ---------------------------------------------------------------------------
+
+SHARE_POSTER_CSS = """
+    .btn-pill.share {
+      background: linear-gradient(135deg, #f59e0b, #ef4444);
+      border-color: transparent; color: #fff;
+    }
+    .poster-mask {
+      position: fixed; inset: 0; z-index: 120; display: none;
+      background: rgba(2, 6, 23, 0.82); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+      align-items: center; justify-content: center;
+      padding: calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));
+    }
+    .poster-mask.show { display: flex; }
+    .poster-panel {
+      width: 100%; max-width: 420px; max-height: 100%;
+      display: flex; flex-direction: column; gap: 12px;
+      background: #0f172a; border: 1px solid var(--border); border-radius: 20px;
+      padding: 14px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+    .poster-scroll { overflow-y: auto; -webkit-overflow-scrolling: touch; border-radius: 14px; flex: 1; min-height: 0; }
+    .poster-scroll img { display: block; width: 100%; height: auto; border-radius: 14px; -webkit-touch-callout: default; user-select: auto; }
+    .poster-loading { text-align: center; color: var(--muted); font-size: 13px; padding: 60px 0; }
+    .poster-tip { margin: 0; text-align: center; font-size: 12.5px; color: #fbbf24; line-height: 1.5; }
+    .poster-actions { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+    .poster-actions .btn-pill { font-size: 13px; padding: 9px 16px; }
+"""
+
+SHARE_POSTER_HTML = """
+  <div class="poster-mask" id="posterMask" role="dialog" aria-modal="true" aria-label="分享海报">
+    <div class="poster-panel">
+      <div class="poster-scroll">
+        <div class="poster-loading" id="posterLoading">海报生成中...</div>
+        <img id="posterImg" alt="AI 早报分享海报" style="display:none" />
+      </div>
+      <p class="poster-tip">长按上方海报图片即可保存到相册，或直接发朋友圈</p>
+      <div class="poster-actions">
+        <a class="btn-pill primary" id="posterSaveBtn" href="#" download="AI早报分享海报.png">保存图片</a>
+        <button class="btn-pill" id="posterShareBtn" type="button" style="display:none">系统分享</button>
+        <button class="btn-pill" id="posterCloseBtn" type="button">关闭</button>
+      </div>
+    </div>
+  </div>
+"""
+
+SHARE_POSTER_JS = r"""
+    // ================= 分享海报（Canvas 750 宽，高度自适应） =================
+    const POSTER_W = 750;
+    const POSTER_PAD = 48;
+    const POSTER_FONT = '-apple-system, "PingFang SC", "Microsoft YaHei", sans-serif';
+    let posterBlob = null;
+
+    function loadPosterImage(src) {
+      return new Promise(resolve => {
+        const img = new Image();
+        img.onload = () => resolve(img);
+        img.onerror = () => resolve(null);
+        img.src = src;
+      });
+    }
+
+    function roundRectPath(ctx, x, y, w, h, r) {
+      const rr = Math.min(r, w / 2, h / 2);
+      ctx.beginPath();
+      ctx.moveTo(x + rr, y);
+      ctx.arcTo(x + w, y, x + w, y + h, rr);
+      ctx.arcTo(x + w, y + h, x, y + h, rr);
+      ctx.arcTo(x, y + h, x, y, rr);
+      ctx.arcTo(x, y, x + w, y, rr);
+      ctx.closePath();
+    }
+
+    function setFont(ctx, size, weight) {
+      ctx.font = (weight || 'normal') + ' ' + size + 'px ' + POSTER_FONT;
+    }
+
+    // 中英文混排折行：中文按字、英文/数字按整词，超长单词才逐字断开；超出 maxLines 时末行加省略号
+    function wrapLines(ctx, text, maxWidth, maxLines) {
+      const norm = String(text || '').replace(/\s+/g, ' ').trim();
+      const tokens = norm.match(/[A-Za-z0-9.\-_+#%&'/]+|\s|[\s\S]/gu) || [];
+      const lines = [];
+      let line = '';
+      const push = () => { if (line.trim()) lines.push(line.trim()); line = ''; };
+      for (const tok of tokens) {
+        if (ctx.measureText(line + tok).width <= maxWidth) { line += tok; continue; }
+        if (tok === ' ') { push(); continue; }
+        if (ctx.measureText(tok).width <= maxWidth) { push(); line = tok; continue; }
+        for (const ch of Array.from(tok)) {
+          if (ctx.measureText(line + ch).width > maxWidth && line) push();
+          line += ch;
+        }
+      }
+      push();
+      if (maxLines && lines.length > maxLines) {
+        const kept = lines.slice(0, maxLines);
+        let last = kept[maxLines - 1];
+        while (last && ctx.measureText(last + '…').width > maxWidth) last = Array.from(last).slice(0, -1).join('');
+        kept[maxLines - 1] = last + '…';
+        return kept;
+      }
+      return lines;
+    }
+
+    // 首行可用宽度与后续行不同（首行前面有分类标签）
+    function wrapLinesFirst(ctx, text, firstW, restW, maxLines) {
+      const first = wrapLines(ctx, text, firstW, 0);
+      if (!first.length) return [];
+      const head = first[0];
+      const rest = Array.from(String(text || '').replace(/\s+/g, ' ').trim()).slice(Array.from(head).length).join('').trim();
+      const tail = rest ? wrapLines(ctx, rest, restW, Math.max(1, (maxLines || 99) - 1)) : [];
+      return [head].concat(tail);
+    }
+
+    function fitFont(ctx, text, maxWidth, size, weight, minSize) {
+      let sz = size;
+      setFont(ctx, sz, weight);
+      while (sz > minSize && ctx.measureText(text).width > maxWidth) { sz -= 1; setFont(ctx, sz, weight); }
+      return sz;
+    }
+
+    function pillWidth(ctx, text, size) {
+      setFont(ctx, size, '600');
+      return ctx.measureText(text).width + size * 1.2;
+    }
+
+    function pill(ctx, text, x, y, size, bg, fg) {
+      setFont(ctx, size, '600');
+      const w = ctx.measureText(text).width + size * 1.2;
+      const h = size * 1.75;
+      ctx.fillStyle = bg;
+      roundRectPath(ctx, x, y, w, h, h / 2);
+      ctx.fill();
+      ctx.fillStyle = fg;
+      ctx.textBaseline = 'middle';
+      ctx.fillText(text, x + size * 0.6, y + h / 2 + 1);
+      ctx.textBaseline = 'alphabetic';
+      return w;
+    }
+
+    // 两遍布局：measure=true 只计算高度，measure=false 实际绘制
+    function layoutPoster(ctx, ep, H, imgs, measure) {
+      const W = POSTER_W, P = POSTER_PAD, inner = W - P * 2;
+      const items = (ep.items || []).slice(0, 5);
+
+      // 1. 顶部深空渐变头图区
+      const headerH = 268;
+      if (!measure) {
+        const bg = ctx.createLinearGradient(0, 0, 0, H);
+        bg.addColorStop(0, '#0b1226');
+        bg.addColorStop(1, '#0a0f1f');
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+
+        const hg = ctx.createLinearGradient(0, 0, W, headerH);
+        hg.addColorStop(0, '#0c1f4a');
+        hg.addColorStop(0.55, '#1e1b4b');
+        hg.addColorStop(1, '#312e81');
+        ctx.fillStyle = hg;
+        ctx.fillRect(0, 0, W, headerH);
+        // 装饰雷达波纹
+        ctx.strokeStyle = 'rgba(56, 189, 248, 0.16)';
+        ctx.lineWidth = 3;
+        [90, 150, 215, 285].forEach(r => { ctx.beginPath(); ctx.arc(W - 70, 60, r, 0, Math.PI * 2); ctx.stroke(); });
+
+        const coverSize = 156;
+        const cx = P, cy = 56;
+        ctx.save();
+        roundRectPath(ctx, cx, cy, coverSize, coverSize, 28);
+        ctx.clip();
+        if (imgs.cover) ctx.drawImage(imgs.cover, cx, cy, coverSize, coverSize);
+        else { ctx.fillStyle = '#1e293b'; ctx.fillRect(cx, cy, coverSize, coverSize); }
+        ctx.restore();
+
+        const tx = cx + coverSize + 30;
+        const tw = W - tx - P;
+        ctx.fillStyle = '#ffffff';
+        fitFont(ctx, PODCAST_NAME, tw, 36, 'bold', 24);
+        ctx.fillText(PODCAST_NAME, tx, cy + 42);
+        ctx.fillStyle = '#93c5fd';
+        const subText = '主播 ' + PODCAST_AUTHOR_NAME + ' · 每天 8 分钟听懂全球 AI';
+        fitFont(ctx, subText, tw, 23, 'normal', 16);
+        ctx.fillText(subText, tx, cy + 86);
+        let bx = tx;
+        const by = cy + coverSize - 40;
+        bx += pill(ctx, '📅 ' + (ep.date || ''), bx, by, 22, 'rgba(56, 189, 248, 0.22)', '#e0f2fe') + 12;
+        pill(ctx, '🎧 ' + fmt(ep.duration_sec || 0), bx, by, 22, 'rgba(129, 140, 248, 0.28)', '#e0e7ff');
+      }
+
+      // 2. 中部核心内容区
+      let y = headerH + 64;
+      setFont(ctx, 44, 'bold');
+      const titleLines = wrapLines(ctx, ep.title || '', inner, 3);
+      if (!measure) {
+        ctx.fillStyle = '#f8fafc';
+        titleLines.forEach((l, i) => ctx.fillText(l, P, y + i * 60));
+      }
+      y += (titleLines.length - 1) * 60 + 48;
+
+      setFont(ctx, 26, 'normal');
+      const sumLines = wrapLines(ctx, ep.summary || '', inner, 2);
+      if (!measure) {
+        ctx.fillStyle = '#cbd5e1';
+        sumLines.forEach((l, i) => ctx.fillText(l, P, y + i * 40));
+      }
+      y += sumLines.length * 40 + 6;
+
+      if (!measure) {
+        ctx.fillStyle = 'rgba(148, 163, 184, 0.22)';
+        ctx.fillRect(P, y, inner, 2);
+        ctx.fillStyle = '#38bdf8';
+        setFont(ctx, 26, 'bold');
+        ctx.fillText('今日精选热点 TOP ' + items.length, P, y + 50);
+      }
+      y += 74;
+
+      items.forEach((it, idx) => {
+        const rankSize = 40;
+        const textX = P + rankSize + 14;
+        const cat = it.category || 'AI 动态';
+        const catW = pillWidth(ctx, cat, 20);
+        const titleX = textX + catW + 12;
+        setFont(ctx, 29, 'bold');
+        const lines = wrapLinesFirst(ctx, it.title_zh || it.title_en || '', W - P - titleX, W - P - textX, 2);
+        if (!measure) {
+          const rg = ctx.createLinearGradient(P, y, P + rankSize, y + rankSize);
+          rg.addColorStop(0, '#38bdf8');
+          rg.addColorStop(1, '#818cf8');
+          ctx.fillStyle = rg;
+          roundRectPath(ctx, P, y, rankSize, rankSize, 12);
+          ctx.fill();
+          ctx.fillStyle = '#0b1226';
+          setFont(ctx, 22, 'bold');
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(String(it.rank || idx + 1), P + rankSize / 2, y + rankSize / 2 + 1);
+          ctx.textAlign = 'left';
+          ctx.textBaseline = 'alphabetic';
+          pill(ctx, cat, textX, y + 2, 20, 'rgba(56, 189, 248, 0.14)', '#7dd3fc');
+          ctx.fillStyle = '#f1f5f9';
+          setFont(ctx, 29, 'bold');
+          lines.forEach((l, i) => ctx.fillText(l, i === 0 ? titleX : textX, y + 31 + i * 42));
+        }
+        y += 31 + (lines.length - 1) * 42 + 34;
+      });
+
+      // 3. 底部二维码引导区（白底圆角卡片）
+      y += 10;
+      const cardH = 236;
+      const cardY = measure ? y : H - cardH - 44;
+      if (!measure) {
+        ctx.fillStyle = '#ffffff';
+        roundRectPath(ctx, P, cardY, inner, cardH, 26);
+        ctx.fill();
+        const qrSize = 190;
+        const qx = P + 22, qy = cardY + (cardH - qrSize) / 2;
+        if (imgs.qr) ctx.drawImage(imgs.qr, qx, qy, qrSize, qrSize);
+        const tx = qx + qrSize + 28;
+        const tw = P + inner - tx - 22;
+        ctx.fillStyle = '#0f172a';
+        setFont(ctx, 31, 'bold');
+        const l1 = wrapLines(ctx, '长按识别二维码', tw, 1);
+        ctx.fillText(l1[0], tx, cardY + 70);
+        ctx.fillStyle = '#1e293b';
+        setFont(ctx, 25, '600');
+        const n = (ep.items || []).length || 10;
+        const l2 = wrapLines(ctx, '立即收听完整 ' + n + ' 条语音早报', tw, 2);
+        l2.forEach((l, i) => ctx.fillText(l, tx, cardY + 114 + i * 34));
+        ctx.fillStyle = '#64748b';
+        setFont(ctx, 20, 'normal');
+        const l3 = wrapLines(ctx, '每天早上 7 点前自动更新 · 零广告纯干货', tw, 2);
+        l3.forEach((l, i) => ctx.fillText(l, tx, cardY + 122 + l2.length * 34 + i * 28));
+      }
+      return y + cardH + 44;
+    }
+
+    async function renderPoster(ep) {
+      const imgs = {
+        cover: await loadPosterImage('./cover.png'),
+        qr: await loadPosterImage('./qr.png'),
+      };
+      const canvas = document.createElement('canvas');
+      const ctx = canvas.getContext('2d');
+      const natural = layoutPoster(ctx, ep, 0, imgs, true);
+      const H = Math.max(1220, Math.ceil(natural));
+      canvas.width = POSTER_W;
+      canvas.height = H;
+      layoutPoster(ctx, ep, H, imgs, false);
+      return canvas;
+    }
+
+    async function openPoster() {
+      if (!EPISODES.length) { showToast('暂无节目可分享'); return; }
+      const ep = EPISODES[activeIdx];
+      const mask = document.getElementById('posterMask');
+      const img = document.getElementById('posterImg');
+      const loading = document.getElementById('posterLoading');
+      const saveBtn = document.getElementById('posterSaveBtn');
+      const shareBtn = document.getElementById('posterShareBtn');
+      img.style.display = 'none';
+      loading.style.display = 'block';
+      loading.textContent = '海报生成中...';
+      shareBtn.style.display = 'none';
+      posterBlob = null;
+      mask.classList.add('show');
+      try {
+        const canvas = await renderPoster(ep);
+        const dataUrl = canvas.toDataURL('image/png');
+        img.src = dataUrl;
+        img.style.display = 'block';
+        loading.style.display = 'none';
+        saveBtn.href = dataUrl;
+        saveBtn.setAttribute('download', (ep.date || 'today') + '_AI早报分享海报.png');
+        canvas.toBlob(blob => {
+          posterBlob = blob;
+          if (!blob || !navigator.canShare) return;
+          try {
+            const file = new File([blob], (ep.date || 'today') + '_AI早报.png', { type: 'image/png' });
+            if (navigator.canShare({ files: [file] })) shareBtn.style.display = 'inline-flex';
+          } catch (e) { /* 不支持文件分享时降级为下载 + 长按保存 */ }
+        }, 'image/png');
+      } catch (err) {
+        loading.textContent = '海报生成失败，请通过 https 链接打开页面后重试';
+      }
+    }
+
+    function closePoster() {
+      document.getElementById('posterMask').classList.remove('show');
+    }
+
+    document.getElementById('sharePosterBtn').addEventListener('click', openPoster);
+    document.getElementById('posterCloseBtn').addEventListener('click', closePoster);
+    document.getElementById('posterMask').addEventListener('click', e => {
+      if (e.target.id === 'posterMask') closePoster();
+    });
+    document.getElementById('posterShareBtn').addEventListener('click', async () => {
+      if (!posterBlob) return;
+      const ep = EPISODES[activeIdx] || {};
+      const file = new File([posterBlob], (ep.date || 'today') + '_AI早报.png', { type: 'image/png' });
+      try {
+        await navigator.share({ files: [file], title: ep.title || PODCAST_NAME });
+      } catch (e) {
+        showToast('已取消分享，可长按海报保存');
+      }
+    });
+"""
+
+
 def build_web_player(episodes: list[dict[str, Any]], base_url: str = SITE_BASE_URL) -> Path:
     """生成手机端优先的静态 H5 播客播放器（支持锁屏播放、倍速、Apple 播客一键订阅）。"""
     base = (base_url or "").strip().rstrip("/") or SITE_BASE_URL.rstrip("/")
@@ -206,13 +557,40 @@ def build_web_player(episodes: list[dict[str, Any]], base_url: str = SITE_BASE_U
     # 供前端 JS 直接读取的轻量数据（避免二次 fetch 在本地 file:// 打开时跨域失败）
     safe_json = json.dumps(episodes, ensure_ascii=False).replace("</", "<\\/")
 
+    # 社交分享卡片：使用最新一期标题与简介，图片/页面 URL 一律为绝对 HTTPS 地址
+    latest = episodes[0] if episodes else {}
+    share_title = html.escape((latest.get("title") or PODCAST_TITLE).strip(), quote=True)
+    share_desc = html.escape((latest.get("summary") or PODCAST_SUBTITLE).strip(), quote=True)
+    share_image = html.escape(f"{base}/cover-share.jpg", quote=True)
+    share_url = html.escape(f"{base}/", quote=True)
+    site_name = html.escape(PODCAST_TITLE, quote=True)
+
     page_html = f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>{html.escape(PODCAST_TITLE)}</title>
-  <meta name="description" content="{html.escape(PODCAST_SUBTITLE)}" />
+  <meta name="description" content="{share_desc}" />
+  <meta name="author" content="{html.escape(PODCAST_AUTHOR, quote=True)}" />
+  <link rel="icon" type="image/png" href="./cover.png" />
+  <link rel="shortcut icon" href="./cover.png" />
+  <!-- 社交分享卡片（微信 / 朋友圈 / Safari / iMessage / 飞书）：图片均为绝对 HTTPS 地址 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="{site_name}" />
+  <meta property="og:title" content="{share_title}" />
+  <meta property="og:description" content="{share_desc}" />
+  <meta property="og:url" content="{share_url}" />
+  <meta property="og:image" content="{share_image}" />
+  <meta property="og:image:width" content="400" />
+  <meta property="og:image:height" content="400" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{share_title}" />
+  <meta name="twitter:description" content="{share_desc}" />
+  <meta name="twitter:image" content="{share_image}" />
+  <meta itemprop="name" content="{share_title}" />
+  <meta itemprop="description" content="{share_desc}" />
+  <meta itemprop="image" content="{share_image}" />
   <meta name="theme-color" content="#090d1a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -382,9 +760,13 @@ def build_web_player(episodes: list[dict[str, Any]], base_url: str = SITE_BASE_U
       opacity: 0; pointer-events: none; transition: opacity .2s ease; z-index: 99;
     }}
     .toast.show {{ opacity: 1; }}
+{SHARE_POSTER_CSS}
   </style>
 </head>
 <body>
+  <!-- 微信内置浏览器分享缩略图：取页面首张图片，不能用 display:none，改为离屏透明 -->
+  <img id="wxShareThumb" src="{share_image}" alt="" aria-hidden="true" width="300" height="300"
+       style="position:fixed;left:-9999px;top:0;width:300px;height:300px;opacity:0;pointer-events:none;" />
   <div class="wrap">
     <header>
       <div class="brand">
@@ -397,6 +779,7 @@ def build_web_player(episodes: list[dict[str, Any]], base_url: str = SITE_BASE_U
       <div class="sub-actions">
         <a class="btn-pill primary" href="{html.escape(apple_podcast_scheme)}">Apple 播客订阅</a>
         <button class="btn-pill" id="copyRssBtn" type="button">复制 RSS</button>
+        <button class="btn-pill share" id="sharePosterBtn" type="button">分享海报</button>
       </div>
     </header>
 
@@ -449,10 +832,13 @@ def build_web_player(episodes: list[dict[str, Any]], base_url: str = SITE_BASE_U
   </div>
 
   <div class="toast" id="toast">已复制 RSS 链接</div>
+{SHARE_POSTER_HTML}
 
   <script>
     const EPISODES = {safe_json};
     const RSS_URL = {json.dumps(rss_url)};
+    const PODCAST_NAME = {json.dumps(PODCAST_TITLE, ensure_ascii=False)};
+    const PODCAST_AUTHOR_NAME = {json.dumps(PODCAST_AUTHOR, ensure_ascii=False)};
     const SPEEDS = [1.0, 1.25, 1.5, 1.75, 2.0, 0.8];
     let speedIdx = 0;
     let activeIdx = 0;
@@ -595,6 +981,7 @@ def build_web_player(episodes: list[dict[str, Any]], base_url: str = SITE_BASE_U
       }}
     }});
 
+{SHARE_POSTER_JS}
     renderEpisode(0, false);
   </script>
 </body>

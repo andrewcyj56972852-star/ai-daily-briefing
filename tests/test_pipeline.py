@@ -385,5 +385,128 @@ class TestFeedXml(unittest.TestCase):
             self._assert_podcast_feed(out.read_text(encoding="utf-8"))
 
 
+
+# ---------------------------------------------------------------------------
+# 5. 社交分享缩略图、二维码与分享海报
+# ---------------------------------------------------------------------------
+
+
+class TestShareAssets(unittest.TestCase):
+    SITE = ROOT / "site"
+
+    def test_committed_cover_share_jpg(self):
+        from PIL import Image
+
+        path = self.SITE / "cover-share.jpg"
+        self.assertTrue(path.exists(), "缺少 site/cover-share.jpg")
+        self.assertLess(path.stat().st_size, 60 * 1024)
+        with Image.open(path) as im:
+            self.assertEqual(im.size, (400, 400))
+            self.assertEqual(im.format, "JPEG")
+            self.assertEqual(im.mode, "RGB")
+
+    def test_committed_qr_png(self):
+        from PIL import Image
+
+        path = self.SITE / "qr.png"
+        self.assertTrue(path.exists(), "缺少 site/qr.png")
+        with Image.open(path) as im:
+            im.load()
+            self.assertGreaterEqual(im.size[0], 200)
+            self.assertGreaterEqual(im.size[1], 200)
+
+    def test_generate_share_assets_in_tempdir(self):
+        from PIL import Image
+
+        from src import generate_audio
+
+        with tempfile.TemporaryDirectory() as tmp, contextlib.redirect_stdout(io.StringIO()):
+            tmp_path = Path(tmp)
+            cover = tmp_path / "cover.png"
+            Image.new("RGB", (1400, 1400), (12, 20, 44)).save(cover)
+            share = generate_audio.ensure_share_thumbnail(cover, force=True)
+            qr = generate_audio.ensure_site_qr("https://example.github.io/demo/", tmp_path / "qr.png")
+            with Image.open(share) as im:
+                self.assertEqual(im.size, (400, 400))
+            self.assertLess(share.stat().st_size, 50 * 1024)
+            with Image.open(qr) as im:
+                self.assertGreaterEqual(min(im.size), 300)
+                self.assertLessEqual(max(im.size), 480)
+
+    def _assert_share_html(self, page: str, base: str):
+        import re
+
+        og = re.search(r'<meta property="og:image" content="([^"]+)"', page)
+        self.assertIsNotNone(og, "缺少 og:image")
+        self.assertEqual(og.group(1), f"{base}/cover-share.jpg")
+        self.assertTrue(og.group(1).startswith("https://"))
+        self.assertIn(f'<meta itemprop="image" content="{base}/cover-share.jpg" />', page)
+        self.assertIn(f'<meta name="twitter:image" content="{base}/cover-share.jpg" />', page)
+        self.assertIn('<meta property="og:image:width" content="400" />', page)
+        self.assertIn(f'<meta property="og:url" content="{base}/" />', page)
+        self.assertIn('<meta name="twitter:card" content="summary_large_image" />', page)
+        # 微信首图：离屏而非 display:none，且必须在 body 顶部
+        body_start = page.index("<body>")
+        wx = page.index('id="wxShareThumb"')
+        self.assertLess(wx - body_start, 200)
+        self.assertIn("position:fixed;left:-9999px;top:0;width:300px;height:300px;opacity:0;pointer-events:none;", page)
+        # 分享海报按钮与渲染逻辑（同源图片，避免 Canvas 污染）
+        self.assertIn('id="sharePosterBtn"', page)
+        self.assertIn("分享海报", page)
+        self.assertIn('id="posterMask"', page)
+        self.assertIn("长按上方海报图片即可保存到相册，或直接发朋友圈", page)
+        self.assertIn("function renderPoster", page)
+        self.assertIn("const POSTER_W = 750", page)
+        self.assertIn("loadPosterImage('./cover.png')", page)
+        self.assertIn("loadPosterImage('./qr.png')", page)
+        self.assertIn("toDataURL('image/png')", page)
+        self.assertIn("navigator.canShare", page)
+        self.assertIn("长按识别二维码", page)
+
+    def test_generated_index_has_share_meta_and_poster(self):
+        ep = {
+            "date": "2026-12-14",
+            "title": "AI早报 <测试> & \"引号\"",
+            "summary": "最新一期简介",
+            "published_at": "2026-12-14T06:30:00+08:00",
+            "audio_file": "episodes/2026-12-14.mp3",
+            "audio_bytes": 1,
+            "duration_sec": 467,
+            "items": [_make_item(i) for i in range(1, 11)],
+        }
+        base = "https://example.github.io/demo"
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(build_site, "SITE_DIR", Path(tmp)),                 contextlib.redirect_stdout(io.StringIO()):
+            out = build_site.build_web_player([ep], base_url=base + "/")
+            page = out.read_text(encoding="utf-8")
+        self._assert_share_html(page, base)
+        self.assertIn('<meta property="og:title" content="AI早报 &lt;测试&gt; &amp; &quot;引号&quot;" />', page)
+        self.assertIn('<meta property="og:description" content="最新一期简介" />', page)
+
+    def test_empty_base_and_no_episodes_still_absolute(self):
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(build_site, "SITE_DIR", Path(tmp)),                 contextlib.redirect_stdout(io.StringIO()):
+            page = build_site.build_web_player([], base_url="").read_text(encoding="utf-8")
+        base = build_site.SITE_BASE_URL.rstrip("/")
+        self.assertTrue(base.startswith("https://"))
+        self._assert_share_html(page, base)
+
+    def test_committed_index_html(self):
+        page = (self.SITE / "index.html").read_text(encoding="utf-8")
+        import re
+
+        og = re.search(r'<meta property="og:image" content="(https://[^"]+)/cover-share\.jpg"', page)
+        self.assertIsNotNone(og, "site/index.html 缺少绝对 HTTPS og:image")
+        self._assert_share_html(page, og.group(1))
+
+    def test_default_author(self):
+        from src import config
+
+        if not os.getenv("PODCAST_AUTHOR"):
+            self.assertEqual(config.PODCAST_AUTHOR, "Andrew777")
+        feed = (self.SITE / "feed.xml").read_text(encoding="utf-8")
+        self.assertIn("<itunes:author>Andrew777</itunes:author>", feed)
+        self.assertNotIn("AI Trend Radar", feed)
+        self.assertNotIn("AI Trend Radar", (self.SITE / "index.html").read_text(encoding="utf-8"))
+
+
 if __name__ == "__main__":
     unittest.main()

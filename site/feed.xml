@@ -9,14 +9,14 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Mon, 14 Dec 2026 12:31:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:40:22 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
-    <itunes:author>AI Trend Radar</itunes:author>
+    <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:owner>
-      <itunes:name>AI Trend Radar</itunes:name>
+      <itunes:name>Andrew777</itunes:name>
       <itunes:email>ai-trend-radar@example.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/cover.png" />

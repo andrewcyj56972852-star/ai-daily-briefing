@@ -130,6 +130,7 @@ def ensure_podcast_cover(cover_path: Path | None = None, force: bool = False) ->
     """生成 1400x1400 Apple Podcasts 合规极简科技风封面图。"""
     target = cover_path or (SITE_DIR / "cover.png")
     if target.exists() and not force:
+        ensure_share_thumbnail(target)
         return target
 
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -216,4 +217,63 @@ def ensure_podcast_cover(cover_path: Path | None = None, force: bool = False) ->
 
     img.save(target, format="PNG", optimize=True)
     print(f"[cover] 已生成播客封面图: {target} (1400x1400)")
+    ensure_share_thumbnail(target, force=True)
+    return target
+
+
+SHARE_THUMB_SIZE = 400
+SHARE_THUMB_MAX_BYTES = 50 * 1024
+
+
+def ensure_share_thumbnail(
+    cover_path: Path | None = None,
+    share_path: Path | None = None,
+    force: bool = False,
+) -> Path:
+    """由 1400x1400 封面生成 400x400 轻量社交分享缩略图 cover-share.jpg（目标 < 50KB）。
+
+    微信 / iMessage / 飞书等抓取 og:image 时对大图容易超时，因此单独输出小体积 JPEG。
+    """
+    cover = cover_path or (SITE_DIR / "cover.png")
+    target = share_path or (cover.parent / "cover-share.jpg")
+    if (
+        target.exists()
+        and not force
+        and target.stat().st_mtime >= cover.stat().st_mtime
+    ):
+        return target
+
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with Image.open(cover) as src:
+        thumb = src.convert("RGB").resize(
+            (SHARE_THUMB_SIZE, SHARE_THUMB_SIZE), Image.Resampling.LANCZOS
+        )
+    # 先按 quality=85 输出；若极端情况下超出体积上限，则逐步降低质量
+    for quality in (85, 80, 75, 70, 60):
+        thumb.save(target, format="JPEG", quality=quality, optimize=True, progressive=True)
+        if target.stat().st_size < SHARE_THUMB_MAX_BYTES:
+            break
+    print(
+        f"[cover] 已生成分享缩略图: {target} "
+        f"({SHARE_THUMB_SIZE}x{SHARE_THUMB_SIZE}, {target.stat().st_size} bytes)"
+    )
+    return target
+
+
+def ensure_site_qr(base_url: str, qr_path: Path | None = None) -> Path:
+    """用 segno 为站点首页生成高对比度二维码 site/qr.png（约 360px，含 quiet zone）。"""
+    import segno  # 延迟导入：仅建站时需要
+
+    url = f"{(base_url or '').strip().rstrip('/')}/"
+    target = qr_path or (SITE_DIR / "qr.png")
+    target.parent.mkdir(parents=True, exist_ok=True)
+
+    qr = segno.make(url, error="m", micro=False)
+    border = 4  # 标准 quiet zone：4 个模块
+    modules = qr.symbol_size(scale=1, border=border)[0]
+    scale = max(4, round(360 / modules))
+    qr.save(target, kind="png", scale=scale, border=border, dark="#0b1220", light="#ffffff")
+    with Image.open(target) as im:
+        w, h = im.size
+    print(f"[qr] 已生成站点二维码: {target} ({w}x{h}) -> {url}")
     return target

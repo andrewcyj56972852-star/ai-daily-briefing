@@ -20,7 +20,12 @@ from src.build_site import rebuild_all_site_files, upsert_episode
 from src.config import EPISODES_DIR, ROOT_DIR, SITE_BASE_URL, TTS_RATE, TTS_VOICE
 from src.curate_and_script import build_spoken_segments, curate_and_generate_script
 from src.fetch_news import collect_candidates, save_history
-from src.generate_audio import ensure_podcast_cover, synthesize_podcast_audio
+from src.generate_audio import (
+    ensure_podcast_cover,
+    ensure_share_thumbnail,
+    ensure_site_qr,
+    synthesize_podcast_audio,
+)
 
 BEIJING_TZ = timezone(timedelta(hours=8))
 
@@ -85,14 +90,19 @@ def main() -> None:
     parser.add_argument(
         "--rebuild-site-only",
         action="store_true",
-        help="仅根据 data/episodes.json 重新生成 site/feed.xml 与 site/index.html",
+        help="仅根据 data/episodes.json 重新生成 site/feed.xml、index.html、分享缩略图与二维码",
     )
     args = parser.parse_args()
 
-    ensure_podcast_cover()
+    site_base_url = os.getenv("SITE_BASE_URL", "").strip() or SITE_BASE_URL
+
+    # 封面（1400x1400）+ 社交分享缩略图（400x400 JPEG）+ 首页二维码（分享海报使用）
+    cover_path = ensure_podcast_cover()
+    ensure_share_thumbnail(cover_path)
+    ensure_site_qr(site_base_url)
 
     if args.rebuild_site_only:
-        rebuild_all_site_files(base_url=os.getenv("SITE_BASE_URL", "").strip() or SITE_BASE_URL)
+        rebuild_all_site_files(base_url=site_base_url)
         print("[done] 仅重建站点与 RSS 完成。")
         return
 
@@ -135,7 +145,7 @@ def main() -> None:
 
     upsert_episode(episode_record)
     save_history(episode_data["items"], date_str=date_str)
-    rebuild_all_site_files(base_url=os.getenv("SITE_BASE_URL", "").strip() or SITE_BASE_URL)
+    rebuild_all_site_files(base_url=site_base_url)
 
     print("========== 本期早报全部生成完毕！ ==========")
     print(f"音频文件: {mp3_path}")

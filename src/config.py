@@ -34,7 +34,7 @@ PODCAST_DESCRIPTION = (
     "OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为"
     "自然流畅的中文口播早报，每天早上准时更新。"
 )
-PODCAST_AUTHOR = os.getenv("PODCAST_AUTHOR", "AI Trend Radar")
+PODCAST_AUTHOR = os.getenv("PODCAST_AUTHOR", "Andrew777")
 PODCAST_EMAIL = os.getenv("PODCAST_EMAIL", "ai-trend-radar@example.com")
 PODCAST_LANGUAGE = "zh-cn"
 
