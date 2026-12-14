@@ -1000,3 +1000,10 @@ def rebuild_all_site_files(base_url: str = SITE_BASE_URL) -> None:
     build_manifest(base_url=resolved_base)
     build_rss_feed(episodes, base_url=resolved_base)
     build_web_player(episodes, base_url=resolved_base)
+    # 视频号成片取用页（独立模块）：仅当 data/videos.json 存在时重建，失败绝不影响播客
+    try:
+        from src.video_site import rebuild_video_site
+
+        rebuild_video_site(base_url=resolved_base)
+    except Exception as exc:  # noqa: BLE001
+        print(f"[site][warn] 视频号取用页重建失败（不影响播客）：{exc}")

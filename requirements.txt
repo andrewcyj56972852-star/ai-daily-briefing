@@ -4,3 +4,4 @@ edge-tts>=6.1.12
 mutagen>=1.47.0
 Pillow>=10.0.0
 segno>=1.6.1
+imageio-ffmpeg>=0.5.1

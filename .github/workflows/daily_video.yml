@@ -1,0 +1,144 @@
+name: Daily AI Video (WeChat Channels)
+
+# 完全独立于播客工作流：播客成功发布后自动接力生成视频号竖屏成片。
+# 成片 MP4 / 封面 / 文案托管在 GitHub Releases（tag: video-YYYY-MM-DD），仓库只提交轻量索引与取用页。
+on:
+  workflow_run:
+    workflows: ["Daily AI Briefing Podcast"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "可选：节目日期 YYYY-MM-DD（留空 = data/episodes.json 最新一期）"
+        required: false
+        default: ""
+      voice:
+        description: "可选：覆盖配音音色（如 zh-CN-YunxiNeural / zh-CN-XiaoxiaoNeural）"
+        required: false
+        default: ""
+      no_llm:
+        description: "跳过 LLM 浓缩，直接使用兜底精华版脚本"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "daily-ai-video"
+  cancel-in-progress: false
+
+jobs:
+  build-video:
+    # 仅在播客工作流成功时接力；手动触发总是运行
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout repository (latest default branch, includes today's podcast commit)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install system dependencies (ffmpeg + CJK fonts)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-cjk
+          ffmpeg -version | head -n 1
+          fc-list | grep -i "Noto Sans CJK" | head -n 3 || true
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate vertical video, covers and caption
+        id: gen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          TTS_VOICE: ${{ vars.TTS_VOICE || 'zh-CN-YunxiNeural' }}
+          VIDEO_TTS_VOICE: ${{ inputs.voice || vars.VIDEO_TTS_VOICE }}
+          VIDEO_TTS_RATE: ${{ vars.VIDEO_TTS_RATE || '+8%' }}
+          SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
+          # 通过环境变量传入（避免把输入直接拼接进 shell）
+          VIDEO_DATE: ${{ inputs.date }}
+          VIDEO_NO_LLM: ${{ inputs.no_llm && 'true' || 'false' }}
+          SKIP_FLAG: ${{ github.event_name == 'workflow_run' && '--skip-if-registered' || '' }}
+        run: python -m src.run_video --output-dir dist/video ${SKIP_FLAG}
+
+      - name: Upload assets to GitHub Release
+        if: ${{ steps.gen.outputs.skip != 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EP_DATE: ${{ steps.gen.outputs.date }}
+        run: |
+          set -euo pipefail
+          TAG="video-${EP_DATE}"
+          ls -la dist/video/release
+          if gh release view "${TAG}" >/dev/null 2>&1; then
+            gh release upload "${TAG}" dist/video/release/* --clobber
+          else
+            gh release create "${TAG}" dist/video/release/* \
+              --title "AI 世界趋势观测 · 视频号成片 ${EP_DATE}" \
+              --notes-file "dist/video/release/${EP_DATE}_caption.txt" \
+              --target "${GITHUB_SHA}"
+          fi
+
+      - name: Register release links, rebuild video.html and commit
+        if: ${{ steps.gen.outputs.skip != 'true' }}
+        env:
+          EP_DATE: ${{ steps.gen.outputs.date }}
+          SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
+          TARGET_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          python -m src.run_video --output-dir dist/video --date "${EP_DATE}" \
+            --register-release-url "https://github.com/${GITHUB_REPOSITORY}/releases/download/video-${EP_DATE}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/videos.json site/video.html site/video-covers site/index.html
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: publish WeChat Channels video ${EP_DATE}"
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash origin "${TARGET_BRANCH}" && git push origin "HEAD:${TARGET_BRANCH}" && exit 0
+            echo "Push attempt ${attempt} failed, retrying in 5s..."
+            sleep 5
+          done
+          echo "::error::Failed to push after 3 attempts"
+          exit 1
+
+      - name: Setup Pages
+        if: ${{ steps.gen.outputs.skip != 'true' }}
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        if: ${{ steps.gen.outputs.skip != 'true' }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "./site"
+
+      - name: Deploy to GitHub Pages
+        if: ${{ steps.gen.outputs.skip != 'true' }}
+        id: deployment
+        uses: actions/deploy-pages@v4

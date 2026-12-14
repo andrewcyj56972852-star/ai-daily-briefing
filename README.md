@@ -69,3 +69,17 @@ python -m src.run_daily
 ```powershell
 python -m unittest discover -s tests -v
 ```
+
+## 四、视频号每日竖屏短视频（独立流水线）
+
+与播客完全解耦：`.github/workflows/daily_video.yml` 在「Daily AI Briefing Podcast」成功后自动接力，
+读取 `data/episodes.json` 当期 Top 10，生成 1080×1920 竖屏成片（3 分 30 秒～4 分 30 秒）、3:4 / 9:16 封面与发布文案。
+
+- 成片与封面上传到 GitHub Releases（tag `video-YYYY-MM-DD`），仓库只提交 `data/videos.json`、`site/video.html` 与约 50KB 的封面缩略图；
+- 手机打开 `https://<owner>.github.io/<repo>/video.html` 即可下载 MP4、封面并一键复制视频号文案；
+- 手动触发：Actions → Daily AI Video (WeChat Channels) → Run workflow（可选 date / voice / no_llm）。
+
+```bash
+python -m src.run_video --date 2026-12-14            # 输出到 dist/video（已 .gitignore）
+python -m src.run_video --no-llm --covers-only       # 仅封面与文案，快速预览
+```

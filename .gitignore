@@ -5,3 +5,8 @@ __pycache__/
 venv/
 *.log
 tmp/
+
+# 视频号流水线：成片与临时素材不入库（成片托管在 GitHub Releases）
+dist/
+*.mp4
+!site/episodes/*.mp3
