@@ -9,7 +9,17 @@
     "https://huggingface.co/papers/2612.16694": "2026-12-13",
     "https://huggingface.co/papers/2612.17132": "2026-12-13",
     "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers": "2026-12-13",
-    "https://theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": "2026-12-13"
+    "https://theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": "2026-12-13",
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": "2026-12-14",
+    "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models": "2026-12-14",
+    "https://huggingface.co/papers/2612.16318": "2026-12-14",
+    "https://huggingface.co/papers/2612.09384": "2026-12-14",
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": "2026-12-14",
+    "https://sid.ai/research/llm-output-vs-human-text": "2026-12-14",
+    "https://huggingface.co/papers/2612.18769": "2026-12-14",
+    "https://air.security/blog-posts/ai-hulud": "2026-12-14",
+    "https://technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves": "2026-12-14",
+    "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content": "2026-12-14"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -31,6 +41,26 @@
     "spacex inspired heat pump startup raises 320m to cool data centers": "2026-12-13",
     "类spacex热泵初创融资三点二亿美元 专攻数据中心散热": "2026-12-13",
     "google s synthid detector is checking for c2pa metadata now": "2026-12-13",
-    "谷歌synthid检测器新增c2pa元数据校验 扩大ai内容溯源": "2026-12-13"
+    "谷歌synthid检测器新增c2pa元数据校验 扩大ai内容溯源": "2026-12-13",
+    "gpt 6 3 astra is a beast at video creation and 3d modeling": "2026-12-14",
+    "gpt 6 3 astra引爆3d建模与视频生成": "2026-12-14",
+    "ai agent cracks hdmi s hdcp 2 x encryption with keys from 303 monitors": "2026-12-14",
+    "ai智能体破译数百款显示器hdmi加密私钥": "2026-12-14",
+    "lingsante 3 1 flash pushing the frontier of medical intelligence": "2026-12-14",
+    "开源超大医疗模型lingsante问世": "2026-12-14",
+    "siliconcoder learning to code professionally across the semiconductor design flow": "2026-12-14",
+    "全流程半导体设计代码模型siliconcoder登场": "2026-12-14",
+    "easing power grid congestion": "2026-12-14",
+    "deepmind推出毫秒级电网智能调度系统": "2026-12-14",
+    "ai is writing the equivalent of the public internet every 15 days": "2026-12-14",
+    "全球ai文本仅需十五天即可重写公共互联网": "2026-12-14",
+    "rsi compass an extensible framework for evaluating autonomous research self improvement and recursive self improvement": "2026-12-14",
+    "首个ai自我研究与递归自进化评估框架发布": "2026-12-14",
+    "ai hulud a live malicious campaign targeting ai agents is spreading": "2026-12-14",
+    "针对ai代理的新型恶意蠕虫病毒蔓延": "2026-12-14",
+    "doctors are getting paid 500 an hour to create ai clones of themselves": "2026-12-14",
+    "药企高薪雇佣医生克隆ai数字分身": "2026-12-14",
+    "young viewers are losing interest in ai made content": "2026-12-14",
+    "年轻受众对纯ai生成内容加速产生审美疲劳": "2026-12-14"
   }
 }

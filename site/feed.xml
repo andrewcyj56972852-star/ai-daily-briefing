@@ -5,11 +5,11 @@
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>AI 世界趋势观测 · 每日早报</title>
-    <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
-    <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
+    <link>/</link>
+    <atom:link href="/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Sun, 13 Dec 2026 15:00:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:25:03 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>AI Trend Radar</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -19,13 +19,51 @@
       <itunes:name>AI Trend Radar</itunes:name>
       <itunes:email>ai-trend-radar@example.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/cover.png" />
+    <itunes:image href="/cover.png" />
     <image>
-      <url>https://andrewcyj56972852-star.github.io/ai-daily-briefing/cover.png</url>
+      <url>/cover.png</url>
       <title>AI 世界趋势观测 · 每日早报</title>
-      <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
+      <link>/</link>
     </image>
     <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 12月14日｜GPT-6.3引爆3D建模与电网智能调度突破</title>
+      <guid isPermaLink="false">ai-trend-radar-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 20:25:03 +0800</pubDate>
+      <description><![CDATA[<p>今日AI核心看点：OpenAI全新GPT-6.3 Astra展现震撼3D与视频能力；AI Agent成功攻破HDMI硬件加密；开源5600亿参数医疗大模型发布；DeepMind出手用算法化解算力引发的电网拥堵危机。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] GPT-6.3 Astra引爆3D建模与视频生成</strong>：OpenAI全新多模态模型展现工业级3D与视频创造力，颠覆设计管线。 — <a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">Simon Willison</a></li>
+<li><strong>[AI Agent] AI智能体破译数百款显示器HDMI加密私钥</strong>：自主AI代理利用漏洞逆向工程，成功瓦解长期坚固的高清内容保护协议。 — <a href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/">Hacker News</a></li>
+<li><strong>[开源生态] 开源超大医疗模型LingSante问世</strong>：总参数超五千亿的混合专家医疗大模型开源，主打多轮动态临床推理。 — <a href="https://huggingface.co/papers/2612.16318">Hugging Face Daily Papers</a></li>
+<li><strong>[AI Agent] 全流程半导体设计代码模型SiliconCoder登场</strong>：专为半导体工业打造的代码大模型，全面掌握芯片自动化设计与验证流程。 — <a href="https://huggingface.co/papers/2612.09384">Hugging Face Daily Papers</a></li>
+<li><strong>[算力硬件] DeepMind推出毫秒级电网智能调度系统</strong>：谷歌前沿AI算法在毫秒内化解电网拥堵，为超级算力中心扫清能源瓶颈。 — <a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/">Google DeepMind Blog</a></li>
+<li><strong>[行业动态] 全球AI文本仅需十五天即可重写公共互联网</strong>：最新测算表明AI内容产出速度惊人，合成数据已全面超越人类文本体量。 — <a href="https://www.sid.ai/research/llm-output-vs-human-text">Hacker News</a></li>
+<li><strong>[前沿论文] 首个AI自我研究与递归自进化评估框架发布</strong>：科研团队建立标准化基准，科学度量AI自主从事科研与自我迭代的真正能力。 — <a href="https://huggingface.co/papers/2612.18769">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 针对AI代理的新型恶意蠕虫病毒蔓延</strong>：名为AI Hulud的黑客攻击专项针对自主代理工作流，利用提示词渗透权限。 — <a href="https://www.air.security/blog-posts/ai-hulud">Hacker News</a></li>
+<li><strong>[行业动态] 药企高薪雇佣医生克隆AI数字分身</strong>：制药巨头转向购买医生数字孪生进行处方调研，颠覆传统医药咨询市场。 — <a href="https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/">MIT Tech Review AI</a></li>
+<li><strong>[行业动态] 年轻受众对纯AI生成内容加速产生审美疲劳</strong>：最新受众调研显示，粗制滥造的AI合成音视频在青少年群体中正迅速遇冷。 — <a href="https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/">Hacker News</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>今日AI核心看点：OpenAI全新GPT-6.3 Astra展现震撼3D与视频能力；AI Agent成功攻破HDMI硬件加密；开源5600亿参数医疗大模型发布；DeepMind出手用算法化解算力引发的电网拥堵危机。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] GPT-6.3 Astra引爆3D建模与视频生成</strong>：OpenAI全新多模态模型展现工业级3D与视频创造力，颠覆设计管线。 — <a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">Simon Willison</a></li>
+<li><strong>[AI Agent] AI智能体破译数百款显示器HDMI加密私钥</strong>：自主AI代理利用漏洞逆向工程，成功瓦解长期坚固的高清内容保护协议。 — <a href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/">Hacker News</a></li>
+<li><strong>[开源生态] 开源超大医疗模型LingSante问世</strong>：总参数超五千亿的混合专家医疗大模型开源，主打多轮动态临床推理。 — <a href="https://huggingface.co/papers/2612.16318">Hugging Face Daily Papers</a></li>
+<li><strong>[AI Agent] 全流程半导体设计代码模型SiliconCoder登场</strong>：专为半导体工业打造的代码大模型，全面掌握芯片自动化设计与验证流程。 — <a href="https://huggingface.co/papers/2612.09384">Hugging Face Daily Papers</a></li>
+<li><strong>[算力硬件] DeepMind推出毫秒级电网智能调度系统</strong>：谷歌前沿AI算法在毫秒内化解电网拥堵，为超级算力中心扫清能源瓶颈。 — <a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/">Google DeepMind Blog</a></li>
+<li><strong>[行业动态] 全球AI文本仅需十五天即可重写公共互联网</strong>：最新测算表明AI内容产出速度惊人，合成数据已全面超越人类文本体量。 — <a href="https://www.sid.ai/research/llm-output-vs-human-text">Hacker News</a></li>
+<li><strong>[前沿论文] 首个AI自我研究与递归自进化评估框架发布</strong>：科研团队建立标准化基准，科学度量AI自主从事科研与自我迭代的真正能力。 — <a href="https://huggingface.co/papers/2612.18769">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 针对AI代理的新型恶意蠕虫病毒蔓延</strong>：名为AI Hulud的黑客攻击专项针对自主代理工作流，利用提示词渗透权限。 — <a href="https://www.air.security/blog-posts/ai-hulud">Hacker News</a></li>
+<li><strong>[行业动态] 药企高薪雇佣医生克隆AI数字分身</strong>：制药巨头转向购买医生数字孪生进行处方调研，颠覆传统医药咨询市场。 — <a href="https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/">MIT Tech Review AI</a></li>
+<li><strong>[行业动态] 年轻受众对纯AI生成内容加速产生审美疲劳</strong>：最新受众调研显示，粗制滥造的AI合成音视频在青少年群体中正迅速遇冷。 — <a href="https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/">Hacker News</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>今日AI核心看点：OpenAI全新GPT-6.3 Astra展现震撼3D与视频能力；AI Agent成功攻破HDMI硬件加密；开源5600亿参数医疗大模型发布；DeepMind出手用算法化解算力引发的电网拥堵危机。</itunes:summary>
+      <itunes:duration>07:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="/episodes/2026-12-14.mp3" length="2803104" type="audio/mpeg" />
+    </item>
     <item>
       <title>AI早报 12月13日｜OpenAI发布GPT-6.3 Astra，主打超高性价比与原生音视频</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-13</guid>
@@ -62,7 +100,7 @@
       <itunes:duration>08:12</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
-      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-13.mp3" length="2949120" type="audio/mpeg" />
+      <enclosure url="/episodes/2026-12-13.mp3" length="2949120" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
