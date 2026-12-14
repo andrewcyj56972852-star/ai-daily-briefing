@@ -41,14 +41,26 @@ def load_dotenv(env_path: Path | None = None) -> None:
             os.environ[key] = val
 
 
+def _date_arg(value: str) -> str:
+    """校验 --date 参数为 YYYY-MM-DD；空字符串表示使用北京时间今天。"""
+    value = (value or "").strip()
+    if not value:
+        return datetime.now(BEIJING_TZ).strftime("%Y-%m-%d")
+    try:
+        return datetime.strptime(value, "%Y-%m-%d").strftime("%Y-%m-%d")
+    except ValueError:
+        raise argparse.ArgumentTypeError(f"日期格式应为 YYYY-MM-DD，收到: {value!r}") from None
+
+
 def main() -> None:
     load_dotenv()
 
     parser = argparse.ArgumentParser(description="AI 世界趋势观测 · 每日语音早报生成器")
     parser.add_argument(
         "--date",
-        default=datetime.now(BEIJING_TZ).strftime("%Y-%m-%d"),
-        help="节目日期（默认北京时间今天，格式 YYYY-MM-DD）",
+        type=_date_arg,
+        default=os.getenv("BRIEFING_DATE", ""),
+        help="节目日期（默认北京时间今天，格式 YYYY-MM-DD；也可用环境变量 BRIEFING_DATE 指定）",
     )
     parser.add_argument(
         "--voice",

@@ -50,6 +50,13 @@ MAX_EPISODES = int(os.getenv("MAX_EPISODES", "45"))
 # 抓取时间窗口（小时）：抓取近 48 小时，优先近 24 小时
 FETCH_LOOKBACK_HOURS = int(os.getenv("FETCH_LOOKBACK_HOURS", "48"))
 
+# 官方一手博客更新频率低（周末常停更），单独放宽时间窗口，避免周一抓到 0 条；
+# 由 data/history.json 跨天去重，保证不会重复播报。
+OFFICIAL_LOOKBACK_HOURS = int(os.getenv("OFFICIAL_LOOKBACK_HOURS", "72"))
+
+# Reddit 在 GitHub Actions 云端 runner 上固定返回 403，可通过 ENABLE_REDDIT=false 关闭
+ENABLE_REDDIT = os.getenv("ENABLE_REDDIT", "true").strip().lower() not in {"0", "false", "no", "off"}
+
 # 候选池保留数量（交给大模型精排 Top 10）
 CANDIDATE_POOL_SIZE = 32
 TOP_N = 10
@@ -60,6 +67,15 @@ HTTP_HEADERS = {
         "+https://github.com/ai-daily-briefing)"
     ),
     "Accept": "application/json, application/xml, application/rss+xml, text/xml;q=0.9, */*;q=0.8",
+}
+
+# 部分媒体（如 VentureBeat）对 Bot UA 返回 429，遇到 403/429 时用常规浏览器 UA 温和重试一次
+BROWSER_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+    ),
+    "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
 }
 
 # Hacker News AI 关键词过滤（不区分大小写）
@@ -76,30 +92,53 @@ AI_KEYWORDS = [
 
 # RSS / Atom 一手源与权威 AI 科技媒体
 # weight 越高，表示越接近一手官方或高密度信号源
+# ai_only=True 表示整站均为 AI 内容；False 表示需经过 AI_KEYWORDS 关键词过滤
+# lookback_hours：单独覆盖抓取窗口（官方博客默认 OFFICIAL_LOOKBACK_HOURS）
+# browser_ua=True：直接使用浏览器 UA（对 Bot UA 限流的站点）
+# 2026-12-14 实测：以下源均 HTTP 200 且最新条目在 4 天内（VentureBeat 对 Bot UA 返回 429，已启用 browser_ua）
 RSS_FEEDS = [
     {
         "name": "OpenAI Official",
         "url": "https://openai.com/news/rss.xml",
         "weight": 42,
         "ai_only": True,
+        "lookback_hours": OFFICIAL_LOOKBACK_HOURS,
+    },
+    {
+        "name": "Google DeepMind Blog",
+        "url": "https://deepmind.google/blog/rss.xml",
+        "weight": 41,
+        "ai_only": True,
+        "lookback_hours": OFFICIAL_LOOKBACK_HOURS,
     },
     {
         "name": "Google AI Blog",
         "url": "https://blog.google/technology/ai/rss/",
         "weight": 40,
         "ai_only": True,
+        "lookback_hours": OFFICIAL_LOOKBACK_HOURS,
     },
     {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/feed.xml",
         "weight": 38,
         "ai_only": True,
+        "lookback_hours": OFFICIAL_LOOKBACK_HOURS,
     },
     {
-        "name": "NVIDIA AI Blog",
-        "url": "https://blogs.nvidia.com/blog/category/deep-learning/feed/",
+        "name": "Google Research Blog",
+        "url": "https://research.google/blog/rss/",
+        "weight": 36,
+        "ai_only": False,
+        "lookback_hours": OFFICIAL_LOOKBACK_HOURS,
+    },
+    {
+        # 原 /blog/category/deep-learning/feed/ 自 2026-10 停更，改用官方主站 RSS + 关键词过滤
+        "name": "NVIDIA Blog",
+        "url": "https://blogs.nvidia.com/feed/",
         "weight": 34,
-        "ai_only": True,
+        "ai_only": False,
+        "lookback_hours": OFFICIAL_LOOKBACK_HOURS,
     },
     {
         "name": "Simon Willison",
@@ -126,10 +165,12 @@ RSS_FEEDS = [
         "ai_only": True,
     },
     {
+        # 原 /category/ai/feed/ 自 2026-08 停更；主站 RSS 活跃，配合关键词过滤
         "name": "VentureBeat AI",
-        "url": "https://venturebeat.com/category/ai/feed/",
+        "url": "https://venturebeat.com/feed/",
         "weight": 25,
-        "ai_only": True,
+        "ai_only": False,
+        "browser_ua": True,
     },
     {
         "name": "arXiv cs.AI",

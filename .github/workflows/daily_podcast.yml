@@ -2,10 +2,15 @@ name: Daily AI Briefing Podcast
 
 on:
   schedule:
-    # 每天 UTC 23:00 = 北京时间 07:00 自动生成并发布当日早报
-    - cron: "0 23 * * *"
+    # 每天 UTC 22:17 = 北京时间 06:17 启动（错开整点高峰，避免 GitHub Actions 排队延误），
+    # 确保 07:00 前发布到 Apple 播客与网页
+    - cron: "17 22 * * *"
   workflow_dispatch:
     inputs:
+      date:
+        description: "可选：节目日期 YYYY-MM-DD（留空 = 北京时间今天；用于补跑或重跑指定日期）"
+        required: false
+        default: ""
       voice:
         description: "可选：覆盖主播音色（如 zh-CN-YunxiNeural / zh-CN-XiaoxiaoNeural）"
         required: false
@@ -20,7 +25,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
-  models: read
+  # 注：GitHub Models（models.github.ai）已退役，不再需要 models: read 权限
 
 concurrency:
   group: "daily-ai-podcast"
@@ -53,8 +58,7 @@ jobs:
       - name: Generate daily AI Top 10 audio briefing
         if: ${{ !inputs.deploy_only }}
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_MODEL: ${{ vars.GITHUB_MODEL }}
+          # 大模型 Provider 按 Gemini -> OpenAI 兼容 -> Anthropic 顺序自动回退，配置任意一个或多个即可
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -65,20 +69,33 @@ jobs:
           TTS_VOICE: ${{ inputs.voice || vars.TTS_VOICE || 'zh-CN-YunxiNeural' }}
           TTS_RATE: ${{ vars.TTS_RATE || '+5%' }}
           SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
+          ENABLE_REDDIT: ${{ vars.ENABLE_REDDIT || 'true' }}
+          # 通过环境变量传入日期（避免直接拼接到 shell），空值 = 北京时间今天
+          BRIEFING_DATE: ${{ inputs.date }}
         run: python -m src.run_daily
 
       - name: Commit updated episodes and site data
         if: ${{ !inputs.deploy_only }}
+        env:
+          BRIEFING_DATE: ${{ inputs.date }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          EP_DATE="${BRIEFING_DATE:-$(TZ=Asia/Shanghai date +%Y-%m-%d)}"
           git add data/ site/
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: publish daily AI audio briefing $(TZ=Asia/Shanghai date +%Y-%m-%d)"
-            git push
-          else
+          if git diff --cached --quiet; then
             echo "No changes to commit."
+            exit 0
           fi
+          git commit -m "chore: publish daily AI audio briefing ${EP_DATE}"
+          # 推送前先 rebase 远端最新提交，防止并发提交导致 push 被拒
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            echo "Push attempt ${attempt} failed, retrying in 5s..."
+            sleep 5
+          done
+          echo "::error::Failed to push after 3 attempts"
+          exit 1
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

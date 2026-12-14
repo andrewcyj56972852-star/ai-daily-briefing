@@ -7,6 +7,7 @@ import html
 import json
 import math
 import re
+import time
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
@@ -19,12 +20,17 @@ import requests
 
 from src.config import (
     AI_KEYWORDS,
+    BROWSER_HEADERS,
     CANDIDATE_POOL_SIZE,
+    ENABLE_REDDIT,
     FETCH_LOOKBACK_HOURS,
     HISTORY_FILE,
     HTTP_HEADERS,
     RSS_FEEDS,
 )
+
+# 403/429 等常见限流状态：温和重试一次（换浏览器 UA）后放弃，不影响主流程
+SOFT_BLOCK_STATUS = {403, 429}
 
 TRACKING_PARAMS = {
     "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content",
@@ -191,11 +197,21 @@ def fetch_huggingface_papers() -> list[NewsItem]:
 def fetch_reddit_ai() -> list[NewsItem]:
     """抓取 Reddit r/LocalLLaMA 与 r/MachineLearning 当日热帖（容错可选源）。"""
     items: list[NewsItem] = []
+    if not ENABLE_REDDIT:
+        print("[fetch] Reddit 已通过 ENABLE_REDDIT=false 关闭，跳过")
+        return items
     headers = {"User-Agent": "python:ai-trend-radar:v1.0 (daily news digest)"}
     for sub in ("LocalLLaMA", "MachineLearning"):
         url = f"https://www.reddit.com/r/{sub}/top.json?t=day&limit=12"
         try:
             resp = requests.get(url, headers=headers, timeout=12)
+            if resp.status_code in SOFT_BLOCK_STATUS:
+                # 云端 runner IP 常被 Reddit 整体封禁，后续子版块同样会失败，直接跳过全部
+                print(
+                    f"[fetch][info] Reddit 返回 HTTP {resp.status_code}（云端 IP 常见限流/封禁），"
+                    "本次跳过 Reddit 信源"
+                )
+                break
             if resp.status_code != 200:
                 print(f"[fetch][warn] Reddit r/{sub} 返回 HTTP {resp.status_code}，已跳过")
                 continue
@@ -238,8 +254,32 @@ def fetch_reddit_ai() -> list[NewsItem]:
     return items
 
 
-def fetch_rss_feeds(cutoff: datetime) -> list[NewsItem]:
-    """抓取官方博客与主流 AI 科技媒体 RSS/Atom。"""
+def _get_feed(name: str, url: str, prefer_browser: bool = False) -> requests.Response | None:
+    """GET RSS；遇 403/429 时等待片刻并换浏览器 UA 温和重试一次，仍失败则返回 None。"""
+    header_chain = [BROWSER_HEADERS] if prefer_browser else [HTTP_HEADERS, BROWSER_HEADERS]
+    for attempt, headers in enumerate(header_chain):
+        resp = requests.get(url, headers=headers, timeout=15)
+        if resp.status_code == 200:
+            return resp
+        if resp.status_code in SOFT_BLOCK_STATUS and attempt + 1 < len(header_chain):
+            retry_after = resp.headers.get("Retry-After", "")
+            wait = min(5.0, float(retry_after)) if retry_after.isdigit() else 2.0
+            time.sleep(wait)
+            continue
+        if resp.status_code in SOFT_BLOCK_STATUS:
+            print(f"[fetch][info] {name} 返回 HTTP {resp.status_code}（限流），本次跳过")
+            return None
+        print(f"[fetch][warn] {name} 返回 HTTP {resp.status_code}，本次跳过")
+        return None
+    return None
+
+
+def fetch_rss_feeds(cutoff: datetime, now: datetime | None = None) -> list[NewsItem]:
+    """抓取官方博客与主流 AI 科技媒体 RSS/Atom。
+
+    每个源可通过 lookback_hours 独立覆盖时间窗口（官方博客默认 72 小时）。
+    """
+    now = now or datetime.now(timezone.utc)
     items: list[NewsItem] = []
     for feed_cfg in RSS_FEEDS:
         name = feed_cfg["name"]
@@ -247,9 +287,16 @@ def fetch_rss_feeds(cutoff: datetime) -> list[NewsItem]:
         weight = float(feed_cfg.get("weight", 25))
         ai_only = bool(feed_cfg.get("ai_only", True))
         max_items = int(feed_cfg.get("max_items", 15))
+        feed_lookback = feed_cfg.get("lookback_hours")
+        feed_cutoff = (
+            min(cutoff, now - timedelta(hours=float(feed_lookback)))
+            if feed_lookback
+            else cutoff
+        )
         try:
-            resp = requests.get(url, headers=HTTP_HEADERS, timeout=15)
-            resp.raise_for_status()
+            resp = _get_feed(name, url, prefer_browser=bool(feed_cfg.get("browser_ua")))
+            if resp is None:
+                continue
             parsed = feedparser.parse(resp.content)
             added = 0
             for entry in parsed.entries[:max_items]:
@@ -275,7 +322,7 @@ def fetch_rss_feeds(cutoff: datetime) -> list[NewsItem]:
                         except Exception:
                             pass
 
-                if pub_dt and pub_dt < cutoff:
+                if pub_dt and pub_dt < feed_cutoff:
                     continue
 
                 items.append(
@@ -292,7 +339,7 @@ def fetch_rss_feeds(cutoff: datetime) -> list[NewsItem]:
                 added += 1
             print(f"[fetch] {name}: {added} 条候选")
         except Exception as exc:
-            print(f"[fetch][warn] {name} 抓取失败: {exc}")
+            print(f"[fetch][warn] {name} 抓取失败: {type(exc).__name__}: {exc}")
     return items
 
 
@@ -441,7 +488,7 @@ def collect_candidates(
     raw_items: list[NewsItem] = []
     raw_items.extend(fetch_hacker_news(cutoff))
     raw_items.extend(fetch_huggingface_papers())
-    raw_items.extend(fetch_rss_feeds(cutoff))
+    raw_items.extend(fetch_rss_feeds(cutoff, now=now))
     raw_items.extend(fetch_reddit_ai())
 
     history = load_history() if use_history else {"urls": {}, "titles": {}}
