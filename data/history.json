@@ -19,7 +19,17 @@
     "https://huggingface.co/papers/2612.18769": "2026-12-14",
     "https://air.security/blog-posts/ai-hulud": "2026-12-14",
     "https://technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves": "2026-12-14",
-    "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content": "2026-12-14"
+    "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content": "2026-12-14",
+    "https://api-docs.deepseek.com/zh-cn/updates": "2026-12-16",
+    "https://openai.com/index/meet-skydive": "2026-12-16",
+    "https://gemini.google/overview/agent": "2026-12-16",
+    "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china": "2026-12-16",
+    "https://openai.com/index/preserving-human-understanding": "2026-12-16",
+    "https://math.mit.edu/~drew/alpoge-anon-claude/index.html": "2026-12-16",
+    "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct": "2026-12-16",
+    "https://nu-mcp.nubank.com.br?lang=en": "2026-12-16",
+    "https://github.com/gradiated/grad": "2026-12-16",
+    "https://huggingface.co/papers/2612.22396": "2026-12-16"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -61,6 +71,26 @@
     "doctors are getting paid 500 an hour to create ai clones of themselves": "2026-12-14",
     "药企高薪雇佣医生克隆ai数字分身": "2026-12-14",
     "young viewers are losing interest in ai made content": "2026-12-14",
-    "年轻受众对纯ai生成内容加速产生审美疲劳": "2026-12-14"
+    "年轻受众对纯ai生成内容加速产生审美疲劳": "2026-12-14",
+    "deepseek v4 1 flash 1214": "2026-12-16",
+    "deepseek突发上线v4 1 flash新版本": "2026-12-16",
+    "meet skydive": "2026-12-16",
+    "openai推出桌面操作工具skydive": "2026-12-16",
+    "gemini agent": "2026-12-16",
+    "谷歌正式发布gemini agent生态": "2026-12-16",
+    "nvidia reportedly pauses ai chip shipments to china": "2026-12-16",
+    "英伟达据报暂停向中国出货部分ai芯片": "2026-12-16",
+    "preserving human understanding in the age of superintelligence": "2026-12-16",
+    "openai承诺限制模型完全自主迭代": "2026-12-16",
+    "verification of the alp ge anonymous claude lean proofs": "2026-12-16",
+    "claude参与的数学证明获lean严格验证": "2026-12-16",
+    "uk s cma orders whatsapp to allow other ai agents after it blocked instinct": "2026-12-16",
+    "英国反垄断机构责令whatsapp开放agent生态": "2026-12-16",
+    "brazil s nubank will provide an mcp server for ai agents": "2026-12-16",
+    "巴西最大数字银行nubank上线mcp服务": "2026-12-16",
+    "show hn grad open source post training stack for developers": "2026-12-16",
+    "开源后训练工具栈grad发布": "2026-12-16",
+    "hidream video advancing physical and causal intelligence from native generation to agentic programmable and interactive worlds": "2026-12-16",
+    "hidream视频大模型构建物理世界模拟器": "2026-12-16"
   }
 }
