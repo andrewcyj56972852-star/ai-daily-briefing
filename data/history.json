@@ -29,7 +29,17 @@
     "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct": "2026-12-16",
     "https://nu-mcp.nubank.com.br?lang=en": "2026-12-16",
     "https://github.com/gradiated/grad": "2026-12-16",
-    "https://huggingface.co/papers/2612.22396": "2026-12-16"
+    "https://huggingface.co/papers/2612.22396": "2026-12-16",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": "2026-12-16",
+    "https://openai.com/index/dynamic-weird-machine-programming": "2026-12-16",
+    "https://github.com/cleett/amda": "2026-12-16",
+    "https://huggingface.co/blog/diffusersjs": "2026-12-16",
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": "2026-12-16",
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": "2026-12-16",
+    "https://openai.com/business/customer-stories/meesho-code-review-codex": "2026-12-16",
+    "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": "2026-12-16",
+    "https://huggingface.co/blog/phonon-small": "2026-12-16",
+    "https://go.dev/blog/llm-era": "2026-12-16"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -91,6 +101,26 @@
     "show hn grad open source post training stack for developers": "2026-12-16",
     "开源后训练工具栈grad发布": "2026-12-16",
     "hidream video advancing physical and causal intelligence from native generation to agentic programmable and interactive worlds": "2026-12-16",
-    "hidream视频大模型构建物理世界模拟器": "2026-12-16"
+    "hidream视频大模型构建物理世界模拟器": "2026-12-16",
+    "gemini decision 2": "2026-12-16",
+    "谷歌发布前沿决策模型": "2026-12-16",
+    "dynamic weird machine programming": "2026-12-16",
+    "openai用ai挖掘高危漏洞": "2026-12-16",
+    "show hn amda run cuda binaries on amd gpus without rocm 10 mb pure rust": "2026-12-16",
+    "纯rust实现amd运行cuda": "2026-12-16",
+    "introducing diffusers js local image video and music generation in your browser": "2026-12-16",
+    "纯浏览器端生成式ai库发布": "2026-12-16",
+    "lyria 4 evolving music generation into co production": "2026-12-16",
+    "谷歌发布lyria 4音乐模型": "2026-12-16",
+    "ash drives a real robot arm from an 8 gb jetson with skills learned in simulation": "2026-12-16",
+    "仿真训练机器人落地微型板卡": "2026-12-16",
+    "how meesho lets ai clear low risk pull requests": "2026-12-16",
+    "ai agent接管电商代码审核": "2026-12-16",
+    "nvidia kumo labs tabular language prediction model brings tabular in context learning to llms": "2026-12-16",
+    "英伟达推出表格数据大模型": "2026-12-16",
+    "phonon gets smaller open sourcing three text to speech models from 12 mb to 22 mb": "2026-12-16",
+    "开源超轻量语音合成模型": "2026-12-16",
+    "go contributions in the llm era": "2026-12-16",
+    "go语言官方探讨大模型时代": "2026-12-16"
   }
 }

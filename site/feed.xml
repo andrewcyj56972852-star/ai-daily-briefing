@@ -9,7 +9,7 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Tue, 15 Dec 2026 16:07:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:55:04 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -27,42 +27,42 @@
     </image>
     <itunes:category text="Technology" />
     <item>
-      <title>AI早报 12月16日｜DeepSeek推新，OpenAI与谷歌Agent正面对决</title>
+      <title>AI早报 12月16日｜谷歌发布决策模型，AI自主挖漏洞</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 00:07:36 +0800</pubDate>
-      <description><![CDATA[<p>今天AI世界看点拉满：DeepSeek突发上线v4.1-Flash，OpenAI推出能操控电脑的Skydive，谷歌同步亮出Gemini Agent；英伟达暂停对华供应部分芯片，而Claude参与的数学证明通过了严格形式化检验。</p>
+      <pubDate>Wed, 16 Dec 2026 17:55:04 +0800</pubDate>
+      <description><![CDATA[<p>本期涵盖谷歌重磅决策模型Gemini Decision 2、OpenAI利用AI模型自主挖掘高危漏洞、开源工具AMDA突破AMD显卡CUDA限制，以及浏览器端多媒体生成与端侧具身智能的新进展。</p>
 <h3>今日 AI 最前沿 Top 10</h3>
 <ol>
-<li><strong>[大模型] DeepSeek突发上线v4.1-Flash新版本</strong>：DeepSeek低调更新轻量级极速模型，社区开发者关注度瞬间破表。 — <a href="https://api-docs.deepseek.com/zh-cn/updates/">Hacker News</a></li>
-<li><strong>[AI Agent] OpenAI推出桌面操作工具Skydive</strong>：ChatGPT能实时接管苹果电脑桌面，听从文字和语音指令代客操作。 — <a href="https://openai.com/index/meet-skydive">OpenAI Official</a></li>
-<li><strong>[大模型] 谷歌正式发布Gemini Agent生态</strong>：谷歌亮出多任务全能Agent平台，与OpenAI展开正面对决。 — <a href="https://gemini.google/overview/agent/">Hacker News</a></li>
-<li><strong>[算力硬件] 英伟达据报暂停向中国出货部分AI芯片</strong>：即便符合现有出口规定，英伟达仍主动叫停了部分对华算力交付。 — <a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/">TechCrunch AI</a></li>
-<li><strong>[行业动态] OpenAI承诺限制模型完全自主迭代</strong>：OpenAI发文明确不会追求全自动递归式自改进，严防AI失控。 — <a href="https://openai.com/index/preserving-human-understanding">OpenAI Official</a></li>
-<li><strong>[前沿论文] Claude参与的数学证明获Lean严格验证</strong>：人类学者联手Claude完成的数学猜想，顺利通过形式化定理检验。 — <a href="https://math.mit.edu/~drew/alpoge-anon-claude/index.html">Hacker News</a></li>
-<li><strong>[行业动态] 英国反垄断机构责令WhatsApp开放Agent生态</strong>：监管重拳出击，要求Meta不得封禁第三方AI接入旗下聊天平台。 — <a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/">TechCrunch AI</a></li>
-<li><strong>[开源生态] 巴西最大数字银行Nubank上线MCP服务</strong>：千亿美元级数字银行率先支持模型上下文协议，AI可直接管账理财。 — <a href="https://nu-mcp.nubank.com.br/?lang=en">Hacker News</a></li>
-<li><strong>[开源生态] 开源后训练工具栈Grad发布</strong>：中小团队用真实业务轨迹训练专属小模型，性能直逼行业闭源标杆。 — <a href="https://github.com/gradiated/grad">Hacker News</a></li>
-<li><strong>[前沿论文] HiDream视频大模型构建物理世界模拟器</strong>：视频生成走向物理因果智能，让具身机器人学会在交互中理解因果律。 — <a href="https://huggingface.co/papers/2612.22396">Hugging Face Daily Papers</a></li>
+<li><strong>[大模型] 谷歌发布前沿决策模型</strong>：谷歌发布专为复杂规划与决策打造的Gemini Decision 2模型。 — <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Hacker News</a></li>
+<li><strong>[行业动态] OpenAI用AI挖掘高危漏洞</strong>：OpenAI展示GPT-6 Cyber安全版自主挖掘软件漏洞的能力。 — <a href="https://openai.com/index/dynamic-weird-machine-programming">OpenAI Official</a></li>
+<li><strong>[算力硬件] 纯Rust实现AMD运行CUDA</strong>：开源项目AMDA实现无官方驱动在AMD显卡上运行CUDA文件。 — <a href="https://github.com/cleett/amda">Hacker News</a></li>
+<li><strong>[开源生态] 纯浏览器端生成式AI库发布</strong>：Hugging Face发布Diffusers.js，支持网页直接运行图像和视频生成。 — <a href="https://huggingface.co/blog/diffusersjs">Hugging Face Blog</a></li>
+<li><strong>[大模型] 谷歌发布Lyria 4音乐模型</strong>：DeepMind发布Lyria 4，将AI音乐生成提升至协同创作级别。 — <a href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/">Google DeepMind Blog</a></li>
+<li><strong>[AI Agent] 仿真训练机器人落地微型板卡</strong>：机器人模型Ash利用仿真训练，在八G内存设备上驱动真实机械臂。 — <a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm">Hugging Face Blog</a></li>
+<li><strong>[AI Agent] AI Agent接管电商代码审核</strong>：Meesho基于GPT-6.1 Sol打造自动审核，直接合并低风险代码。 — <a href="https://openai.com/business/customer-stories/meesho-code-review-codex">OpenAI Official</a></li>
+<li><strong>[前沿论文] 英伟达推出表格数据大模型</strong>：英伟达联合Kumo发布具备上下文学习能力的表格预测大模型。 — <a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model">Hugging Face Blog</a></li>
+<li><strong>[开源生态] 开源超轻量语音合成模型</strong>：Phonon开源三款仅十二至二十二兆字节的高质量语音模型。 — <a href="https://huggingface.co/blog/phonon-small">Hugging Face Blog</a></li>
+<li><strong>[行业动态] Go语言官方探讨大模型时代</strong>：Go语言官方发文探讨大模型时代开源代码贡献的范式转变。 — <a href="https://go.dev/blog/llm-era">Hacker News</a></li>
 </ol>]]></description>
-      <content:encoded><![CDATA[<p>今天AI世界看点拉满：DeepSeek突发上线v4.1-Flash，OpenAI推出能操控电脑的Skydive，谷歌同步亮出Gemini Agent；英伟达暂停对华供应部分芯片，而Claude参与的数学证明通过了严格形式化检验。</p>
+      <content:encoded><![CDATA[<p>本期涵盖谷歌重磅决策模型Gemini Decision 2、OpenAI利用AI模型自主挖掘高危漏洞、开源工具AMDA突破AMD显卡CUDA限制，以及浏览器端多媒体生成与端侧具身智能的新进展。</p>
 <h3>今日 AI 最前沿 Top 10</h3>
 <ol>
-<li><strong>[大模型] DeepSeek突发上线v4.1-Flash新版本</strong>：DeepSeek低调更新轻量级极速模型，社区开发者关注度瞬间破表。 — <a href="https://api-docs.deepseek.com/zh-cn/updates/">Hacker News</a></li>
-<li><strong>[AI Agent] OpenAI推出桌面操作工具Skydive</strong>：ChatGPT能实时接管苹果电脑桌面，听从文字和语音指令代客操作。 — <a href="https://openai.com/index/meet-skydive">OpenAI Official</a></li>
-<li><strong>[大模型] 谷歌正式发布Gemini Agent生态</strong>：谷歌亮出多任务全能Agent平台，与OpenAI展开正面对决。 — <a href="https://gemini.google/overview/agent/">Hacker News</a></li>
-<li><strong>[算力硬件] 英伟达据报暂停向中国出货部分AI芯片</strong>：即便符合现有出口规定，英伟达仍主动叫停了部分对华算力交付。 — <a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/">TechCrunch AI</a></li>
-<li><strong>[行业动态] OpenAI承诺限制模型完全自主迭代</strong>：OpenAI发文明确不会追求全自动递归式自改进，严防AI失控。 — <a href="https://openai.com/index/preserving-human-understanding">OpenAI Official</a></li>
-<li><strong>[前沿论文] Claude参与的数学证明获Lean严格验证</strong>：人类学者联手Claude完成的数学猜想，顺利通过形式化定理检验。 — <a href="https://math.mit.edu/~drew/alpoge-anon-claude/index.html">Hacker News</a></li>
-<li><strong>[行业动态] 英国反垄断机构责令WhatsApp开放Agent生态</strong>：监管重拳出击，要求Meta不得封禁第三方AI接入旗下聊天平台。 — <a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/">TechCrunch AI</a></li>
-<li><strong>[开源生态] 巴西最大数字银行Nubank上线MCP服务</strong>：千亿美元级数字银行率先支持模型上下文协议，AI可直接管账理财。 — <a href="https://nu-mcp.nubank.com.br/?lang=en">Hacker News</a></li>
-<li><strong>[开源生态] 开源后训练工具栈Grad发布</strong>：中小团队用真实业务轨迹训练专属小模型，性能直逼行业闭源标杆。 — <a href="https://github.com/gradiated/grad">Hacker News</a></li>
-<li><strong>[前沿论文] HiDream视频大模型构建物理世界模拟器</strong>：视频生成走向物理因果智能，让具身机器人学会在交互中理解因果律。 — <a href="https://huggingface.co/papers/2612.22396">Hugging Face Daily Papers</a></li>
+<li><strong>[大模型] 谷歌发布前沿决策模型</strong>：谷歌发布专为复杂规划与决策打造的Gemini Decision 2模型。 — <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Hacker News</a></li>
+<li><strong>[行业动态] OpenAI用AI挖掘高危漏洞</strong>：OpenAI展示GPT-6 Cyber安全版自主挖掘软件漏洞的能力。 — <a href="https://openai.com/index/dynamic-weird-machine-programming">OpenAI Official</a></li>
+<li><strong>[算力硬件] 纯Rust实现AMD运行CUDA</strong>：开源项目AMDA实现无官方驱动在AMD显卡上运行CUDA文件。 — <a href="https://github.com/cleett/amda">Hacker News</a></li>
+<li><strong>[开源生态] 纯浏览器端生成式AI库发布</strong>：Hugging Face发布Diffusers.js，支持网页直接运行图像和视频生成。 — <a href="https://huggingface.co/blog/diffusersjs">Hugging Face Blog</a></li>
+<li><strong>[大模型] 谷歌发布Lyria 4音乐模型</strong>：DeepMind发布Lyria 4，将AI音乐生成提升至协同创作级别。 — <a href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/">Google DeepMind Blog</a></li>
+<li><strong>[AI Agent] 仿真训练机器人落地微型板卡</strong>：机器人模型Ash利用仿真训练，在八G内存设备上驱动真实机械臂。 — <a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm">Hugging Face Blog</a></li>
+<li><strong>[AI Agent] AI Agent接管电商代码审核</strong>：Meesho基于GPT-6.1 Sol打造自动审核，直接合并低风险代码。 — <a href="https://openai.com/business/customer-stories/meesho-code-review-codex">OpenAI Official</a></li>
+<li><strong>[前沿论文] 英伟达推出表格数据大模型</strong>：英伟达联合Kumo发布具备上下文学习能力的表格预测大模型。 — <a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model">Hugging Face Blog</a></li>
+<li><strong>[开源生态] 开源超轻量语音合成模型</strong>：Phonon开源三款仅十二至二十二兆字节的高质量语音模型。 — <a href="https://huggingface.co/blog/phonon-small">Hugging Face Blog</a></li>
+<li><strong>[行业动态] Go语言官方探讨大模型时代</strong>：Go语言官方发文探讨大模型时代开源代码贡献的范式转变。 — <a href="https://go.dev/blog/llm-era">Hacker News</a></li>
 </ol>]]></content:encoded>
-      <itunes:summary>今天AI世界看点拉满：DeepSeek突发上线v4.1-Flash，OpenAI推出能操控电脑的Skydive，谷歌同步亮出Gemini Agent；英伟达暂停对华供应部分芯片，而Claude参与的数学证明通过了严格形式化检验。</itunes:summary>
-      <itunes:duration>07:29</itunes:duration>
+      <itunes:summary>本期涵盖谷歌重磅决策模型Gemini Decision 2、OpenAI利用AI模型自主挖掘高危漏洞、开源工具AMDA突破AMD显卡CUDA限制，以及浏览器端多媒体生成与端侧具身智能的新进展。</itunes:summary>
+      <itunes:duration>06:15</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
-      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-16.mp3" length="2695680" type="audio/mpeg" />
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-16.mp3" length="2248848" type="audio/mpeg" />
     </item>
     <item>
       <title>AI早报 12月14日｜GPT-6.3引爆3D建模与电网智能调度突破</title>
