@@ -1,5 +1,118 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "AI早报 12月17日｜谷歌前沿模型发布与机器流量过半",
+    "summary": "今日AI早报带您关注谷歌在安全、语音及决策领域的三个重磅模型发布；FTC推动谷歌支付十亿美元和解；网络机器流量首次反超人类；医疗AI在真实CT诊断中的破防局限；以及Adobe退让允许关闭AI。",
+    "published_at": "2026-12-17T10:38:29.329194+08:00",
+    "audio_file": "episodes/2026-12-17.mp3",
+    "audio_bytes": 2607408,
+    "duration_sec": 435,
+    "voice": "zh-CN-YunxiNeural",
+    "items": [
+      {
+        "rank": 1,
+        "category": "大模型",
+        "title_zh": "谷歌发布专攻网络防御前沿模型 Gemini Titanium",
+        "title_en": "Gemini Titanium",
+        "one_liner": "谷歌推出专门用于前沿网络安全与漏洞防御的专用大模型 Titanium。",
+        "spoken_segment": "谷歌DeepMind团队今天重磅发布了专为网络安全打造的前沿大模型 Gemini Titanium。这款模型专注于实时检测系统漏洞、分析恶意代码以及自动化防御复杂攻击。以往通用大模型在面对极度专业且敏感的网络安全防护时容易出现误报或局限，而 Titanium 通过在海量安全攻防数据上进行深度训练，大大提升了防护响应速度。这一发布标志着 AI 正在从传统的辅助工具，跨越成为构筑数字安全防线的主力军。",
+        "source": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      },
+      {
+        "rank": 2,
+        "category": "大模型",
+        "title_zh": "谷歌推出 Gemini Live 1 与全双工语音模型 Duplex 1",
+        "title_en": "Gemini Live 1 and Gemini Live Duplex 1",
+        "one_liner": "谷歌实现无缝双向实时语音交互，开启自然对话新时代。",
+        "spoken_segment": "谷歌今日正式推出了 Gemini Live 1 以及全双工版本的 Gemini Live Duplex 1。新模型彻底打破了传统语音助手“你说我听”的单向应答模式，实现了真正意义上的实时双向打断与并发对话。听众在交互时可以随时插话、调整语调或更改需求，模型能以毫秒级的延迟做出极为自然的拟人回应。这一突破意味着智能语音交互正式迈入类似人类面对面实时沟通的自然全双工时代。",
+        "source": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      },
+      {
+        "rank": 3,
+        "category": "AI Agent",
+        "title_zh": "谷歌发布前沿决策模型 Gemini Decision 2",
+        "title_en": "Gemini Decision 2: A frontier decision model",
+        "one_liner": "专注于复杂环境下的多步骤决策与推理规划能力。",
+        "spoken_segment": "谷歌 DeepMind 推出了专门针对复杂决策场景的决策模型 Gemini Decision 2。不同于传统的文本生成模型，该模型专为长流程、多变量的系统级决策设计，能够在不确定性极高的数据环境中评估多种可能性并给出最佳行动路线。在自动化供应链调度、金融风险评估等高阶 Agent 应用中，它展现出了远超通用大模型的逻辑推理与风险控制能力，是智能体走向高价值产业落地的关键一步。",
+        "source": "Google DeepMind Blog",
+        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+      },
+      {
+        "rank": 4,
+        "category": "行业动态",
+        "title_zh": "谷歌支付十亿美元就和解案达成协议，允许学校关闭AI模式",
+        "title_en": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+        "one_liner": "谷歌与监管机构达成十亿美元和解，教育用户获AI功能自主选择权。",
+        "spoken_segment": "针对搜索与教育终端中强制植入 AI 功能引发的争议，谷歌今日与美国联邦贸易委员会达成十亿美元的和解协议。此前谷歌曾声称搜索与人工智能已深度绑定不可拆分，但根据最新协议，谷歌必须向中小学校及教育机构提供一键完全关闭搜索中生成式 AI 模式的选项。这一事件反映出在AI强推入侵主流产品的当下，教育界与监管层对数据隐私及认知干预的担忧正在演变成具有约束力的法律标准。",
+        "source": "Hacker News",
+        "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+      },
+      {
+        "rank": 5,
+        "category": "行业动态",
+        "title_zh": "数据证实网络机器人流量首次超越真实人类",
+        "title_en": "Bots have taken over the internet. The data confirms it",
+        "one_liner": "全球网络流量迎来拐点，自动化机器人活动占比正式过半。",
+        "spoken_segment": "根据网络巨头 Cloudflare 发布的年度全球数据报告，互联网流量迎来了历史性拐点——自动化机器人的网络活动总量首次正式超过了人类真实用户。从抓取数据的 AI 爬虫到恶意的网络攻击脚本，机器流量已经占据全网半壁江山以上。这一趋势不仅对现有的网络安全基础设施构成了严峻挑战，也意味着未来的数字世界中，AI 在网络中的相互对话与数据交换将成为最主流的活动形式。",
+        "source": "MIT Tech Review AI",
+        "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+      },
+      {
+        "rank": 6,
+        "category": "开源生态",
+        "title_zh": "Hugging Face 正式发布 Tokenizers v1.0 稳定版",
+        "title_en": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+        "one_liner": "大模型基础设施 Tokenizers 迎来里程碑式版本升级。",
+        "spoken_segment": "Hugging Face 团队今天正式发布了分词库 Tokenizers 的第一个正式稳定版。作为现代大模型训练与推理底座中极其关键的基础设施，全新的一点零版本实现了更快的处理速度、更低内存占用以及全面的跨平台一致性保障。新版本不仅彻底解决了过往版本在边缘极端字符处理上的不一致难题，还大大提升了高并发场景下的分词效率，为全球大模型开发者提供了更稳固的底座支撑。",
+        "source": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/tokenizers-v1-release"
+      },
+      {
+        "rank": 7,
+        "category": "前沿论文",
+        "title_zh": "真实临床测试显示 AI 在完整 CT 报告中失败率超八成",
+        "title_en": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+        "one_liner": "医疗 AI 最新基准测试揭示其在复杂真实病例诊断中的巨大局限。",
+        "spoken_segment": "一项最新的权威基准测试报告显示，尽管医疗 AI 在单项图像识别高分频出，但在面对真实的完整全盘 CT 诊断报告时，其综合错误率竟然高达八成到九成以上。研究指出，AI 在处理多病灶关联推理、历史病史结合以及不确定性诊断建议时表现依然逊色。十年前人们曾预言 AI 将取代放射科医生，而这项研究再次给医疗人工智能踩下了刹车，证明在复杂的临床实践中，人类医生的专业判断依然不可替代。",
+        "source": "Hacker News",
+        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+      },
+      {
+        "rank": 8,
+        "category": "行业动态",
+        "title_zh": "Adobe 将允许用户完全关闭软件中的生成式 AI 功能",
+        "title_en": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+        "one_liner": "顺应创作者强烈呼声，Adobe 在核心软件中增加全域 AI 开关。",
+        "spoken_segment": "面对创意工作者对于 AI 强行植入以及版权训练的持续反弹，Adobe 公司今天宣布将允许用户在 Photoshop 和 Lightroom 中完全关闭所有生成式人工智能功能。以往这些 AI 功能几乎贯穿于工具栏各个角落，而新设置将提供一键屏蔽选项。这一举措标志着专业软件巨头在盲目推进生成式功能后，开始重新尊重传统创作流程与专业用户的自主掌控权。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+      },
+      {
+        "rank": 9,
+        "category": "前沿论文",
+        "title_zh": "SkillRefiner 论文提出智能体技能离线优化新方案",
+        "title_en": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+        "one_liner": "无需实时环境交互即可提升 AI Agent 的长流程复杂执行能力。",
+        "spoken_segment": "来自前沿实验室的最新研究提出了名为 SkillRefiner 的离线技能优化框架。以往智能体需要反复与现实环境互动来修正错误，成本极高且容易踩坑。而该方法允许 AI 直接从历史运行日志和痕迹中提取并精炼技能，无需额外进行环境重新采样。实验表明，这一技术显著降低了复杂 Agent 的部署成本与训练风险，为长流程智能体在企业级私有数据中的闭环进化打开了新思路。",
+        "source": "Hugging Face Daily Papers",
+        "url": "https://huggingface.co/papers/2612.22969"
+      },
+      {
+        "rank": 10,
+        "category": "大模型",
+        "title_zh": "谷歌展示 Gemini 4 在多学科前沿科学研究中的跨越突破",
+        "title_en": "How Gemini 4 is helping scientists accelerate their research",
+        "one_liner": "Gemini 4 大模型在材料学与生物计算领域展现强劲科研加速能力。",
+        "spoken_segment": "谷歌 DeepMind 披露了最新大模型 Gemini 4 在前沿科学研究中的实际应用成果。数据显示，该模型不仅具备极强的跨学科文献分析能力，还能辅助科学家完成复杂的分子结构推演与三维晶体材料设计。通过将假设生成与数据分析的时间缩短近百倍，Gemini 4 正在成为顶尖科研团队的不可或缺的智能助手，预示着 AI 驱动科学发现的新范式正在加速成熟。",
+        "source": "Google DeepMind Blog",
+        "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+      }
+    ],
+    "transcript": "各位听众早上好，今天是2026年12月17日。今天AI世界动作频频：谷歌一口气发布了针对网络安全、全双工语音及复杂决策的三款前沿模型；同时全球网络流量迎来历史性转变，机器人活动首次超过人类；此外医疗AI在真实临床检测中遭遇了重大挫折。让我们快速了解今天的重要资讯。\n\n来看今天的第一条重磅消息。谷歌发布专攻网络防御前沿模型 Gemini Titanium。谷歌DeepMind团队今天重磅发布了专为网络安全打造的前沿大模型 Gemini Titanium。这款模型专注于实时检测系统漏洞、分析恶意代码以及自动化防御复杂攻击。以往通用大模型在面对极度专业且敏感的网络安全防护时容易出现误报或局限，而 Titanium 通过在海量安全攻防数据上进行深度训练，大大提升了防护响应速度。这一发布标志着 AI 正在从传统的辅助工具，跨越成为构筑数字安全防线的主力军。\n\n接着看第二条。谷歌推出 Gemini Live 1 与全双工语音模型 Duplex 1。谷歌今日正式推出了 Gemini Live 1 以及全双工版本的 Gemini Live Duplex 1。新模型彻底打破了传统语音助手“你说我听”的单向应答模式，实现了真正意义上的实时双向打断与并发对话。听众在交互时可以随时插话、调整语调或更改需求，模型能以毫秒级的延迟做出极为自然的拟人回应。这一突破意味着智能语音交互正式迈入类似人类面对面实时沟通的自然全双工时代。\n\n第三条消息。谷歌发布前沿决策模型 Gemini Decision 2。谷歌 DeepMind 推出了专门针对复杂决策场景的决策模型 Gemini Decision 2。不同于传统的文本生成模型，该模型专为长流程、多变量的系统级决策设计，能够在不确定性极高的数据环境中评估多种可能性并给出最佳行动路线。在自动化供应链调度、金融风险评估等高阶 Agent 应用中，它展现出了远超通用大模型的逻辑推理与风险控制能力，是智能体走向高价值产业落地的关键一步。\n\n来看第四条。谷歌支付十亿美元就和解案达成协议，允许学校关闭AI模式。针对搜索与教育终端中强制植入 AI 功能引发的争议，谷歌今日与美国联邦贸易委员会达成十亿美元的和解协议。此前谷歌曾声称搜索与人工智能已深度绑定不可拆分，但根据最新协议，谷歌必须向中小学校及教育机构提供一键完全关闭搜索中生成式 AI 模式的选项。这一事件反映出在AI强推入侵主流产品的当下，教育界与监管层对数据隐私及认知干预的担忧正在演变成具有约束力的法律标准。\n\n接下来是第五条。数据证实网络机器人流量首次超越真实人类。根据网络巨头 Cloudflare 发布的年度全球数据报告，互联网流量迎来了历史性拐点——自动化机器人的网络活动总量首次正式超过了人类真实用户。从抓取数据的 AI 爬虫到恶意的网络攻击脚本，机器流量已经占据全网半壁江山以上。这一趋势不仅对现有的网络安全基础设施构成了严峻挑战，也意味着未来的数字世界中，AI 在网络中的相互对话与数据交换将成为最主流的活动形式。\n\n现在进入下半场，第六条消息。Hugging Face 正式发布 Tokenizers v1.0 稳定版。Hugging Face 团队今天正式发布了分词库 Tokenizers 的第一个正式稳定版。作为现代大模型训练与推理底座中极其关键的基础设施，全新的一点零版本实现了更快的处理速度、更低内存占用以及全面的跨平台一致性保障。新版本不仅彻底解决了过往版本在边缘极端字符处理上的不一致难题，还大大提升了高并发场景下的分词效率，为全球大模型开发者提供了更稳固的底座支撑。\n\n第七条。真实临床测试显示 AI 在完整 CT 报告中失败率超八成。一项最新的权威基准测试报告显示，尽管医疗 AI 在单项图像识别高分频出，但在面对真实的完整全盘 CT 诊断报告时，其综合错误率竟然高达八成到九成以上。研究指出，AI 在处理多病灶关联推理、历史病史结合以及不确定性诊断建议时表现依然逊色。十年前人们曾预言 AI 将取代放射科医生，而这项研究再次给医疗人工智能踩下了刹车，证明在复杂的临床实践中，人类医生的专业判断依然不可替代。\n\n接着看第八条。Adobe 将允许用户完全关闭软件中的生成式 AI 功能。面对创意工作者对于 AI 强行植入以及版权训练的持续反弹，Adobe 公司今天宣布将允许用户在 Photoshop 和 Lightroom 中完全关闭所有生成式人工智能功能。以往这些 AI 功能几乎贯穿于工具栏各个角落，而新设置将提供一键屏蔽选项。这一举措标志着专业软件巨头在盲目推进生成式功能后，开始重新尊重传统创作流程与专业用户的自主掌控权。\n\n第九条消息。SkillRefiner 论文提出智能体技能离线优化新方案。来自前沿实验室的最新研究提出了名为 SkillRefiner 的离线技能优化框架。以往智能体需要反复与现实环境互动来修正错误，成本极高且容易踩坑。而该方法允许 AI 直接从历史运行日志和痕迹中提取并精炼技能，无需额外进行环境重新采样。实验表明，这一技术显著降低了复杂 Agent 的部署成本与训练风险，为长流程智能体在企业级私有数据中的闭环进化打开了新思路。\n\n来看今天的最后一条，第十条。谷歌展示 Gemini 4 在多学科前沿科学研究中的跨越突破。谷歌 DeepMind 披露了最新大模型 Gemini 4 在前沿科学研究中的实际应用成果。数据显示，该模型不仅具备极强的跨学科文献分析能力，还能辅助科学家完成复杂的分子结构推演与三维晶体材料设计。通过将假设生成与数据分析的时间缩短近百倍，Gemini 4 正在成为顶尖科研团队的不可或缺的智能助手，预示着 AI 驱动科学发现的新范式正在加速成熟。\n\n从今天的新闻可以看出，人工智能既在底层技术与专用模型上飞速狂飙，同时也在监管合规、专业应用和用户自主权层面面临深刻的重塑。感谢收听，我们明天早上再见！"
+  },
+  {
     "date": "2026-12-16",
     "title": "AI早报 12月16日｜谷歌发布决策模型，AI自主挖漏洞",
     "summary": "本期涵盖谷歌重磅决策模型Gemini Decision 2、OpenAI利用AI模型自主挖掘高危漏洞、开源工具AMDA突破AMD显卡CUDA限制，以及浏览器端多媒体生成与端侧具身智能的新进展。",

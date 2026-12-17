@@ -39,7 +39,17 @@
     "https://openai.com/business/customer-stories/meesho-code-review-codex": "2026-12-16",
     "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": "2026-12-16",
     "https://huggingface.co/blog/phonon-small": "2026-12-16",
-    "https://go.dev/blog/llm-era": "2026-12-16"
+    "https://go.dev/blog/llm-era": "2026-12-16",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": "2026-12-17",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": "2026-12-17",
+    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": "2026-12-17",
+    "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16": "2026-12-17",
+    "https://technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it": "2026-12-17",
+    "https://huggingface.co/blog/tokenizers-v1-release": "2026-12-17",
+    "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports": "2026-12-17",
+    "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai": "2026-12-17",
+    "https://huggingface.co/papers/2612.22969": "2026-12-17",
+    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": "2026-12-17"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -121,6 +131,26 @@
     "phonon gets smaller open sourcing three text to speech models from 12 mb to 22 mb": "2026-12-16",
     "开源超轻量语音合成模型": "2026-12-16",
     "go contributions in the llm era": "2026-12-16",
-    "go语言官方探讨大模型时代": "2026-12-16"
+    "go语言官方探讨大模型时代": "2026-12-16",
+    "gemini titanium": "2026-12-17",
+    "谷歌发布专攻网络防御前沿模型 gemini titanium": "2026-12-17",
+    "gemini live 1 and gemini live duplex 1": "2026-12-17",
+    "谷歌推出 gemini live 1 与全双工语音模型 duplex 1": "2026-12-17",
+    "gemini decision 2 a frontier decision model": "2026-12-17",
+    "谷歌发布前沿决策模型 gemini decision 2": "2026-12-17",
+    "google to pay 1b let schools opt out of ai mode in ftc settlement": "2026-12-17",
+    "谷歌支付十亿美元就和解案达成协议 允许学校关闭ai模式": "2026-12-17",
+    "bots have taken over the internet the data confirms it": "2026-12-17",
+    "数据证实网络机器人流量首次超越真实人类": "2026-12-17",
+    "tokenizers v1 0 0 faster correct everywhere": "2026-12-17",
+    "hugging face 正式发布 tokenizers v1 0 稳定版": "2026-12-17",
+    "10 years after stop training radiologists ai fails 81 93 of full ct reports": "2026-12-17",
+    "真实临床测试显示 ai 在完整 ct 报告中失败率超八成": "2026-12-17",
+    "adobe will let photoshop and lightroom users turn off generative ai": "2026-12-17",
+    "adobe 将允许用户完全关闭软件中的生成式 ai 功能": "2026-12-17",
+    "skillrefiner offline skill refinement from historical agent traces": "2026-12-17",
+    "skillrefiner 论文提出智能体技能离线优化新方案": "2026-12-17",
+    "how gemini 4 is helping scientists accelerate their research": "2026-12-17",
+    "谷歌展示 gemini 4 在多学科前沿科学研究中的跨越突破": "2026-12-17"
   }
 }

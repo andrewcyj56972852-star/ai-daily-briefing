@@ -9,7 +9,7 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Wed, 16 Dec 2026 09:55:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:38:29 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -26,6 +26,44 @@
       <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
     </image>
     <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 12月17日｜谷歌前沿模型发布与机器流量过半</title>
+      <guid isPermaLink="false">ai-trend-radar-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 10:38:29 +0800</pubDate>
+      <description><![CDATA[<p>今日AI早报带您关注谷歌在安全、语音及决策领域的三个重磅模型发布；FTC推动谷歌支付十亿美元和解；网络机器流量首次反超人类；医疗AI在真实CT诊断中的破防局限；以及Adobe退让允许关闭AI。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] 谷歌发布专攻网络防御前沿模型 Gemini Titanium</strong>：谷歌推出专门用于前沿网络安全与漏洞防御的专用大模型 Titanium。 — <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Google AI Blog</a></li>
+<li><strong>[大模型] 谷歌推出 Gemini Live 1 与全双工语音模型 Duplex 1</strong>：谷歌实现无缝双向实时语音交互，开启自然对话新时代。 — <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Google AI Blog</a></li>
+<li><strong>[AI Agent] 谷歌发布前沿决策模型 Gemini Decision 2</strong>：专注于复杂环境下的多步骤决策与推理规划能力。 — <a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/">Google DeepMind Blog</a></li>
+<li><strong>[行业动态] 谷歌支付十亿美元就和解案达成协议，允许学校关闭AI模式</strong>：谷歌与监管机构达成十亿美元和解，教育用户获AI功能自主选择权。 — <a href="https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/">Hacker News</a></li>
+<li><strong>[行业动态] 数据证实网络机器人流量首次超越真实人类</strong>：全球网络流量迎来拐点，自动化机器人活动占比正式过半。 — <a href="https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/">MIT Tech Review AI</a></li>
+<li><strong>[开源生态] Hugging Face 正式发布 Tokenizers v1.0 稳定版</strong>：大模型基础设施 Tokenizers 迎来里程碑式版本升级。 — <a href="https://huggingface.co/blog/tokenizers-v1-release">Hugging Face Blog</a></li>
+<li><strong>[前沿论文] 真实临床测试显示 AI 在完整 CT 报告中失败率超八成</strong>：医疗 AI 最新基准测试揭示其在复杂真实病例诊断中的巨大局限。 — <a href="https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/">Hacker News</a></li>
+<li><strong>[行业动态] Adobe 将允许用户完全关闭软件中的生成式 AI 功能</strong>：顺应创作者强烈呼声，Adobe 在核心软件中增加全域 AI 开关。 — <a href="https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/">TechCrunch AI</a></li>
+<li><strong>[前沿论文] SkillRefiner 论文提出智能体技能离线优化新方案</strong>：无需实时环境交互即可提升 AI Agent 的长流程复杂执行能力。 — <a href="https://huggingface.co/papers/2612.22969">Hugging Face Daily Papers</a></li>
+<li><strong>[大模型] 谷歌展示 Gemini 4 在多学科前沿科学研究中的跨越突破</strong>：Gemini 4 大模型在材料学与生物计算领域展现强劲科研加速能力。 — <a href="https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/">Google DeepMind Blog</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>今日AI早报带您关注谷歌在安全、语音及决策领域的三个重磅模型发布；FTC推动谷歌支付十亿美元和解；网络机器流量首次反超人类；医疗AI在真实CT诊断中的破防局限；以及Adobe退让允许关闭AI。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] 谷歌发布专攻网络防御前沿模型 Gemini Titanium</strong>：谷歌推出专门用于前沿网络安全与漏洞防御的专用大模型 Titanium。 — <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Google AI Blog</a></li>
+<li><strong>[大模型] 谷歌推出 Gemini Live 1 与全双工语音模型 Duplex 1</strong>：谷歌实现无缝双向实时语音交互，开启自然对话新时代。 — <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Google AI Blog</a></li>
+<li><strong>[AI Agent] 谷歌发布前沿决策模型 Gemini Decision 2</strong>：专注于复杂环境下的多步骤决策与推理规划能力。 — <a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/">Google DeepMind Blog</a></li>
+<li><strong>[行业动态] 谷歌支付十亿美元就和解案达成协议，允许学校关闭AI模式</strong>：谷歌与监管机构达成十亿美元和解，教育用户获AI功能自主选择权。 — <a href="https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/">Hacker News</a></li>
+<li><strong>[行业动态] 数据证实网络机器人流量首次超越真实人类</strong>：全球网络流量迎来拐点，自动化机器人活动占比正式过半。 — <a href="https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/">MIT Tech Review AI</a></li>
+<li><strong>[开源生态] Hugging Face 正式发布 Tokenizers v1.0 稳定版</strong>：大模型基础设施 Tokenizers 迎来里程碑式版本升级。 — <a href="https://huggingface.co/blog/tokenizers-v1-release">Hugging Face Blog</a></li>
+<li><strong>[前沿论文] 真实临床测试显示 AI 在完整 CT 报告中失败率超八成</strong>：医疗 AI 最新基准测试揭示其在复杂真实病例诊断中的巨大局限。 — <a href="https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/">Hacker News</a></li>
+<li><strong>[行业动态] Adobe 将允许用户完全关闭软件中的生成式 AI 功能</strong>：顺应创作者强烈呼声，Adobe 在核心软件中增加全域 AI 开关。 — <a href="https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/">TechCrunch AI</a></li>
+<li><strong>[前沿论文] SkillRefiner 论文提出智能体技能离线优化新方案</strong>：无需实时环境交互即可提升 AI Agent 的长流程复杂执行能力。 — <a href="https://huggingface.co/papers/2612.22969">Hugging Face Daily Papers</a></li>
+<li><strong>[大模型] 谷歌展示 Gemini 4 在多学科前沿科学研究中的跨越突破</strong>：Gemini 4 大模型在材料学与生物计算领域展现强劲科研加速能力。 — <a href="https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/">Google DeepMind Blog</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>今日AI早报带您关注谷歌在安全、语音及决策领域的三个重磅模型发布；FTC推动谷歌支付十亿美元和解；网络机器流量首次反超人类；医疗AI在真实CT诊断中的破防局限；以及Adobe退让允许关闭AI。</itunes:summary>
+      <itunes:duration>07:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-17.mp3" length="2607408" type="audio/mpeg" />
+    </item>
     <item>
       <title>AI早报 12月16日｜谷歌发布决策模型，AI自主挖漏洞</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-16</guid>
