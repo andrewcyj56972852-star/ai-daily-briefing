@@ -9,7 +9,7 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Thu, 17 Dec 2026 02:38:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:38:12 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -26,6 +26,44 @@
       <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
     </image>
     <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 12月18日｜Mistral 5双星闪耀与Gemini原生对话突破</title>
+      <guid isPermaLink="false">ai-trend-radar-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 09:38:12 +0800</pubDate>
+      <description><![CDATA[<p>今日AI精选：Mistral重磅推出5代Nano与Flash轻量模型；谷歌DeepMind发布Gemini Live Duplex 1与网络安全模型Titanium；Anthropic发表Claude前沿猜想；还有多智能体协作与企业级Agent最新突破。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] Mistral 5 Nano与Flash发布</strong>：Mistral推出全新第五代轻量模型，在端侧与极致响应场景带来性能大幅提升。 — <a href="https://mistral.ai/news/mistral-5/">Hacker News</a></li>
+<li><strong>[大模型] Gemini Live Duplex 1突破</strong>：谷歌DeepMind推出原生全双工语音模型，实现超越以往的自然即时人机对话。 — <a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/">Google DeepMind Blog</a></li>
+<li><strong>[大模型] Gemini Titanium安全模型发布</strong>：DeepMind推出专用于网络防御的Gemini Titanium，大幅提升自动化攻防能力。 — <a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/">Google DeepMind Blog</a></li>
+<li><strong>[前沿论文] Anthropic发布前沿猜想报告</strong>：Anthropic公布对未来智能演进与安全控制的系统性学术思考与前沿假设。 — <a href="https://www.anthropic.com/conjectures">Hacker News</a></li>
+<li><strong>[AI Agent] Apriel Agent企业微调预览</strong>：基于Gemma 4微调的高效企业级Agent开源发布，低算力成本实现高执行力。 — <a href="https://huggingface.co/papers/2612.25636">Hugging Face Daily Papers</a></li>
+<li><strong>[AI Agent] 英伟达Nemotron 3.5提升分发</strong>：英伟达提出Agent交接决策微调技术，让多模型协作与智能任务路由更加流畅。 — <a href="https://huggingface.co/blog/nvidia/nemotron-decide-handoff">Hugging Face Blog</a></li>
+<li><strong>[开源生态] vLLM推理框架支持Molmo 3</strong>：vLLM新增图像分割与无文本指针功能，极大地提升了多模态模型的推理性能。 — <a href="https://huggingface.co/blog/allenai/molmo3-vllm">Hugging Face Blog</a></li>
+<li><strong>[行业动态] OpenAI发布企业AI应用报告</strong>：OpenAI最新报告指出2026年企业AI翻倍普及，领先与落后企业间差距加速拉大。 — <a href="https://openai.com/index/enterprise-ai-in-2027">OpenAI Official</a></li>
+<li><strong>[AI Agent] SmolSwarm自蒸馏多智能体</strong>：开源项目SmolSwarm提出通过自蒸馏让小模型学会高效率的多Agent群体协作。 — <a href="https://huggingface.co/blog/smolswarm">Hugging Face Blog</a></li>
+<li><strong>[开源生态] 谷歌推出生物医学嵌入模型</strong>：谷歌推出针对生物医学领域的专用向量嵌入模型，显著提升医疗检索精准度。 — <a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/">Google AI Blog</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>今日AI精选：Mistral重磅推出5代Nano与Flash轻量模型；谷歌DeepMind发布Gemini Live Duplex 1与网络安全模型Titanium；Anthropic发表Claude前沿猜想；还有多智能体协作与企业级Agent最新突破。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] Mistral 5 Nano与Flash发布</strong>：Mistral推出全新第五代轻量模型，在端侧与极致响应场景带来性能大幅提升。 — <a href="https://mistral.ai/news/mistral-5/">Hacker News</a></li>
+<li><strong>[大模型] Gemini Live Duplex 1突破</strong>：谷歌DeepMind推出原生全双工语音模型，实现超越以往的自然即时人机对话。 — <a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/">Google DeepMind Blog</a></li>
+<li><strong>[大模型] Gemini Titanium安全模型发布</strong>：DeepMind推出专用于网络防御的Gemini Titanium，大幅提升自动化攻防能力。 — <a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/">Google DeepMind Blog</a></li>
+<li><strong>[前沿论文] Anthropic发布前沿猜想报告</strong>：Anthropic公布对未来智能演进与安全控制的系统性学术思考与前沿假设。 — <a href="https://www.anthropic.com/conjectures">Hacker News</a></li>
+<li><strong>[AI Agent] Apriel Agent企业微调预览</strong>：基于Gemma 4微调的高效企业级Agent开源发布，低算力成本实现高执行力。 — <a href="https://huggingface.co/papers/2612.25636">Hugging Face Daily Papers</a></li>
+<li><strong>[AI Agent] 英伟达Nemotron 3.5提升分发</strong>：英伟达提出Agent交接决策微调技术，让多模型协作与智能任务路由更加流畅。 — <a href="https://huggingface.co/blog/nvidia/nemotron-decide-handoff">Hugging Face Blog</a></li>
+<li><strong>[开源生态] vLLM推理框架支持Molmo 3</strong>：vLLM新增图像分割与无文本指针功能，极大地提升了多模态模型的推理性能。 — <a href="https://huggingface.co/blog/allenai/molmo3-vllm">Hugging Face Blog</a></li>
+<li><strong>[行业动态] OpenAI发布企业AI应用报告</strong>：OpenAI最新报告指出2026年企业AI翻倍普及，领先与落后企业间差距加速拉大。 — <a href="https://openai.com/index/enterprise-ai-in-2027">OpenAI Official</a></li>
+<li><strong>[AI Agent] SmolSwarm自蒸馏多智能体</strong>：开源项目SmolSwarm提出通过自蒸馏让小模型学会高效率的多Agent群体协作。 — <a href="https://huggingface.co/blog/smolswarm">Hugging Face Blog</a></li>
+<li><strong>[开源生态] 谷歌推出生物医学嵌入模型</strong>：谷歌推出针对生物医学领域的专用向量嵌入模型，显著提升医疗检索精准度。 — <a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/">Google AI Blog</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>今日AI精选：Mistral重磅推出5代Nano与Flash轻量模型；谷歌DeepMind发布Gemini Live Duplex 1与网络安全模型Titanium；Anthropic发表Claude前沿猜想；还有多智能体协作与企业级Agent最新突破。</itunes:summary>
+      <itunes:duration>06:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-18.mp3" length="2209392" type="audio/mpeg" />
+    </item>
     <item>
       <title>AI早报 12月17日｜谷歌前沿模型发布与机器流量过半</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-17</guid>

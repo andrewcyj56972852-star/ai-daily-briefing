@@ -1,5 +1,118 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "AI早报 12月18日｜Mistral 5双星闪耀与Gemini原生对话突破",
+    "summary": "今日AI精选：Mistral重磅推出5代Nano与Flash轻量模型；谷歌DeepMind发布Gemini Live Duplex 1与网络安全模型Titanium；Anthropic发表Claude前沿猜想；还有多智能体协作与企业级Agent最新突破。",
+    "published_at": "2026-12-18T09:38:12.933255+08:00",
+    "audio_file": "episodes/2026-12-18.mp3",
+    "audio_bytes": 2209392,
+    "duration_sec": 368,
+    "voice": "zh-CN-YunxiNeural",
+    "items": [
+      {
+        "rank": 1,
+        "category": "大模型",
+        "title_zh": "Mistral 5 Nano与Flash发布",
+        "title_en": "Mistral 5 Nano and Flash",
+        "one_liner": "Mistral推出全新第五代轻量模型，在端侧与极致响应场景带来性能大幅提升。",
+        "spoken_segment": "开源大模型先锋Mistral正式推出了全新的第五代模型系列，其中包括专门针对边缘端和低延迟场景优化的Mistral 5 Nano与Mistral 5 Flash。这两款模型在保留极小参数量的同时，大幅提升了推理速度与上下文理解能力。对于想要在手机、本地设备或高并发线上服务中部署高效大模型的开发者来说，这无疑提供了一个性能强劲且成本极低的新选择。",
+        "source": "Hacker News",
+        "url": "https://mistral.ai/news/mistral-5/"
+      },
+      {
+        "rank": 2,
+        "category": "大模型",
+        "title_zh": "Gemini Live Duplex 1突破",
+        "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "one_liner": "谷歌DeepMind推出原生全双工语音模型，实现超越以往的自然即时人机对话。",
+        "spoken_segment": "谷歌DeepMind团队今天正式发布了Gemini Live 1以及更具颠覆性的Gemini Live Duplex 1模型。新模型主打真正的全双工原生语音交互，不仅响应延迟被压缩到了人类对话的极致水准，还能够精准识别说话人的情绪、语气停顿，甚至支持在对话过程中随时打断。这标志着语音助手正从单向应答向真正自然的人类双向对话迈出了关键一步。",
+        "source": "Google DeepMind Blog",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      },
+      {
+        "rank": 3,
+        "category": "大模型",
+        "title_zh": "Gemini Titanium安全模型发布",
+        "title_en": "Advancing frontier cyber defense with Gemini Titanium",
+        "one_liner": "DeepMind推出专用于网络防御的Gemini Titanium，大幅提升自动化攻防能力。",
+        "spoken_segment": "除了语音交互，谷歌DeepMind今天还揭晓了面向前沿网络安全防御的专门模型Gemini Titanium。这款模型依托深度的安全代码分析与威胁检测数据进行专门训练，能够实时分析复杂的系统漏洞、自动生成防御补丁，并辅助安全专家进行高强度的攻防对抗。它的发布意味着大模型技术在国家级和企业级网络安全防御中开始扮演核心战力。",
+        "source": "Google DeepMind Blog",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      },
+      {
+        "rank": 4,
+        "category": "前沿论文",
+        "title_zh": "Anthropic发布前沿猜想报告",
+        "title_en": "Claude Conjectures",
+        "one_liner": "Anthropic公布对未来智能演进与安全控制的系统性学术思考与前沿假设。",
+        "spoken_segment": "AI领域的另一巨头Anthropic今天公开发表了一份名为Claude前沿猜想的重磅研究报告。报告从内部视角详细阐述了研究团队对未来超大模型可能出现的涌现能力、系统安全性风险以及对齐机制的最新假设。这份文章不仅涵盖了深度理论探讨，更为整个行业评估下一代通用人工智能的安全边界提供了非常珍贵的学术框架。",
+        "source": "Hacker News",
+        "url": "https://www.anthropic.com/conjectures"
+      },
+      {
+        "rank": 5,
+        "category": "AI Agent",
+        "title_zh": "Apriel Agent企业微调预览",
+        "title_en": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+        "one_liner": "基于Gemma 4微调的高效企业级Agent开源发布，低算力成本实现高执行力。",
+        "spoken_segment": "开源社区最新推出了基于谷歌Gemma 4模型后训练而成的企业级智能体Apriel Agent。研究团队展示了一套极其高效的微调方案，仅消耗了约一万两千五百个GPU小时的算力资源，就在保留基础模型通用能力的同时，把复杂的企业级工作流自动化能力提升到了新高度。这为企业定制专有Agent提供了一条低成本的高效路线。",
+        "source": "Hugging Face Daily Papers",
+        "url": "https://huggingface.co/papers/2612.25636"
+      },
+      {
+        "rank": 6,
+        "category": "AI Agent",
+        "title_zh": "英伟达Nemotron 3.5提升分发",
+        "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "one_liner": "英伟达提出Agent交接决策微调技术，让多模型协作与智能任务路由更加流畅。",
+        "spoken_segment": "英伟达团队介绍了如何对旗下的Nemotron 3.5决策模型进行针对性微调，以解决多Agent系统中的模型交接难题。在复杂工作流中，不同子任务往往需要不同擅长的模型来处理。通过这一决策微调方案，大模型能够更加准确地判断何时将任务无缝切换给另一个专精模型，从而大幅降低由于交接失误导致的任务中断或效率损失。",
+        "source": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+      },
+      {
+        "rank": 7,
+        "category": "开源生态",
+        "title_zh": "vLLM推理框架支持Molmo 3",
+        "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "one_liner": "vLLM新增图像分割与无文本指针功能，极大地提升了多模态模型的推理性能。",
+        "spoken_segment": "高性能推理引擎vLLM今天宣布完成对多模态模型Molmo 3的深度适配，新增了像素级图像分割与无文本图像指针等前沿视觉交互功能。这意味着开发者现在可以直接通过高效的vLLM框架部署具有强大视觉定位能力的多模态Agent，在保持极高吞吐量和低延迟的同时，大幅提升了图像理解与操作的精准度。",
+        "source": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+      },
+      {
+        "rank": 8,
+        "category": "行业动态",
+        "title_zh": "OpenAI发布企业AI应用报告",
+        "title_en": "AI use is accelerating. So is the gap between companies.",
+        "one_liner": "OpenAI最新报告指出2026年企业AI翻倍普及，领先与落后企业间差距加速拉大。",
+        "spoken_segment": "OpenAI今天发布了年度企业级AI应用报告。报告显示，在过去一年里，全球企业的AI应用规模实现了翻倍增长，AI Agent更是渗透到了各行各业的关键业务流程中。但报告同时警示，前沿企业与传统企业在数字化能力和AI融合深度上的差距正在加速拉大。能否全面拥抱Agent架构，将决定企业在下一阶段的竞争成败。",
+        "source": "OpenAI Official",
+        "url": "https://openai.com/index/enterprise-ai-in-2027"
+      },
+      {
+        "rank": 9,
+        "category": "AI Agent",
+        "title_zh": "SmolSwarm自蒸馏多智能体",
+        "title_en": "SmolSwarm: learning to collaborate through self-distillation",
+        "one_liner": "开源项目SmolSwarm提出通过自蒸馏让小模型学会高效率的多Agent群体协作。",
+        "spoken_segment": "Hugging Face开源社区推出了名为SmolSwarm的新项目，展示了小模型如何通过自蒸馏技术学会高效率的群体协作。传统多智能体协作通常依赖庞大的大模型进行调度，成本极高。而SmolSwarm通过让多个轻量级小模型在交互中互相学习蒸馏，在极低资源消耗下实现了媲美复杂系统的团队协作能力，为群体智能落地打开了全新思路。",
+        "source": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/smolswarm"
+      },
+      {
+        "rank": 10,
+        "category": "开源生态",
+        "title_zh": "谷歌推出生物医学嵌入模型",
+        "title_en": "Introducing EmbeddingGemma for Biomedicine",
+        "one_liner": "谷歌推出针对生物医学领域的专用向量嵌入模型，显著提升医疗检索精准度。",
+        "spoken_segment": "谷歌发布了专门面向生物医学领域的EmbeddingGemma模型。这是一套用于知识检索与文本向量化的专门嵌入模型，经过了大量专业医学文献与临床数据的训练。它可以帮助医疗研发机构和AI应用更快、更准地从海量论文及病例中检索关键信息，为AI在医疗健康、新药研发等高门槛领域的深度落地提供了坚实的基础设施。",
+        "source": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+      }
+    ],
+    "transcript": "大家早上好，今天是2026年12月18日，欢迎收听AI科技早报。今天AI圈迎来多项重磅发布：开源先锋Mistral推出全新的第五代模型；谷歌DeepMind在实时语音对话和网络安全领域同步发力；Anthropic也发表了关于大模型演进的前沿猜想。下面我们一起来听今天的核心精选。\n\n来看今天的第一条重磅消息。Mistral 5 Nano与Flash发布。开源大模型先锋Mistral正式推出了全新的第五代模型系列，其中包括专门针对边缘端和低延迟场景优化的Mistral 5 Nano与Mistral 5 Flash。这两款模型在保留极小参数量的同时，大幅提升了推理速度与上下文理解能力。对于想要在手机、本地设备或高并发线上服务中部署高效大模型的开发者来说，这无疑提供了一个性能强劲且成本极低的新选择。\n\n接着看第二条。Gemini Live Duplex 1突破。谷歌DeepMind团队今天正式发布了Gemini Live 1以及更具颠覆性的Gemini Live Duplex 1模型。新模型主打真正的全双工原生语音交互，不仅响应延迟被压缩到了人类对话的极致水准，还能够精准识别说话人的情绪、语气停顿，甚至支持在对话过程中随时打断。这标志着语音助手正从单向应答向真正自然的人类双向对话迈出了关键一步。\n\n第三条消息。Gemini Titanium安全模型发布。除了语音交互，谷歌DeepMind今天还揭晓了面向前沿网络安全防御的专门模型Gemini Titanium。这款模型依托深度的安全代码分析与威胁检测数据进行专门训练，能够实时分析复杂的系统漏洞、自动生成防御补丁，并辅助安全专家进行高强度的攻防对抗。它的发布意味着大模型技术在国家级和企业级网络安全防御中开始扮演核心战力。\n\n来看第四条。Anthropic发布前沿猜想报告。AI领域的另一巨头Anthropic今天公开发表了一份名为Claude前沿猜想的重磅研究报告。报告从内部视角详细阐述了研究团队对未来超大模型可能出现的涌现能力、系统安全性风险以及对齐机制的最新假设。这份文章不仅涵盖了深度理论探讨，更为整个行业评估下一代通用人工智能的安全边界提供了非常珍贵的学术框架。\n\n接下来是第五条。Apriel Agent企业微调预览。开源社区最新推出了基于谷歌Gemma 4模型后训练而成的企业级智能体Apriel Agent。研究团队展示了一套极其高效的微调方案，仅消耗了约一万两千五百个GPU小时的算力资源，就在保留基础模型通用能力的同时，把复杂的企业级工作流自动化能力提升到了新高度。这为企业定制专有Agent提供了一条低成本的高效路线。\n\n现在进入下半场，第六条消息。英伟达Nemotron 3.5提升分发。英伟达团队介绍了如何对旗下的Nemotron 3.5决策模型进行针对性微调，以解决多Agent系统中的模型交接难题。在复杂工作流中，不同子任务往往需要不同擅长的模型来处理。通过这一决策微调方案，大模型能够更加准确地判断何时将任务无缝切换给另一个专精模型，从而大幅降低由于交接失误导致的任务中断或效率损失。\n\n第七条。vLLM推理框架支持Molmo 3。高性能推理引擎vLLM今天宣布完成对多模态模型Molmo 3的深度适配，新增了像素级图像分割与无文本图像指针等前沿视觉交互功能。这意味着开发者现在可以直接通过高效的vLLM框架部署具有强大视觉定位能力的多模态Agent，在保持极高吞吐量和低延迟的同时，大幅提升了图像理解与操作的精准度。\n\n接着看第八条。OpenAI发布企业AI应用报告。OpenAI今天发布了年度企业级AI应用报告。报告显示，在过去一年里，全球企业的AI应用规模实现了翻倍增长，AI Agent更是渗透到了各行各业的关键业务流程中。但报告同时警示，前沿企业与传统企业在数字化能力和AI融合深度上的差距正在加速拉大。能否全面拥抱Agent架构，将决定企业在下一阶段的竞争成败。\n\n第九条消息。SmolSwarm自蒸馏多智能体。Hugging Face开源社区推出了名为SmolSwarm的新项目，展示了小模型如何通过自蒸馏技术学会高效率的群体协作。传统多智能体协作通常依赖庞大的大模型进行调度，成本极高。而SmolSwarm通过让多个轻量级小模型在交互中互相学习蒸馏，在极低资源消耗下实现了媲美复杂系统的团队协作能力，为群体智能落地打开了全新思路。\n\n来看今天的最后一条，第十条。谷歌推出生物医学嵌入模型。谷歌发布了专门面向生物医学领域的EmbeddingGemma模型。这是一套用于知识检索与文本向量化的专门嵌入模型，经过了大量专业医学文献与临床数据的训练。它可以帮助医疗研发机构和AI应用更快、更准地从海量论文及病例中检索关键信息，为AI在医疗健康、新药研发等高门槛领域的深度落地提供了坚实的基础设施。\n\n好了，以上就是今天AI早报的全部内容。纵观今天这十条新闻，AI正朝着更高效、更专业和强协作的方向快速演进。感谢您的收听，我们明天早上同一时间，再见！"
+  },
+  {
     "date": "2026-12-17",
     "title": "AI早报 12月17日｜谷歌前沿模型发布与机器流量过半",
     "summary": "今日AI早报带您关注谷歌在安全、语音及决策领域的三个重磅模型发布；FTC推动谷歌支付十亿美元和解；网络机器流量首次反超人类；医疗AI在真实CT诊断中的破防局限；以及Adobe退让允许关闭AI。",

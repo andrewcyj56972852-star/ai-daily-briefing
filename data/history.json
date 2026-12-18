@@ -49,7 +49,17 @@
     "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports": "2026-12-17",
     "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai": "2026-12-17",
     "https://huggingface.co/papers/2612.22969": "2026-12-17",
-    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": "2026-12-17"
+    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": "2026-12-17",
+    "https://mistral.ai/news/mistral-5": "2026-12-18",
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": "2026-12-18",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium": "2026-12-18",
+    "https://anthropic.com/conjectures": "2026-12-18",
+    "https://huggingface.co/papers/2612.25636": "2026-12-18",
+    "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": "2026-12-18",
+    "https://huggingface.co/blog/allenai/molmo3-vllm": "2026-12-18",
+    "https://openai.com/index/enterprise-ai-in-2027": "2026-12-18",
+    "https://huggingface.co/blog/smolswarm": "2026-12-18",
+    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": "2026-12-18"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -151,6 +161,26 @@
     "skillrefiner offline skill refinement from historical agent traces": "2026-12-17",
     "skillrefiner 论文提出智能体技能离线优化新方案": "2026-12-17",
     "how gemini 4 is helping scientists accelerate their research": "2026-12-17",
-    "谷歌展示 gemini 4 在多学科前沿科学研究中的跨越突破": "2026-12-17"
+    "谷歌展示 gemini 4 在多学科前沿科学研究中的跨越突破": "2026-12-17",
+    "mistral 5 nano and flash": "2026-12-18",
+    "mistral 5 nano与flash发布": "2026-12-18",
+    "pushing the frontier of natural conversations with gemini live 1 and gemini live duplex 1": "2026-12-18",
+    "gemini live duplex 1突破": "2026-12-18",
+    "advancing frontier cyber defense with gemini titanium": "2026-12-18",
+    "gemini titanium安全模型发布": "2026-12-18",
+    "claude conjectures": "2026-12-18",
+    "anthropic发布前沿猜想报告": "2026-12-18",
+    "apriel agent preview efficient post training for enterprise agents": "2026-12-18",
+    "apriel agent企业微调预览": "2026-12-18",
+    "fine tuning nvidia nemotron 3 5 decision for model handoff in agents": "2026-12-18",
+    "英伟达nemotron 3 5提升分发": "2026-12-18",
+    "adding segmentation and text free pointing to vllm for molmo 3": "2026-12-18",
+    "vllm推理框架支持molmo 3": "2026-12-18",
+    "ai use is accelerating so is the gap between companies": "2026-12-18",
+    "openai发布企业ai应用报告": "2026-12-18",
+    "smolswarm learning to collaborate through self distillation": "2026-12-18",
+    "smolswarm自蒸馏多智能体": "2026-12-18",
+    "introducing embeddinggemma for biomedicine": "2026-12-18",
+    "谷歌推出生物医学嵌入模型": "2026-12-18"
   }
 }
