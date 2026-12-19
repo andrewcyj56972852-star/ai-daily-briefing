@@ -9,7 +9,7 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Fri, 18 Dec 2026 01:38:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:28:09 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -26,6 +26,44 @@
       <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
     </image>
     <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 12月19日｜全双工视听交互上线，专有算力与代理工具齐突破</title>
+      <guid isPermaLink="false">ai-trend-radar-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 09:28:09 +0800</pubDate>
+      <description><![CDATA[<p>本期早报带来 OpenAI 全双工视频模型 GPT-Live-1.2 的重磅发布，谷歌低调推出的 Gemini Helium，Anthropic 开源的 Agent 语言 Rattle，以及算力芯片、本地推理与具身智能基准的前沿突破。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] OpenAI发布GPT-Live-1.2支持全双工实时视频交互</strong>：ChatGPT突破单向对话，实现实时视听全双工流式交互。 — <a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI Official</a></li>
+<li><strong>[大模型] 谷歌发布Gemini Helium模型引发开发者热议</strong>：谷歌秘密上线新型模型，凭借出色的轻量化性能迅速登顶科技社区。 — <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Hacker News</a></li>
+<li><strong>[AI Agent] Anthropic开源专门针对AI智能体的Rattle语言</strong>：Anthropic推出全新专用编程语言，旨在大幅提升智能体逻辑可控性。 — <a href="https://github.com/anthropics/rattle">Hacker News</a></li>
+<li><strong>[算力硬件] OpenAI联合Etched在专用芯片上实现极速推理</strong>：硬件初创公司算力突破，28小时内将推理吞吐极限提升至九成以上。 — <a href="https://openai.com/index/faster-inference-with-etched">OpenAI Official</a></li>
+<li><strong>[开源生态] Meta发布Muse Glimmer 1.5多模态模型</strong>：Meta开源300亿参数多模态模型，大幅提升图像生成与理解质量。 — <a href="https://dev.meta.ai/models/muse-glimmer">Hacker News</a></li>
+<li><strong>[开源生态] 单张老显卡消费级设备突破千亿模型百帧推理</strong>：极致优化引擎问世，单张消费级显卡即刻高帧率运行九百亿级大模型。 — <a href="https://github.com/V3sr/chonk.cpp">Hacker News</a></li>
+<li><strong>[AI Agent] OpenAI揭秘ChatGPT智能界面背后的架构革新</strong>：从单向对话框到动态交互界面，ChatGPT解析了其全新渲染架构。 — <a href="https://openai.com/index/how-we-built-intelligent-ui">OpenAI Official</a></li>
+<li><strong>[行业动态] 谷歌AI可解释性团队负责人离职引发行业关注</strong>：主导谷歌黑盒解释研究三年的核心科学家离职，行业聚焦安全研发流向。 — <a href="https://twitter.com/NeelNanda5/status/2134011578966216936">Hacker News</a></li>
+<li><strong>[前沿论文] 机器人与通用智能基准ARC-AGI扩展至3D物理环境</strong>：全新3D具身智能基准发布，挑战模型从抽象目标到三维物理操作的能力。 — <a href="https://huggingface.co/papers/2612.28817">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] 谷歌Gemini成功推导未知数学定理证明</strong>：谷歌展示Gemini在高等数学领域的自动推理与定理发现新进展。 — <a href="https://research.google/blog/mathematical-proof-discovery-with-gemini/">Google Research Blog</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>本期早报带来 OpenAI 全双工视频模型 GPT-Live-1.2 的重磅发布，谷歌低调推出的 Gemini Helium，Anthropic 开源的 Agent 语言 Rattle，以及算力芯片、本地推理与具身智能基准的前沿突破。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] OpenAI发布GPT-Live-1.2支持全双工实时视频交互</strong>：ChatGPT突破单向对话，实现实时视听全双工流式交互。 — <a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI Official</a></li>
+<li><strong>[大模型] 谷歌发布Gemini Helium模型引发开发者热议</strong>：谷歌秘密上线新型模型，凭借出色的轻量化性能迅速登顶科技社区。 — <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Hacker News</a></li>
+<li><strong>[AI Agent] Anthropic开源专门针对AI智能体的Rattle语言</strong>：Anthropic推出全新专用编程语言，旨在大幅提升智能体逻辑可控性。 — <a href="https://github.com/anthropics/rattle">Hacker News</a></li>
+<li><strong>[算力硬件] OpenAI联合Etched在专用芯片上实现极速推理</strong>：硬件初创公司算力突破，28小时内将推理吞吐极限提升至九成以上。 — <a href="https://openai.com/index/faster-inference-with-etched">OpenAI Official</a></li>
+<li><strong>[开源生态] Meta发布Muse Glimmer 1.5多模态模型</strong>：Meta开源300亿参数多模态模型，大幅提升图像生成与理解质量。 — <a href="https://dev.meta.ai/models/muse-glimmer">Hacker News</a></li>
+<li><strong>[开源生态] 单张老显卡消费级设备突破千亿模型百帧推理</strong>：极致优化引擎问世，单张消费级显卡即刻高帧率运行九百亿级大模型。 — <a href="https://github.com/V3sr/chonk.cpp">Hacker News</a></li>
+<li><strong>[AI Agent] OpenAI揭秘ChatGPT智能界面背后的架构革新</strong>：从单向对话框到动态交互界面，ChatGPT解析了其全新渲染架构。 — <a href="https://openai.com/index/how-we-built-intelligent-ui">OpenAI Official</a></li>
+<li><strong>[行业动态] 谷歌AI可解释性团队负责人离职引发行业关注</strong>：主导谷歌黑盒解释研究三年的核心科学家离职，行业聚焦安全研发流向。 — <a href="https://twitter.com/NeelNanda5/status/2134011578966216936">Hacker News</a></li>
+<li><strong>[前沿论文] 机器人与通用智能基准ARC-AGI扩展至3D物理环境</strong>：全新3D具身智能基准发布，挑战模型从抽象目标到三维物理操作的能力。 — <a href="https://huggingface.co/papers/2612.28817">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] 谷歌Gemini成功推导未知数学定理证明</strong>：谷歌展示Gemini在高等数学领域的自动推理与定理发现新进展。 — <a href="https://research.google/blog/mathematical-proof-discovery-with-gemini/">Google Research Blog</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>本期早报带来 OpenAI 全双工视频模型 GPT-Live-1.2 的重磅发布，谷歌低调推出的 Gemini Helium，Anthropic 开源的 Agent 语言 Rattle，以及算力芯片、本地推理与具身智能基准的前沿突破。</itunes:summary>
+      <itunes:duration>06:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-19.mp3" length="2406528" type="audio/mpeg" />
+    </item>
     <item>
       <title>AI早报 12月18日｜Mistral 5双星闪耀与Gemini原生对话突破</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-18</guid>

@@ -1,5 +1,118 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "AI早报 12月19日｜全双工视听交互上线，专有算力与代理工具齐突破",
+    "summary": "本期早报带来 OpenAI 全双工视频模型 GPT-Live-1.2 的重磅发布，谷歌低调推出的 Gemini Helium，Anthropic 开源的 Agent 语言 Rattle，以及算力芯片、本地推理与具身智能基准的前沿突破。",
+    "published_at": "2026-12-19T09:28:09.046665+08:00",
+    "audio_file": "episodes/2026-12-19.mp3",
+    "audio_bytes": 2406528,
+    "duration_sec": 401,
+    "voice": "zh-CN-YunxiNeural",
+    "items": [
+      {
+        "rank": 1,
+        "category": "大模型",
+        "title_zh": "OpenAI发布GPT-Live-1.2支持全双工实时视频交互",
+        "title_en": "GPT‑Live‑1.2 with full-duplex video",
+        "one_liner": "ChatGPT突破单向对话，实现实时视听全双工流式交互。",
+        "spoken_segment": "OpenAI正式推出了GPT-Live-1.2模型，为ChatGPT和开发者接口同步带去了全双工视频能力。简单来说，现在它不仅能实时听你说话并作出回应，还能同时“看见”你通过摄像头展示的实时画面。这种全双工交互打破了以往必须等待模型处理完上一帧的迟滞感，让人机视觉与语音沟通像面对面交谈一样流畅自然。",
+        "source": "OpenAI Official",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2"
+      },
+      {
+        "rank": 2,
+        "category": "大模型",
+        "title_zh": "谷歌发布Gemini Helium模型引发开发者热议",
+        "title_en": "Gemini Helium",
+        "one_liner": "谷歌秘密上线新型模型，凭借出色的轻量化性能迅速登顶科技社区。",
+        "spoken_segment": "谷歌今天低调发布了Gemini家族的新成员Helium模型，迅速在开发者社区引发了极高的讨论度。虽然谷歌尚未披露全部底层架构细节，但社区实测显示，该模型在推理速度与计算资源消耗之间取得了惊人的平衡。不少开发者表示，Helium在处理高频轻量任务时的表现，极大地降低了端侧和边缘设备的调用成本。",
+        "source": "Hacker News",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      },
+      {
+        "rank": 3,
+        "category": "AI Agent",
+        "title_zh": "Anthropic开源专门针对AI智能体的Rattle语言",
+        "title_en": "Anthropic's Rattle Language",
+        "one_liner": "Anthropic推出全新专用编程语言，旨在大幅提升智能体逻辑可控性。",
+        "spoken_segment": "Anthropic在代码托管平台上开源了一门名为Rattle的全新编程语言。这门语言专为编写复杂AI智能体和自动化工作流而设计。随着AI开始接管更多高风险任务，传统代码的确定性保障显得尤为关键。Rattle通过引入形式化验证机制，帮助开发者在编译阶段就能捕获智能体可能出现的逻辑漏洞，为下一代AI代理软件打下坚实基础。",
+        "source": "Hacker News",
+        "url": "https://github.com/anthropics/rattle"
+      },
+      {
+        "rank": 4,
+        "category": "算力硬件",
+        "title_zh": "OpenAI联合Etched在专用芯片上实现极速推理",
+        "title_en": "From better models to faster inference with Etched",
+        "one_liner": "硬件初创公司算力突破，28小时内将推理吞吐极限提升至九成以上。",
+        "spoken_segment": "OpenAI展示了与AI芯片初创公司Etched的最新合作进展。双方研究人员仅用了二十八个小时，就为专为大模型打造的Sohu芯片编写并优化好了最新的算子，成功跑出了预计理论性能极限的九成七。这一突破证明了定制化专用芯片在应对超大规模推理时的巨大成本和速度优势，预示着算力市场格局正在加速演变。",
+        "source": "OpenAI Official",
+        "url": "https://openai.com/index/faster-inference-with-etched"
+      },
+      {
+        "rank": 5,
+        "category": "开源生态",
+        "title_zh": "Meta发布Muse Glimmer 1.5多模态模型",
+        "title_en": "Muse Glimmer 1.5",
+        "one_liner": "Meta开源300亿参数多模态模型，大幅提升图像生成与理解质量。",
+        "spoken_segment": "Meta在开源社区抱抱脸平台上更新了Muse Glimmer 1.5模型，拥有约三百亿参数。这款模型主打图像生成与视觉理解的结合，在保持极高细节生成能力的同时，大幅降低了推理显存占用。社区普遍认为，Meta持续的开源策略为中小型创业公司和个人开发者提供了能直接对标顶级商业模型的优质基础设施。",
+        "source": "Hacker News",
+        "url": "https://dev.meta.ai/models/muse-glimmer"
+      },
+      {
+        "rank": 6,
+        "category": "开源生态",
+        "title_zh": "单张老显卡消费级设备突破千亿模型百帧推理",
+        "title_en": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+        "one_liner": "极致优化引擎问世，单张消费级显卡即刻高帧率运行九百亿级大模型。",
+        "spoken_segment": "极客社区出现了一项引人注目的端侧推理突破。开发者通过最新开源的优化框架引擎，在单张上世代的消费级显卡RTX 3090上，让九百五十亿参数的Mistral 5 Nano模型跑出了每秒超过一百零七个字符的高速响应。这项技术通过极致的内存压缩与量化调度，让普通个人电脑离本地无缝运行超大模型更近了一步。",
+        "source": "Hacker News",
+        "url": "https://github.com/V3sr/chonk.cpp"
+      },
+      {
+        "rank": 7,
+        "category": "AI Agent",
+        "title_zh": "OpenAI揭秘ChatGPT智能界面背后的架构革新",
+        "title_en": "How we built Intelligent UI in ChatGPT",
+        "one_liner": "从单向对话框到动态交互界面，ChatGPT解析了其全新渲染架构。",
+        "spoken_segment": "OpenAI深度解密了ChatGPT近期推出的智能UI界面底层原理。传统的AI对话窗口正在向动态生成的交互界面演进。OpenAI通过全新的响应数据格式、服务端编译器以及客户端原生渲染引擎，实现了模型根据生成内容动态创建表格、图表乃至交互按钮的能力。这意味着AI不再只是给出一段文本，而是能随时为你定制一套最顺手的专属软件界面。",
+        "source": "OpenAI Official",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui"
+      },
+      {
+        "rank": 8,
+        "category": "行业动态",
+        "title_zh": "谷歌AI可解释性团队负责人离职引发行业关注",
+        "title_en": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+        "one_liner": "主导谷歌黑盒解释研究三年的核心科学家离职，行业聚焦安全研发流向。",
+        "spoken_segment": "谷歌AI可解释性研究团队负责人尼尔·南达宣布离职。他在过去三年中一直带领团队致力于破解大模型的黑盒难题，试图从神经元层面理解AI如何思考。他的离职不仅在学术界引发反响，也让外界再次讨论各大科技巨头在追求模型性能提升的同时，对底层AI安全与可解释性研究的资源倾斜是否足够。",
+        "source": "Hacker News",
+        "url": "https://twitter.com/NeelNanda5/status/2134011578966216936"
+      },
+      {
+        "rank": 9,
+        "category": "前沿论文",
+        "title_zh": "机器人与通用智能基准ARC-AGI扩展至3D物理环境",
+        "title_en": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+        "one_liner": "全新3D具身智能基准发布，挑战模型从抽象目标到三维物理操作的能力。",
+        "spoken_segment": "AI领域著名的通用人工智能测试基准ARC正式推出了三维物理版本ARC-AGI-3D。研究团队构建了涵盖五大领域、四十八项复杂任务的仿真物理场景。模型不仅要理解人类极其抽象的指令目标，还要在三维空间中通过第一视角控制机器人完成物理操作。这一基准的问世，将极大地加速具身智能和机器人从纯文本认知迈向真实世界交互的进程。",
+        "source": "Hugging Face Daily Papers",
+        "url": "https://huggingface.co/papers/2612.28817"
+      },
+      {
+        "rank": 10,
+        "category": "前沿论文",
+        "title_zh": "谷歌Gemini成功推导未知数学定理证明",
+        "title_en": "Mathematical proof discovery with Gemini",
+        "one_liner": "谷歌展示Gemini在高等数学领域的自动推理与定理发现新进展。",
+        "spoken_segment": "谷歌研究团队发布了Gemini在高等数学前沿领域的最新突破。通过结合形式化验证与符号推理，Gemini不仅能够辅助人类学者校验极其繁复的算式，甚至能够自主发现并推导未解决数学问题的中间步骤证明。这一进展展示了AI正逐步摆脱单纯的模式匹配，开始具备在高度抽象的符号体系中进行真正科学探索的能力。",
+        "source": "Google Research Blog",
+        "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+      }
+    ],
+    "transcript": "各位朋友早上好！今天是2026年12月19日，欢迎收听今天的AI科技早报。今天AI世界迎来了不少重量级动态：OpenAI震撼上线了全双工视频模型，让视听交互彻底实现无缝实时沟通；谷歌与Anthropic也各自放出了全新模型与Agent开发工具；此外，算力芯片和本地大模型推理也取得了历史性突破。接下来，让我们用几分钟时间，一览今天的全球AI核心进展。\n\n来看今天的第一条重磅消息。OpenAI发布GPT-Live-1.2支持全双工实时视频交互。OpenAI正式推出了GPT-Live-1.2模型，为ChatGPT和开发者接口同步带去了全双工视频能力。简单来说，现在它不仅能实时听你说话并作出回应，还能同时“看见”你通过摄像头展示的实时画面。这种全双工交互打破了以往必须等待模型处理完上一帧的迟滞感，让人机视觉与语音沟通像面对面交谈一样流畅自然。\n\n接着看第二条。谷歌发布Gemini Helium模型引发开发者热议。谷歌今天低调发布了Gemini家族的新成员Helium模型，迅速在开发者社区引发了极高的讨论度。虽然谷歌尚未披露全部底层架构细节，但社区实测显示，该模型在推理速度与计算资源消耗之间取得了惊人的平衡。不少开发者表示，Helium在处理高频轻量任务时的表现，极大地降低了端侧和边缘设备的调用成本。\n\n第三条消息。Anthropic开源专门针对AI智能体的Rattle语言。Anthropic在代码托管平台上开源了一门名为Rattle的全新编程语言。这门语言专为编写复杂AI智能体和自动化工作流而设计。随着AI开始接管更多高风险任务，传统代码的确定性保障显得尤为关键。Rattle通过引入形式化验证机制，帮助开发者在编译阶段就能捕获智能体可能出现的逻辑漏洞，为下一代AI代理软件打下坚实基础。\n\n来看第四条。OpenAI联合Etched在专用芯片上实现极速推理。OpenAI展示了与AI芯片初创公司Etched的最新合作进展。双方研究人员仅用了二十八个小时，就为专为大模型打造的Sohu芯片编写并优化好了最新的算子，成功跑出了预计理论性能极限的九成七。这一突破证明了定制化专用芯片在应对超大规模推理时的巨大成本和速度优势，预示着算力市场格局正在加速演变。\n\n接下来是第五条。Meta发布Muse Glimmer 1.5多模态模型。Meta在开源社区抱抱脸平台上更新了Muse Glimmer 1.5模型，拥有约三百亿参数。这款模型主打图像生成与视觉理解的结合，在保持极高细节生成能力的同时，大幅降低了推理显存占用。社区普遍认为，Meta持续的开源策略为中小型创业公司和个人开发者提供了能直接对标顶级商业模型的优质基础设施。\n\n现在进入下半场，第六条消息。单张老显卡消费级设备突破千亿模型百帧推理。极客社区出现了一项引人注目的端侧推理突破。开发者通过最新开源的优化框架引擎，在单张上世代的消费级显卡RTX 3090上，让九百五十亿参数的Mistral 5 Nano模型跑出了每秒超过一百零七个字符的高速响应。这项技术通过极致的内存压缩与量化调度，让普通个人电脑离本地无缝运行超大模型更近了一步。\n\n第七条。OpenAI揭秘ChatGPT智能界面背后的架构革新。OpenAI深度解密了ChatGPT近期推出的智能UI界面底层原理。传统的AI对话窗口正在向动态生成的交互界面演进。OpenAI通过全新的响应数据格式、服务端编译器以及客户端原生渲染引擎，实现了模型根据生成内容动态创建表格、图表乃至交互按钮的能力。这意味着AI不再只是给出一段文本，而是能随时为你定制一套最顺手的专属软件界面。\n\n接着看第八条。谷歌AI可解释性团队负责人离职引发行业关注。谷歌AI可解释性研究团队负责人尼尔·南达宣布离职。他在过去三年中一直带领团队致力于破解大模型的黑盒难题，试图从神经元层面理解AI如何思考。他的离职不仅在学术界引发反响，也让外界再次讨论各大科技巨头在追求模型性能提升的同时，对底层AI安全与可解释性研究的资源倾斜是否足够。\n\n第九条消息。机器人与通用智能基准ARC-AGI扩展至3D物理环境。AI领域著名的通用人工智能测试基准ARC正式推出了三维物理版本ARC-AGI-3D。研究团队构建了涵盖五大领域、四十八项复杂任务的仿真物理场景。模型不仅要理解人类极其抽象的指令目标，还要在三维空间中通过第一视角控制机器人完成物理操作。这一基准的问世，将极大地加速具身智能和机器人从纯文本认知迈向真实世界交互的进程。\n\n来看今天的最后一条，第十条。谷歌Gemini成功推导未知数学定理证明。谷歌研究团队发布了Gemini在高等数学前沿领域的最新突破。通过结合形式化验证与符号推理，Gemini不仅能够辅助人类学者校验极其繁复的算式，甚至能够自主发现并推导未解决数学问题的中间步骤证明。这一进展展示了AI正逐步摆脱单纯的模式匹配，开始具备在高度抽象的符号体系中进行真正科学探索的能力。\n\n以上就是今天AI领域的十条重磅新闻。从全双工视听交互到硬件算力优化，再到智能体语言与具身智能基准，我们能清晰看到，AI正朝着更实时、更具实操性以及更高算力效率的未来加速迈进。感谢您的收听，祝您今天工作顺利，我们明天早上同一时间再见！"
+  },
+  {
     "date": "2026-12-18",
     "title": "AI早报 12月18日｜Mistral 5双星闪耀与Gemini原生对话突破",
     "summary": "今日AI精选：Mistral重磅推出5代Nano与Flash轻量模型；谷歌DeepMind发布Gemini Live Duplex 1与网络安全模型Titanium；Anthropic发表Claude前沿猜想；还有多智能体协作与企业级Agent最新突破。",
