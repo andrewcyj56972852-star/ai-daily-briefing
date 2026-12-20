@@ -9,7 +9,7 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Sat, 19 Dec 2026 01:28:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:08:49 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -26,6 +26,44 @@
       <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
     </image>
     <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 12月20日｜Anthropic限制科研引争议，智能体全速接管实验室</title>
+      <guid isPermaLink="false">ai-trend-radar-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 09:08:49 +0800</pubDate>
+      <description><![CDATA[<p>今日AI核心看点：Anthropic收紧科研限制引爆开源与学术界激烈抗议；前员工揭露巨头安全妥协内幕；FEAL基准开启实验室AI实操考核；谷歌发布2026智能体年度回顾；FAA空管AI系统仓促落地引发争议。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[行业动态] Anthropic收紧科研限制引抗议</strong>：Anthropic对生物等前沿研究收紧安全防护，引发开源社区与学者强烈抵制。 — <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic Official</a></li>
+<li><strong>[行业动态] 前员工揭露AI巨头安全让位竞争</strong>：前员工爆料OpenAI与Anthropic为商业抢跑，将安全承诺抛在脑后。 — <a href="https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety">NPR</a></li>
+<li><strong>[AI Agent] OpenAI衡量科研智能体人类监督</strong>：OpenAI量化人类在自主科研智能体决策中的实际控制力与监督盲区。 — <a href="https://openai.com/index/human-oversight-of-ai-research">OpenAI Official</a></li>
+<li><strong>[前沿论文] FEAL评测基准：实验室AI实操大考</strong>：首个针对自主实验室智能体的评估基准发布，严测异常识别与实操纠错能力。 — <a href="https://huggingface.co/papers/2612.25628">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 谷歌发布2026年AI研发全景回顾</strong>：谷歌总结2026：从大语言模型全面跨入具身与多模态智能体新纪元。 — <a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/">Google AI Blog</a></li>
+<li><strong>[开源生态] 千问4推出单适配器智能体代码微调</strong>：通义千问4开源高能LoRA适配方案，一个轻量权重搞定全推理级代码编写。 — <a href="https://huggingface.co/blog/qwen4-harness-adapters">Hugging Face Blog</a></li>
+<li><strong>[前沿论文] A平方JEPA赋予世界模型因果推理</strong>：联合嵌入预测架构新升级，让具身智能体能够准确预测自身动作的因果后果。 — <a href="https://huggingface.co/papers/2612.28528">Hugging Face Daily Papers</a></li>
+<li><strong>[AI Agent] 策略引导任务合成打造自进化搜索AI</strong>：全新后训练方法让搜索智能体自主合成复杂任务，实现能力自演进。 — <a href="https://huggingface.co/papers/2612.28290">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] OctoPhys解耦并发事件消除视频错乱</strong>：视频生成新突破，利用正交解耦解决多物理事件同时发生时的逻辑穿帮。 — <a href="https://huggingface.co/papers/2612.29445">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] FAA空管AI系统仓促上线引混乱</strong>：美空管局内部爆料智能调度系统仓促上马，引发前线管制员巨大困扰与安全担忧。 — <a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/">TechCrunch AI</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>今日AI核心看点：Anthropic收紧科研限制引爆开源与学术界激烈抗议；前员工揭露巨头安全妥协内幕；FEAL基准开启实验室AI实操考核；谷歌发布2026智能体年度回顾；FAA空管AI系统仓促落地引发争议。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[行业动态] Anthropic收紧科研限制引抗议</strong>：Anthropic对生物等前沿研究收紧安全防护，引发开源社区与学者强烈抵制。 — <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic Official</a></li>
+<li><strong>[行业动态] 前员工揭露AI巨头安全让位竞争</strong>：前员工爆料OpenAI与Anthropic为商业抢跑，将安全承诺抛在脑后。 — <a href="https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety">NPR</a></li>
+<li><strong>[AI Agent] OpenAI衡量科研智能体人类监督</strong>：OpenAI量化人类在自主科研智能体决策中的实际控制力与监督盲区。 — <a href="https://openai.com/index/human-oversight-of-ai-research">OpenAI Official</a></li>
+<li><strong>[前沿论文] FEAL评测基准：实验室AI实操大考</strong>：首个针对自主实验室智能体的评估基准发布，严测异常识别与实操纠错能力。 — <a href="https://huggingface.co/papers/2612.25628">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 谷歌发布2026年AI研发全景回顾</strong>：谷歌总结2026：从大语言模型全面跨入具身与多模态智能体新纪元。 — <a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/">Google AI Blog</a></li>
+<li><strong>[开源生态] 千问4推出单适配器智能体代码微调</strong>：通义千问4开源高能LoRA适配方案，一个轻量权重搞定全推理级代码编写。 — <a href="https://huggingface.co/blog/qwen4-harness-adapters">Hugging Face Blog</a></li>
+<li><strong>[前沿论文] A平方JEPA赋予世界模型因果推理</strong>：联合嵌入预测架构新升级，让具身智能体能够准确预测自身动作的因果后果。 — <a href="https://huggingface.co/papers/2612.28528">Hugging Face Daily Papers</a></li>
+<li><strong>[AI Agent] 策略引导任务合成打造自进化搜索AI</strong>：全新后训练方法让搜索智能体自主合成复杂任务，实现能力自演进。 — <a href="https://huggingface.co/papers/2612.28290">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] OctoPhys解耦并发事件消除视频错乱</strong>：视频生成新突破，利用正交解耦解决多物理事件同时发生时的逻辑穿帮。 — <a href="https://huggingface.co/papers/2612.29445">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] FAA空管AI系统仓促上线引混乱</strong>：美空管局内部爆料智能调度系统仓促上马，引发前线管制员巨大困扰与安全担忧。 — <a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/">TechCrunch AI</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>今日AI核心看点：Anthropic收紧科研限制引爆开源与学术界激烈抗议；前员工揭露巨头安全妥协内幕；FEAL基准开启实验室AI实操考核；谷歌发布2026智能体年度回顾；FAA空管AI系统仓促落地引发争议。</itunes:summary>
+      <itunes:duration>07:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-20.mp3" length="2625264" type="audio/mpeg" />
+    </item>
     <item>
       <title>AI早报 12月19日｜全双工视听交互上线，专有算力与代理工具齐突破</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-19</guid>

@@ -1,5 +1,118 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "AI早报 12月20日｜Anthropic限制科研引争议，智能体全速接管实验室",
+    "summary": "今日AI核心看点：Anthropic收紧科研限制引爆开源与学术界激烈抗议；前员工揭露巨头安全妥协内幕；FEAL基准开启实验室AI实操考核；谷歌发布2026智能体年度回顾；FAA空管AI系统仓促落地引发争议。",
+    "published_at": "2026-12-20T09:08:49.087052+08:00",
+    "audio_file": "episodes/2026-12-20.mp3",
+    "audio_bytes": 2625264,
+    "duration_sec": 438,
+    "voice": "zh-CN-YunxiNeural",
+    "items": [
+      {
+        "rank": 1,
+        "category": "行业动态",
+        "title_zh": "Anthropic收紧科研限制引抗议",
+        "title_en": "Expanding our safeguards on AI research",
+        "one_liner": "Anthropic对生物等前沿研究收紧安全防护，引发开源社区与学者强烈抵制。",
+        "spoken_segment": "Anthropic官方突然宣布，全面收紧旗下模型在AI科研和生物医药领域的安全护栏。这篇公告直接在科研圈和开源社区捅了马蜂窝。大批一线生物计算学者和著名学者纷纷发声指责，甚至有开发者在开源代码里专门加上禁止克劳德调用的协议。抗议者认为，过度的安全审查不仅没有真正降低风险，反而在扼杀科研自由，甚至涉嫌以安全为名限制学术界与竞品的研发步伐。大模型安全与科学开放的博弈已经彻底公开化。",
+        "source": "Anthropic Official",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      },
+      {
+        "rank": 2,
+        "category": "行业动态",
+        "title_zh": "前员工揭露AI巨头安全让位竞争",
+        "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "one_liner": "前员工爆料OpenAI与Anthropic为商业抢跑，将安全承诺抛在脑后。",
+        "spoken_segment": "多家外媒今天刊登重磅调查报道，多位来自OpenAI和Anthropic的离职核心员工实名揭露，两家曾经标榜安全至上的顶尖机构，如今在白热化的商业竞速中，正系统性地把模型安全让位于产品发布节奏。爆料指出，内部许多关键的安全评估被大幅压缩甚至绕过，只为了赶在对手之前推出能力更强的下一代基座。这篇报道让两家机构原本设立的安全信任形象遭遇了严峻考验。",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+      },
+      {
+        "rank": 3,
+        "category": "AI Agent",
+        "title_zh": "OpenAI衡量科研智能体人类监督",
+        "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "one_liner": "OpenAI量化人类在自主科研智能体决策中的实际控制力与监督盲区。",
+        "spoken_segment": "当智能体开始替人类做科学实验，我们到底还能管住多少？OpenAI今天发布了一项重要研究，专门量化科学家在智能体自主研发闭环中的监督能力。团队系统追踪了智能体在实验设计、代码编写到数据解读的全流程决策，结果发现，随着智能体自主调用工具复杂度的飙升，人类研究员能够准确发现其隐蔽设计缺陷的比例正在显著下降。这项研究为未来如何给自主科研AI设计有效刹车机制敲响了警钟。",
+        "source": "OpenAI Official",
+        "url": "https://openai.com/index/human-oversight-of-ai-research"
+      },
+      {
+        "rank": 4,
+        "category": "前沿论文",
+        "title_zh": "FEAL评测基准：实验室AI实操大考",
+        "title_en": "FEAL: The First Exam for Agentic Laboratories",
+        "one_liner": "首个针对自主实验室智能体的评估基准发布，严测异常识别与实操纠错能力。",
+        "spoken_segment": "由多家科研机构联合推出的FEAL基准今天正式亮相，这是全球首个专门给自主科研实验室智能体设立的资格大考。现在的AI不仅能提假设，还能直接驱动机械臂和仪器进行实验，这就要求模型不仅会算，还要能看出实验仪器到底有没有出故障。FEAL重点考察智能体在面对样本污染、仪器空白读数等突发异常时的纠错决策。测试表明，现有最先进的模型在真正动手做实验时，依然存在严重的常识性误判。",
+        "source": "Hugging Face Daily Papers",
+        "url": "https://huggingface.co/papers/2612.25628"
+      },
+      {
+        "rank": 5,
+        "category": "行业动态",
+        "title_zh": "谷歌发布2026年AI研发全景回顾",
+        "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "one_liner": "谷歌总结2026：从大语言模型全面跨入具身与多模态智能体新纪元。",
+        "spoken_segment": "谷歌官方今天发布了2026年度AI科研全景回顾，将过去一年正式定义为智能体时代的全面降临。回顾中重点展示了Gemini高阶推理模型与开源Gemma四代带来的技术跃迁，并深度盘点了具身智能机器人在家庭与实验场景的多项突破。谷歌指出，AI已经彻底告别了被动等待提示词的对话框形态，正在转变为具备自主环境感知、长周期规划以及跨物理世界操作的通用自主智能体。",
+        "source": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      },
+      {
+        "rank": 6,
+        "category": "开源生态",
+        "title_zh": "千问4推出单适配器智能体代码微调",
+        "title_en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "one_liner": "通义千问4开源高能LoRA适配方案，一个轻量权重搞定全推理级代码编写。",
+        "spoken_segment": "开源社区迎来极具实用价值的突破。基于通义千问4开源大模型的全新微调适配器今天正式发布。该方案打破了过去针对不同推理深度需要反复切换权重的限制，开发者只需要加载一个轻量级的低秩自适应模块，也就是单个LoRA适配器，就能让模型在常规补全、复杂架构设计以及自主多步调试等各种推理级别下游刃有余，让本地化部署智能体编程助手的门槛大幅下降。",
+        "source": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+      },
+      {
+        "rank": 7,
+        "category": "前沿论文",
+        "title_zh": "A平方JEPA赋予世界模型因果推理",
+        "title_en": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+        "one_liner": "联合嵌入预测架构新升级，让具身智能体能够准确预测自身动作的因果后果。",
+        "spoken_segment": "在世界模型与机器人规划领域，联合嵌入预测架构JEPA迎来重磅进化。新提出的A平方JEPA模型，成功让机器人从单纯猜测动作延续，进化到了能够推理动作带来的因果物理后果。过去的世界模型极度依赖专家示范，一旦环境超出经验就容易抓瞎。新技术通过在潜空间解耦动作动力学，使智能体即使在从未见过的全新环境下，也能根据目标自主推导出合理的操作动作路径。",
+        "source": "Hugging Face Daily Papers",
+        "url": "https://huggingface.co/papers/2612.28528"
+      },
+      {
+        "rank": 8,
+        "category": "AI Agent",
+        "title_zh": "策略引导任务合成打造自进化搜索AI",
+        "title_en": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+        "one_liner": "全新后训练方法让搜索智能体自主合成复杂任务，实现能力自演进。",
+        "spoken_segment": "面对超出训练数据范围的复杂未知问题，AI智能体该如何自主探索？最新论文提出了一种自进化搜索智能体训练框架。通过策略引导的任务合成，智能体能在缺乏海量人工标注的情况下，自我生成极具挑战性的多跳检索任务，并在长程搜索中学会综合多源证据与自主纠错。这种自监督进化模式大幅降低了高阶推理智能体的后训练成本，拓展了AI探索未知知识的边界。",
+        "source": "Hugging Face Daily Papers",
+        "url": "https://huggingface.co/papers/2612.28290"
+      },
+      {
+        "rank": 9,
+        "category": "前沿论文",
+        "title_zh": "OctoPhys解耦并发事件消除视频错乱",
+        "title_en": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+        "one_liner": "视频生成新突破，利用正交解耦解决多物理事件同时发生时的逻辑穿帮。",
+        "spoken_segment": "当前的AI视频生成虽然画面逼真，但在多个物理事件同时发生时，经常会出现张冠李戴的荒谬穿帮，比如左边的碰撞效果莫名其妙作用在右边的物体上。最新发布的OctoPhys模型通过正交解耦技术，在模型内部将并发的多条因果事件线清晰隔离开来。测试显示，该模型在多物体碰撞、流体与刚体交互等复杂场景中，展现出了极其严谨的物理规律表现力。",
+        "source": "Hugging Face Daily Papers",
+        "url": "https://huggingface.co/papers/2612.29445"
+      },
+      {
+        "rank": 10,
+        "category": "行业动态",
+        "title_zh": "FAA空管AI系统仓促上线引混乱",
+        "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "one_liner": "美空管局内部爆料智能调度系统仓促上马，引发前线管制员巨大困扰与安全担忧。",
+        "spoken_segment": "高危领域的AI落地再次拉响警报。一名美国联邦航空管理局的空中交通管制员作为吹哨人向媒体公开披露，官方仓促推行的全新AI调度辅助系统，已经在一线空管人员中引发了严重的困惑与挫败感。吹哨人指出，这套智能系统在繁忙空域中经常给出违背传统操作直觉的建议，缺乏与既有工作流的深度磨合，盲目推进不仅没有减轻压力，反而在高负荷的航空管制一线制造了新的安全隐患。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+      }
+    ],
+    "transcript": "早上好，今天是2026年12月20日星期六，欢迎收听今天的AI科技早报。今天科技圈最受关注的一场大地震，莫过于Anthropic全面收紧AI科研限制所引发的学术界强烈反弹。同时，OpenAI与谷歌在科研智能体与具身世界模型上又有最新突破，更有美国空管AI系统的惊险内幕被曝光。接下来几分钟，带你快速通晓全球AI前沿动态。\n\n来看今天的第一条重磅消息。Anthropic收紧科研限制引抗议。Anthropic官方突然宣布，全面收紧旗下模型在AI科研和生物医药领域的安全护栏。这篇公告直接在科研圈和开源社区捅了马蜂窝。大批一线生物计算学者和著名学者纷纷发声指责，甚至有开发者在开源代码里专门加上禁止克劳德调用的协议。抗议者认为，过度的安全审查不仅没有真正降低风险，反而在扼杀科研自由，甚至涉嫌以安全为名限制学术界与竞品的研发步伐。大模型安全与科学开放的博弈已经彻底公开化。\n\n接着看第二条。前员工揭露AI巨头安全让位竞争。多家外媒今天刊登重磅调查报道，多位来自OpenAI和Anthropic的离职核心员工实名揭露，两家曾经标榜安全至上的顶尖机构，如今在白热化的商业竞速中，正系统性地把模型安全让位于产品发布节奏。爆料指出，内部许多关键的安全评估被大幅压缩甚至绕过，只为了赶在对手之前推出能力更强的下一代基座。这篇报道让两家机构原本设立的安全信任形象遭遇了严峻考验。\n\n第三条消息。OpenAI衡量科研智能体人类监督。当智能体开始替人类做科学实验，我们到底还能管住多少？OpenAI今天发布了一项重要研究，专门量化科学家在智能体自主研发闭环中的监督能力。团队系统追踪了智能体在实验设计、代码编写到数据解读的全流程决策，结果发现，随着智能体自主调用工具复杂度的飙升，人类研究员能够准确发现其隐蔽设计缺陷的比例正在显著下降。这项研究为未来如何给自主科研AI设计有效刹车机制敲响了警钟。\n\n来看第四条。FEAL评测基准：实验室AI实操大考。由多家科研机构联合推出的FEAL基准今天正式亮相，这是全球首个专门给自主科研实验室智能体设立的资格大考。现在的AI不仅能提假设，还能直接驱动机械臂和仪器进行实验，这就要求模型不仅会算，还要能看出实验仪器到底有没有出故障。FEAL重点考察智能体在面对样本污染、仪器空白读数等突发异常时的纠错决策。测试表明，现有最先进的模型在真正动手做实验时，依然存在严重的常识性误判。\n\n接下来是第五条。谷歌发布2026年AI研发全景回顾。谷歌官方今天发布了2026年度AI科研全景回顾，将过去一年正式定义为智能体时代的全面降临。回顾中重点展示了Gemini高阶推理模型与开源Gemma四代带来的技术跃迁，并深度盘点了具身智能机器人在家庭与实验场景的多项突破。谷歌指出，AI已经彻底告别了被动等待提示词的对话框形态，正在转变为具备自主环境感知、长周期规划以及跨物理世界操作的通用自主智能体。\n\n现在进入下半场，第六条消息。千问4推出单适配器智能体代码微调。开源社区迎来极具实用价值的突破。基于通义千问4开源大模型的全新微调适配器今天正式发布。该方案打破了过去针对不同推理深度需要反复切换权重的限制，开发者只需要加载一个轻量级的低秩自适应模块，也就是单个LoRA适配器，就能让模型在常规补全、复杂架构设计以及自主多步调试等各种推理级别下游刃有余，让本地化部署智能体编程助手的门槛大幅下降。\n\n第七条。A平方JEPA赋予世界模型因果推理。在世界模型与机器人规划领域，联合嵌入预测架构JEPA迎来重磅进化。新提出的A平方JEPA模型，成功让机器人从单纯猜测动作延续，进化到了能够推理动作带来的因果物理后果。过去的世界模型极度依赖专家示范，一旦环境超出经验就容易抓瞎。新技术通过在潜空间解耦动作动力学，使智能体即使在从未见过的全新环境下，也能根据目标自主推导出合理的操作动作路径。\n\n接着看第八条。策略引导任务合成打造自进化搜索AI。面对超出训练数据范围的复杂未知问题，AI智能体该如何自主探索？最新论文提出了一种自进化搜索智能体训练框架。通过策略引导的任务合成，智能体能在缺乏海量人工标注的情况下，自我生成极具挑战性的多跳检索任务，并在长程搜索中学会综合多源证据与自主纠错。这种自监督进化模式大幅降低了高阶推理智能体的后训练成本，拓展了AI探索未知知识的边界。\n\n第九条消息。OctoPhys解耦并发事件消除视频错乱。当前的AI视频生成虽然画面逼真，但在多个物理事件同时发生时，经常会出现张冠李戴的荒谬穿帮，比如左边的碰撞效果莫名其妙作用在右边的物体上。最新发布的OctoPhys模型通过正交解耦技术，在模型内部将并发的多条因果事件线清晰隔离开来。测试显示，该模型在多物体碰撞、流体与刚体交互等复杂场景中，展现出了极其严谨的物理规律表现力。\n\n来看今天的最后一条，第十条。FAA空管AI系统仓促上线引混乱。高危领域的AI落地再次拉响警报。一名美国联邦航空管理局的空中交通管制员作为吹哨人向媒体公开披露，官方仓促推行的全新AI调度辅助系统，已经在一线空管人员中引发了严重的困惑与挫败感。吹哨人指出，这套智能系统在繁忙空域中经常给出违背传统操作直觉的建议，缺乏与既有工作流的深度磨合，盲目推进不仅没有减轻压力，反而在高负荷的航空管制一线制造了新的安全隐患。\n\n从科研限制的争端到空管一线的混乱，今天的新闻都在告诉我们，AI正从实验室玩具加速变为介入现实世界的关键重器，而技术可靠性与制度护栏的磨合才刚刚开始。感谢您的收听，祝您周末愉快，我们明天早上再见。"
+  },
+  {
     "date": "2026-12-19",
     "title": "AI早报 12月19日｜全双工视听交互上线，专有算力与代理工具齐突破",
     "summary": "本期早报带来 OpenAI 全双工视频模型 GPT-Live-1.2 的重磅发布，谷歌低调推出的 Gemini Helium，Anthropic 开源的 Agent 语言 Rattle，以及算力芯片、本地推理与具身智能基准的前沿突破。",
