@@ -9,7 +9,7 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Sun, 20 Dec 2026 01:08:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:22:52 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -26,6 +26,44 @@
       <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
     </image>
     <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 12月21日｜OpenAI宣称攻克千禧数学难题</title>
+      <guid isPermaLink="false">ai-trend-radar-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 09:22:52 +0800</pubDate>
+      <description><![CDATA[<p>今日AI核心看点：OpenAI宣称攻克千禧年数学猜想引发学界震动；Anthropic因限制研究遭遇全网抵制；谷歌Gemini惊现聊天记录泄漏漏洞；美参院通过新芯片法案；DeepSeek新模型推理飙至每秒八百词。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[前沿论文] OpenAI宣称破解千禧年数学难题</strong>：OpenAI公布贝赫与斯维讷通-戴尔猜想证明论文，AI数学研究迎历史性节点 — <a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">The Verge AI</a></li>
+<li><strong>[行业动态] Anthropic限制研究引开源界集体声讨</strong>：Anthropic收紧研究规范引众怒，开源界质疑其假借安全之名打压竞品 — <a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/">TechCrunch AI</a></li>
+<li><strong>[行业动态] 谷歌Gemini曝全球对话标题泄露漏洞</strong>：安全研究员发现Gemini接口严重漏洞，可实时截获全球用户对话标题 — <a href="https://paul.koeck.dev/writeups/gemini-chat-titles">Hacker News</a></li>
+<li><strong>[算力硬件] 美国参议院火速表决通过新芯片管制法案</strong>：美国参议院通过最新芯片出口管制法案，全球AI算力供应链面临新重组 — <a href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/">TechCrunch AI</a></li>
+<li><strong>[开源生态] DeepSeek新闪电版模型推理破纪录</strong>：DeepSeek v4.1极速版上线，每秒超八百词重塑高并发推理性价比 — <a href="https://compute.cheap/models/deepseek-v4-1-flash">Hacker News</a></li>
+<li><strong>[前沿论文] DangerWorld世界模型攻克智驾极端盲区</strong>：顶尖机构发布危险世界模型，专门模拟高危场景大幅提升智驾鲁棒性 — <a href="https://huggingface.co/papers/2612.29367">Hugging Face Daily Papers</a></li>
+<li><strong>[AI Agent] 具身智能新基准Flint衡量环境推理力</strong>：Flint评测集登场，在三维沉浸环境中全方位考验机器人第一视角应变力 — <a href="https://huggingface.co/papers/2612.29393">Hugging Face Daily Papers</a></li>
+<li><strong>[大模型] 谷歌发布Model Specializer提速医疗AI</strong>：谷歌打造垂直模型特化工具，生物医疗领域原型开发周期大幅缩短 — <a href="https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/">Google Research Blog</a></li>
+<li><strong>[前沿论文] 联合离散扩散架构破除低步数生成瓶颈</strong>：JoDD架构让扩散语言模型以极少计算步数完成高质量并行文本生成 — <a href="https://huggingface.co/papers/2612.29437">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] 多轮对抗自博弈技术强化模型防御力</strong>：最新研究引入多轮自博弈对抗训练，彻底封堵大模型长周期越狱风险 — <a href="https://huggingface.co/papers/2612.23707">Hugging Face Daily Papers</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>今日AI核心看点：OpenAI宣称攻克千禧年数学猜想引发学界震动；Anthropic因限制研究遭遇全网抵制；谷歌Gemini惊现聊天记录泄漏漏洞；美参院通过新芯片法案；DeepSeek新模型推理飙至每秒八百词。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[前沿论文] OpenAI宣称破解千禧年数学难题</strong>：OpenAI公布贝赫与斯维讷通-戴尔猜想证明论文，AI数学研究迎历史性节点 — <a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">The Verge AI</a></li>
+<li><strong>[行业动态] Anthropic限制研究引开源界集体声讨</strong>：Anthropic收紧研究规范引众怒，开源界质疑其假借安全之名打压竞品 — <a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/">TechCrunch AI</a></li>
+<li><strong>[行业动态] 谷歌Gemini曝全球对话标题泄露漏洞</strong>：安全研究员发现Gemini接口严重漏洞，可实时截获全球用户对话标题 — <a href="https://paul.koeck.dev/writeups/gemini-chat-titles">Hacker News</a></li>
+<li><strong>[算力硬件] 美国参议院火速表决通过新芯片管制法案</strong>：美国参议院通过最新芯片出口管制法案，全球AI算力供应链面临新重组 — <a href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/">TechCrunch AI</a></li>
+<li><strong>[开源生态] DeepSeek新闪电版模型推理破纪录</strong>：DeepSeek v4.1极速版上线，每秒超八百词重塑高并发推理性价比 — <a href="https://compute.cheap/models/deepseek-v4-1-flash">Hacker News</a></li>
+<li><strong>[前沿论文] DangerWorld世界模型攻克智驾极端盲区</strong>：顶尖机构发布危险世界模型，专门模拟高危场景大幅提升智驾鲁棒性 — <a href="https://huggingface.co/papers/2612.29367">Hugging Face Daily Papers</a></li>
+<li><strong>[AI Agent] 具身智能新基准Flint衡量环境推理力</strong>：Flint评测集登场，在三维沉浸环境中全方位考验机器人第一视角应变力 — <a href="https://huggingface.co/papers/2612.29393">Hugging Face Daily Papers</a></li>
+<li><strong>[大模型] 谷歌发布Model Specializer提速医疗AI</strong>：谷歌打造垂直模型特化工具，生物医疗领域原型开发周期大幅缩短 — <a href="https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/">Google Research Blog</a></li>
+<li><strong>[前沿论文] 联合离散扩散架构破除低步数生成瓶颈</strong>：JoDD架构让扩散语言模型以极少计算步数完成高质量并行文本生成 — <a href="https://huggingface.co/papers/2612.29437">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] 多轮对抗自博弈技术强化模型防御力</strong>：最新研究引入多轮自博弈对抗训练，彻底封堵大模型长周期越狱风险 — <a href="https://huggingface.co/papers/2612.23707">Hugging Face Daily Papers</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>今日AI核心看点：OpenAI宣称攻克千禧年数学猜想引发学界震动；Anthropic因限制研究遭遇全网抵制；谷歌Gemini惊现聊天记录泄漏漏洞；美参院通过新芯片法案；DeepSeek新模型推理飙至每秒八百词。</itunes:summary>
+      <itunes:duration>08:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-21.mp3" length="2943792" type="audio/mpeg" />
+    </item>
     <item>
       <title>AI早报 12月20日｜Anthropic限制科研引争议，智能体全速接管实验室</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-20</guid>

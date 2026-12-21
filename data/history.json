@@ -79,7 +79,17 @@
     "https://huggingface.co/papers/2612.28528": "2026-12-20",
     "https://huggingface.co/papers/2612.28290": "2026-12-20",
     "https://huggingface.co/papers/2612.29445": "2026-12-20",
-    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated": "2026-12-20"
+    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated": "2026-12-20",
+    "https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": "2026-12-21",
+    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors": "2026-12-21",
+    "https://paul.koeck.dev/writeups/gemini-chat-titles": "2026-12-21",
+    "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls": "2026-12-21",
+    "https://compute.cheap/models/deepseek-v4-1-flash": "2026-12-21",
+    "https://huggingface.co/papers/2612.29367": "2026-12-21",
+    "https://huggingface.co/papers/2612.29393": "2026-12-21",
+    "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": "2026-12-21",
+    "https://huggingface.co/papers/2612.29437": "2026-12-21",
+    "https://huggingface.co/papers/2612.23707": "2026-12-21"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -241,6 +251,26 @@
     "octophys orthogonal disentanglement of concurrent events for physically plausible video generation": "2026-12-20",
     "octophys解耦并发事件消除视频错乱": "2026-12-20",
     "faa whistleblower says ai rollout is leaving air traffic controllers confused and frustrated": "2026-12-20",
-    "faa空管ai系统仓促上线引混乱": "2026-12-20"
+    "faa空管ai系统仓促上线引混乱": "2026-12-20",
+    "openai claims to have solved another prestigious millennium prize problem in mathematics": "2026-12-21",
+    "openai宣称破解千禧年数学难题": "2026-12-21",
+    "is anthropic restricting ai research for safety or to kneecap its competitors": "2026-12-21",
+    "anthropic限制研究引开源界集体声讨": "2026-12-21",
+    "i got a live feed of everyone s gemini chat titles": "2026-12-21",
+    "谷歌gemini曝全球对话标题泄露漏洞": "2026-12-21",
+    "us senate passes new chip export controls": "2026-12-21",
+    "美国参议院火速表决通过新芯片管制法案": "2026-12-21",
+    "cheapest fastest uncensored deepseek v4 1 1214 flash 812 token s": "2026-12-21",
+    "deepseek新闪电版模型推理破纪录": "2026-12-21",
+    "dangerworld for safer policy learning safety critical world models for safer autonomous driving policies": "2026-12-21",
+    "dangerworld世界模型攻克智驾极端盲区": "2026-12-21",
+    "benchmarking embodied fluid intelligence": "2026-12-21",
+    "具身智能新基准flint衡量环境推理力": "2026-12-21",
+    "beyond the bottleneck rapid ai prototyping with model specializer": "2026-12-21",
+    "谷歌发布model specializer提速医疗ai": "2026-12-21",
+    "joint discrete diffusion": "2026-12-21",
+    "联合离散扩散架构破除低步数生成瓶颈": "2026-12-21",
+    "playing the long game adversarial self play for multi turn safety": "2026-12-21",
+    "多轮对抗自博弈技术强化模型防御力": "2026-12-21"
   }
 }
