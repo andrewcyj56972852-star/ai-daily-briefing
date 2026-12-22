@@ -9,7 +9,7 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Mon, 21 Dec 2026 01:22:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:24:13 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -26,6 +26,44 @@
       <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
     </image>
     <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 12月22日｜Claude 5.6发布与网安大论战</title>
+      <guid isPermaLink="false">ai-trend-radar-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 11:24:13 +0800</pubDate>
+      <description><![CDATA[<p>Anthropic重磅发布Claude 5.6系列，性能登顶却伴随严苛科研限制；OpenAI公布秘密武器GPT-Ada推进物理前沿；微软纳德拉公开抨击AI实验室制造网安危机敛财；英伟达芯片出口管制法案获国会全票通过。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] Claude 5.6双模型登顶但限制引发争议</strong>：Anthropic推出Claude 5.6，性能夺冠但严禁用于自主AI研发。 — <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Hacker News</a></li>
+<li><strong>[大模型] OpenAI启航Voyager并展示GPT-Ada</strong>：OpenAI推出Voyager项目，未公开发布的GPT-Ada成功突破数十年物理难题。 — <a href="https://openai.com/index/voyager">OpenAI Official</a></li>
+<li><strong>[行业动态] 微软纳德拉怒斥AI实验室制造网安危机</strong>：纳德拉撰文痛批前沿AI机构制造系统性安全漏洞，转头又借机卖高价防御服务。 — <a href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/">TechCrunch AI</a></li>
+<li><strong>[算力硬件] 英伟达安全丑闻推动国会全票通过芯片法案</strong>：美国众议院以零票反对通过三项算力出口法案，芯片出海审查全面收紧。 — <a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia">The Verge AI</a></li>
+<li><strong>[AI Agent] Earendil获两千五百万融资发布Pi Roam</strong>：智能体系统Pi Roam正式开源，获两千五百万美元天使轮融资。 — <a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/">TechCrunch AI</a></li>
+<li><strong>[行业动态] DeepMind顶尖安全学者辞职呼吁踩刹车</strong>：谷歌著名可解释性研究员离职，警告现有对齐机制正全面失效。 — <a href="https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/">TechCrunch AI</a></li>
+<li><strong>[前沿论文] 权重空间编程挑战强化学习后训练范式</strong>：前沿论文证实直接编辑模型权重可能取代强化学习成为后训练主流。 — <a href="https://huggingface.co/papers/2612.25872">Hugging Face Daily Papers</a></li>
+<li><strong>[算力硬件] Liquid AI端侧加速方案实现四倍性能跃升</strong>：轻量级方案DFlash2让笔记本与手机运行大模型速度暴涨四点五倍。 — <a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2">Hugging Face Blog</a></li>
+<li><strong>[AI Agent] 开源智能体平台惊现数千恶意窃密插件</strong>：安全团队曝光skills.sh上四千个虚假技能投毒事件，专偷系统凭证。 — <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">Hacker News</a></li>
+<li><strong>[前沿论文] AI多模型协同形式化证明超两千条数学定理</strong>：多模型协同配合Lean交互式证明器，零差错攻克多项代数数学难题。 — <a href="https://huggingface.co/papers/2612.29654">Hugging Face Daily Papers</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>Anthropic重磅发布Claude 5.6系列，性能登顶却伴随严苛科研限制；OpenAI公布秘密武器GPT-Ada推进物理前沿；微软纳德拉公开抨击AI实验室制造网安危机敛财；英伟达芯片出口管制法案获国会全票通过。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] Claude 5.6双模型登顶但限制引发争议</strong>：Anthropic推出Claude 5.6，性能夺冠但严禁用于自主AI研发。 — <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Hacker News</a></li>
+<li><strong>[大模型] OpenAI启航Voyager并展示GPT-Ada</strong>：OpenAI推出Voyager项目，未公开发布的GPT-Ada成功突破数十年物理难题。 — <a href="https://openai.com/index/voyager">OpenAI Official</a></li>
+<li><strong>[行业动态] 微软纳德拉怒斥AI实验室制造网安危机</strong>：纳德拉撰文痛批前沿AI机构制造系统性安全漏洞，转头又借机卖高价防御服务。 — <a href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/">TechCrunch AI</a></li>
+<li><strong>[算力硬件] 英伟达安全丑闻推动国会全票通过芯片法案</strong>：美国众议院以零票反对通过三项算力出口法案，芯片出海审查全面收紧。 — <a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia">The Verge AI</a></li>
+<li><strong>[AI Agent] Earendil获两千五百万融资发布Pi Roam</strong>：智能体系统Pi Roam正式开源，获两千五百万美元天使轮融资。 — <a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/">TechCrunch AI</a></li>
+<li><strong>[行业动态] DeepMind顶尖安全学者辞职呼吁踩刹车</strong>：谷歌著名可解释性研究员离职，警告现有对齐机制正全面失效。 — <a href="https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/">TechCrunch AI</a></li>
+<li><strong>[前沿论文] 权重空间编程挑战强化学习后训练范式</strong>：前沿论文证实直接编辑模型权重可能取代强化学习成为后训练主流。 — <a href="https://huggingface.co/papers/2612.25872">Hugging Face Daily Papers</a></li>
+<li><strong>[算力硬件] Liquid AI端侧加速方案实现四倍性能跃升</strong>：轻量级方案DFlash2让笔记本与手机运行大模型速度暴涨四点五倍。 — <a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2">Hugging Face Blog</a></li>
+<li><strong>[AI Agent] 开源智能体平台惊现数千恶意窃密插件</strong>：安全团队曝光skills.sh上四千个虚假技能投毒事件，专偷系统凭证。 — <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">Hacker News</a></li>
+<li><strong>[前沿论文] AI多模型协同形式化证明超两千条数学定理</strong>：多模型协同配合Lean交互式证明器，零差错攻克多项代数数学难题。 — <a href="https://huggingface.co/papers/2612.29654">Hugging Face Daily Papers</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>Anthropic重磅发布Claude 5.6系列，性能登顶却伴随严苛科研限制；OpenAI公布秘密武器GPT-Ada推进物理前沿；微软纳德拉公开抨击AI实验室制造网安危机敛财；英伟达芯片出口管制法案获国会全票通过。</itunes:summary>
+      <itunes:duration>07:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-22.mp3" length="2733984" type="audio/mpeg" />
+    </item>
     <item>
       <title>AI早报 12月21日｜OpenAI宣称攻克千禧数学难题</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-21</guid>

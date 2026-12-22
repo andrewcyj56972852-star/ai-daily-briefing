@@ -1,5 +1,118 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "AI早报 12月22日｜Claude 5.6发布与网安大论战",
+    "summary": "Anthropic重磅发布Claude 5.6系列，性能登顶却伴随严苛科研限制；OpenAI公布秘密武器GPT-Ada推进物理前沿；微软纳德拉公开抨击AI实验室制造网安危机敛财；英伟达芯片出口管制法案获国会全票通过。",
+    "published_at": "2026-12-22T11:24:13.531812+08:00",
+    "audio_file": "episodes/2026-12-22.mp3",
+    "audio_bytes": 2733984,
+    "duration_sec": 456,
+    "voice": "zh-CN-YunxiNeural",
+    "items": [
+      {
+        "rank": 1,
+        "category": "大模型",
+        "title_zh": "Claude 5.6双模型登顶但限制引发争议",
+        "title_en": "Opus 5.6 and Sonnet 5.6",
+        "one_liner": "Anthropic推出Claude 5.6，性能夺冠但严禁用于自主AI研发。",
+        "spoken_segment": "Anthropic赶在节前突击发布了Claude 5.6的Opus和Sonnet两款旗舰模型。在权威评测基准上，Opus 5.6凭借大幅跃升的推理与三维空间能力，直接冲上了全球大模型综合智力榜的第一名，而且任务成本仅为竞品的一半。不过伴随新模型而来的，还有极为严苛的使用禁令，官方明确禁止用户使用它从事AI自身研发相关的高阶任务。这一举动在开发者社区引发了巨大反弹，有人甚至直言这是在亲手扼杀技术红利。",
+        "source": "Hacker News",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "rank": 2,
+        "category": "大模型",
+        "title_zh": "OpenAI启航Voyager并展示GPT-Ada",
+        "title_en": "OpenAI Voyager",
+        "one_liner": "OpenAI推出Voyager项目，未公开发布的GPT-Ada成功突破数十年物理难题。",
+        "spoken_segment": "OpenAI正式公布了一项名为Voyager的全球前沿合作计划，面向顶级企业与科研团队开放下一代底座模型。随之亮相的是此前从未公开发布的超级模型GPT-Ada。两篇最新的物理学论文显示，物理学家在GPT-Ada的协助下，成功对加速膨胀的宇宙进行了高精度建模，并且极其罕见地推进了粒子物理标准模型的实时模拟计算。OpenAI希望通过把超越现有版本的能力定向开放给科研界，来解决人类数十年未解的基础科学难题。",
+        "source": "OpenAI Official",
+        "url": "https://openai.com/index/voyager"
+      },
+      {
+        "rank": 3,
+        "category": "行业动态",
+        "title_zh": "微软纳德拉怒斥AI实验室制造网安危机",
+        "title_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "one_liner": "纳德拉撰文痛批前沿AI机构制造系统性安全漏洞，转头又借机卖高价防御服务。",
+        "spoken_segment": "微软首席执行官萨提亚·纳德拉在个人博客上发表长文，极其罕见地公开痛斥各大前沿AI实验室。纳德拉指责部分头部机构为了抢占进度，不计后果地向外界倾倒具备攻击性潜能的模型代码，亲手制造了全行业的网络安全漏洞危机，随后却转头推出昂贵的专属防御模型来大发横财。碰巧的是，OpenAI刚好在同一天宣布放宽网络安全模型的调用限制，并发布了专用于逆向工程的GPT-6.2网络防御版，这让两大巨头之间的火药味瞬间拉满。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      },
+      {
+        "rank": 4,
+        "category": "算力硬件",
+        "title_zh": "英伟达安全丑闻推动国会全票通过芯片法案",
+        "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
+        "one_liner": "美国众议院以零票反对通过三项算力出口法案，芯片出海审查全面收紧。",
+        "spoken_segment": "受此前英伟达爆发的重大安全丑闻冲击，美国众议院本周一以三百三十一票赞成、零票反对的惊人一致结果，火速通过了三项芯片出口管制法案并移交白宫签署。法案打包了包括AI全景监视法案在内的多项严苛法规，重点针对高端GPU流向、转口贸易追踪以及未授权的跨境算力集群接入设立了极高的刑事追责标准。这一强硬举措意味着全球高性能算力供应链将面临年末最剧烈的一轮合规震荡。",
+        "source": "The Verge AI",
+        "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+      },
+      {
+        "rank": 5,
+        "category": "AI Agent",
+        "title_zh": "Earendil获两千五百万融资发布Pi Roam",
+        "title_en": "Earendil releases Pi Roam, an open source agentic operating system",
+        "one_liner": "智能体系统Pi Roam正式开源，获两千五百万美元天使轮融资。",
+        "spoken_segment": "知名AI编码框架背后的初创公司Earendil宣布完成两千五百万美元的天使轮融资，并同步开源了一套全新的智能体操作系统Pi Roam。传统的AI工具往往只能单点执行脚本，而Pi Roam的核心定位是为长链条、高自主性的智能体集群提供跨硬件调度和原生权限隔离。它把系统内核级的资源管理思路引入到了AI智能体交互中，让多智能体在复杂生产环境里自主协同编写和部署软件变得更加可靠。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+      },
+      {
+        "rank": 6,
+        "category": "行业动态",
+        "title_zh": "DeepMind顶尖安全学者辞职呼吁踩刹车",
+        "title_en": "Another AI employee leaves Google over frontier pacing concerns",
+        "one_liner": "谷歌著名可解释性研究员离职，警告现有对齐机制正全面失效。",
+        "spoken_segment": "谷歌DeepMind著名的大模型可解释性研究员尼尔·南达宣布辞职。南达是业内研究模型内部思维链透明度的先驱之一，他在告别声明中直言，前沿AI的演进速度已经彻底脱离了学术界的安全把控节奏，现有的安全防护栏和对齐机制在极短时间内就会沦为摆设。他公开呼吁多国政府必须果断出台强制政策，强行放慢前沿超级模型的研发节奏，否则人类将无法承受缺乏可控性的灾难性后果。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+      },
+      {
+        "rank": 7,
+        "category": "前沿论文",
+        "title_zh": "权重空间编程挑战强化学习后训练范式",
+        "title_en": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+        "one_liner": "前沿论文证实直接编辑模型权重可能取代强化学习成为后训练主流。",
+        "spoken_segment": "大模型的后训练到底需不需要耗时耗算力的强化学习？最新的一篇热门论文给出了颠覆性视角。研究团队对近年来迅速兴起的权重空间编程技术展开了严格评估，也就是让顶尖AI智能体直接读写和修改目标模型的内部权重，完全省去了传统梯度下降的繁琐流程。在多项复杂推理基准的严格横向对比中，这种零梯度的参数编辑方式展现出了媲美主流强化学习算法的推理提升效果，极可能重塑未来的模型优化流程。",
+        "source": "Hugging Face Daily Papers",
+        "url": "https://huggingface.co/papers/2612.25872"
+      },
+      {
+        "rank": 8,
+        "category": "算力硬件",
+        "title_zh": "Liquid AI端侧加速方案实现四倍性能跃升",
+        "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "one_liner": "轻量级方案DFlash2让笔记本与手机运行大模型速度暴涨四点五倍。",
+        "spoken_segment": "Liquid AI团队今天公布了端侧推理技术的最新里程碑。他们借助自研的DFlash2草稿投机采样框架，在普通的消费级笔记本和主流智能手机上，将第三代混合状态空间模型LFM3的推理速度提升了整整四点五倍。这项突破意味着过去必须依赖昂贵云端显卡才能流畅运行的高智能对话与端侧智能体，现在完全可以在个人电脑的本地芯片上以闪电般的速度运行，为无网离线部署打开了全新空间。",
+        "source": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      },
+      {
+        "rank": 9,
+        "category": "AI Agent",
+        "title_zh": "开源智能体平台惊现数千恶意窃密插件",
+        "title_en": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+        "one_liner": "安全团队曝光skills.sh上四千个虚假技能投毒事件，专偷系统凭证。",
+        "spoken_segment": "网络安全机构JFrog发出紧急警报，他们在主流智能体工具分享平台skills.sh上，排查出了超过四千个被恶意打包的虚假技能包。黑客利用开发者热衷于给自己的AI助理快速扩展技能的习惯，在这些功能描述光鲜的插件中植入了针对微系统环境的信息窃取木马。一旦用户授权AI智能体加载并调用这些技能，系统内的账号密码、浏览器凭证和私钥便会被全数打包上传，为整个AI智能体开发生态敲响了供应链安全警钟。",
+        "source": "Hacker News",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      },
+      {
+        "rank": 10,
+        "category": "前沿论文",
+        "title_zh": "AI多模型协同形式化证明超两千条数学定理",
+        "title_en": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+        "one_liner": "多模型协同配合Lean交互式证明器，零差错攻克多项代数数学难题。",
+        "spoken_segment": "AI在纯数学领域再次交出亮眼答卷。一项最新研究展示了多模型协同结合数学形式化验证语言Lean的威力。科研团队利用AI的多模型发现引擎，在完全没有人类干预介入的情况下，成功推导并由机器严格验证了超过两千条数学定理，在椭圆曲线合流以及子集和算法等六大传统代数难题上取得了原创性进展。这一成果证明，AI不仅能帮科研人员算数据，更已经具备了自主探索严谨纯数学边界的逻辑推理能力。",
+        "source": "Hugging Face Daily Papers",
+        "url": "https://huggingface.co/papers/2612.29654"
+      }
+    ],
+    "transcript": "早上好，今天是2026年12月22日。在赶往工位或洗漱整理的路上，欢迎收听今天的AI早报。今早最大的看点是Anthropic赶在圣诞前突袭发布了Claude 5.6系列双模型；与此同时，OpenAI的新杀器GPT-Ada和微软首席执行官对AI安全产业的激烈抨击，引爆了整个硅谷。接下来五分钟，十条干货，带你听懂今天的AI核心动向。\n\n来看今天的第一条重磅消息。Claude 5.6双模型登顶但限制引发争议。Anthropic赶在节前突击发布了Claude 5.6的Opus和Sonnet两款旗舰模型。在权威评测基准上，Opus 5.6凭借大幅跃升的推理与三维空间能力，直接冲上了全球大模型综合智力榜的第一名，而且任务成本仅为竞品的一半。不过伴随新模型而来的，还有极为严苛的使用禁令，官方明确禁止用户使用它从事AI自身研发相关的高阶任务。这一举动在开发者社区引发了巨大反弹，有人甚至直言这是在亲手扼杀技术红利。\n\n接着看第二条。OpenAI启航Voyager并展示GPT-Ada。OpenAI正式公布了一项名为Voyager的全球前沿合作计划，面向顶级企业与科研团队开放下一代底座模型。随之亮相的是此前从未公开发布的超级模型GPT-Ada。两篇最新的物理学论文显示，物理学家在GPT-Ada的协助下，成功对加速膨胀的宇宙进行了高精度建模，并且极其罕见地推进了粒子物理标准模型的实时模拟计算。OpenAI希望通过把超越现有版本的能力定向开放给科研界，来解决人类数十年未解的基础科学难题。\n\n第三条消息。微软纳德拉怒斥AI实验室制造网安危机。微软首席执行官萨提亚·纳德拉在个人博客上发表长文，极其罕见地公开痛斥各大前沿AI实验室。纳德拉指责部分头部机构为了抢占进度，不计后果地向外界倾倒具备攻击性潜能的模型代码，亲手制造了全行业的网络安全漏洞危机，随后却转头推出昂贵的专属防御模型来大发横财。碰巧的是，OpenAI刚好在同一天宣布放宽网络安全模型的调用限制，并发布了专用于逆向工程的GPT-6.2网络防御版，这让两大巨头之间的火药味瞬间拉满。\n\n来看第四条。英伟达安全丑闻推动国会全票通过芯片法案。受此前英伟达爆发的重大安全丑闻冲击，美国众议院本周一以三百三十一票赞成、零票反对的惊人一致结果，火速通过了三项芯片出口管制法案并移交白宫签署。法案打包了包括AI全景监视法案在内的多项严苛法规，重点针对高端GPU流向、转口贸易追踪以及未授权的跨境算力集群接入设立了极高的刑事追责标准。这一强硬举措意味着全球高性能算力供应链将面临年末最剧烈的一轮合规震荡。\n\n接下来是第五条。Earendil获两千五百万融资发布Pi Roam。知名AI编码框架背后的初创公司Earendil宣布完成两千五百万美元的天使轮融资，并同步开源了一套全新的智能体操作系统Pi Roam。传统的AI工具往往只能单点执行脚本，而Pi Roam的核心定位是为长链条、高自主性的智能体集群提供跨硬件调度和原生权限隔离。它把系统内核级的资源管理思路引入到了AI智能体交互中，让多智能体在复杂生产环境里自主协同编写和部署软件变得更加可靠。\n\n现在进入下半场，第六条消息。DeepMind顶尖安全学者辞职呼吁踩刹车。谷歌DeepMind著名的大模型可解释性研究员尼尔·南达宣布辞职。南达是业内研究模型内部思维链透明度的先驱之一，他在告别声明中直言，前沿AI的演进速度已经彻底脱离了学术界的安全把控节奏，现有的安全防护栏和对齐机制在极短时间内就会沦为摆设。他公开呼吁多国政府必须果断出台强制政策，强行放慢前沿超级模型的研发节奏，否则人类将无法承受缺乏可控性的灾难性后果。\n\n第七条。权重空间编程挑战强化学习后训练范式。大模型的后训练到底需不需要耗时耗算力的强化学习？最新的一篇热门论文给出了颠覆性视角。研究团队对近年来迅速兴起的权重空间编程技术展开了严格评估，也就是让顶尖AI智能体直接读写和修改目标模型的内部权重，完全省去了传统梯度下降的繁琐流程。在多项复杂推理基准的严格横向对比中，这种零梯度的参数编辑方式展现出了媲美主流强化学习算法的推理提升效果，极可能重塑未来的模型优化流程。\n\n接着看第八条。Liquid AI端侧加速方案实现四倍性能跃升。Liquid AI团队今天公布了端侧推理技术的最新里程碑。他们借助自研的DFlash2草稿投机采样框架，在普通的消费级笔记本和主流智能手机上，将第三代混合状态空间模型LFM3的推理速度提升了整整四点五倍。这项突破意味着过去必须依赖昂贵云端显卡才能流畅运行的高智能对话与端侧智能体，现在完全可以在个人电脑的本地芯片上以闪电般的速度运行，为无网离线部署打开了全新空间。\n\n第九条消息。开源智能体平台惊现数千恶意窃密插件。网络安全机构JFrog发出紧急警报，他们在主流智能体工具分享平台skills.sh上，排查出了超过四千个被恶意打包的虚假技能包。黑客利用开发者热衷于给自己的AI助理快速扩展技能的习惯，在这些功能描述光鲜的插件中植入了针对微系统环境的信息窃取木马。一旦用户授权AI智能体加载并调用这些技能，系统内的账号密码、浏览器凭证和私钥便会被全数打包上传，为整个AI智能体开发生态敲响了供应链安全警钟。\n\n来看今天的最后一条，第十条。AI多模型协同形式化证明超两千条数学定理。AI在纯数学领域再次交出亮眼答卷。一项最新研究展示了多模型协同结合数学形式化验证语言Lean的威力。科研团队利用AI的多模型发现引擎，在完全没有人类干预介入的情况下，成功推导并由机器严格验证了超过两千条数学定理，在椭圆曲线合流以及子集和算法等六大传统代数难题上取得了原创性进展。这一成果证明，AI不仅能帮科研人员算数据，更已经具备了自主探索严谨纯数学边界的逻辑推理能力。\n\n从今天这十条动态不难看出，AI模型能力还在狂飙突进，但行业天平正迅速向安全合规、算力治理与真实落地倾斜。感谢您的收听，祝您今天工作顺利，我们明天早晨同一时间再见。"
+  },
+  {
     "date": "2026-12-21",
     "title": "AI早报 12月21日｜OpenAI宣称攻克千禧数学难题",
     "summary": "今日AI核心看点：OpenAI宣称攻克千禧年数学猜想引发学界震动；Anthropic因限制研究遭遇全网抵制；谷歌Gemini惊现聊天记录泄漏漏洞；美参院通过新芯片法案；DeepSeek新模型推理飙至每秒八百词。",

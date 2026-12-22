@@ -89,7 +89,17 @@
     "https://huggingface.co/papers/2612.29393": "2026-12-21",
     "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": "2026-12-21",
     "https://huggingface.co/papers/2612.29437": "2026-12-21",
-    "https://huggingface.co/papers/2612.23707": "2026-12-21"
+    "https://huggingface.co/papers/2612.23707": "2026-12-21",
+    "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6": "2026-12-22",
+    "https://openai.com/index/voyager": "2026-12-22",
+    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": "2026-12-22",
+    "https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia": "2026-12-22",
+    "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system": "2026-12-22",
+    "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns": "2026-12-22",
+    "https://huggingface.co/papers/2612.25872": "2026-12-22",
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": "2026-12-22",
+    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer": "2026-12-22",
+    "https://huggingface.co/papers/2612.29654": "2026-12-22"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -271,6 +281,26 @@
     "joint discrete diffusion": "2026-12-21",
     "联合离散扩散架构破除低步数生成瓶颈": "2026-12-21",
     "playing the long game adversarial self play for multi turn safety": "2026-12-21",
-    "多轮对抗自博弈技术强化模型防御力": "2026-12-21"
+    "多轮对抗自博弈技术强化模型防御力": "2026-12-21",
+    "opus 5 6 and sonnet 5 6": "2026-12-22",
+    "claude 5 6双模型登顶但限制引发争议": "2026-12-22",
+    "openai voyager": "2026-12-22",
+    "openai启航voyager并展示gpt ada": "2026-12-22",
+    "microsoft ceo blasts ai labs for creating a cybersecurity crisis then cashing in on it": "2026-12-22",
+    "微软纳德拉怒斥ai实验室制造网安危机": "2026-12-22",
+    "nvidia scandal propels congress to crack down on chip exports": "2026-12-22",
+    "英伟达安全丑闻推动国会全票通过芯片法案": "2026-12-22",
+    "earendil releases pi roam an open source agentic operating system": "2026-12-22",
+    "earendil获两千五百万融资发布pi roam": "2026-12-22",
+    "another ai employee leaves google over frontier pacing concerns": "2026-12-22",
+    "deepmind顶尖安全学者辞职呼吁踩刹车": "2026-12-22",
+    "can weight space programming replace grpo for llm post training": "2026-12-22",
+    "权重空间编程挑战强化学习后训练范式": "2026-12-22",
+    "up to 4 5x faster lfm3 on laptops and phones with dflash2 drafters": "2026-12-22",
+    "liquid ai端侧加速方案实现四倍性能跃升": "2026-12-22",
+    "4k malicious agent skills on skills sh deliver a windows infostealer": "2026-12-22",
+    "开源智能体平台惊现数千恶意窃密插件": "2026-12-22",
+    "division free resultants all density modular subset sum and algebraic syzygies on elliptic curves": "2026-12-22",
+    "ai多模型协同形式化证明超两千条数学定理": "2026-12-22"
   }
 }
