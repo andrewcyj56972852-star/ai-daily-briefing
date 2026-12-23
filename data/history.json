@@ -99,7 +99,17 @@
     "https://huggingface.co/papers/2612.25872": "2026-12-22",
     "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": "2026-12-22",
     "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer": "2026-12-22",
-    "https://huggingface.co/papers/2612.29654": "2026-12-22"
+    "https://huggingface.co/papers/2612.29654": "2026-12-22",
+    "https://simonwillison.net/2026/Dec/21/claude-5-6": "2026-12-23",
+    "https://openai.com/index/gpt-ada-physics": "2026-12-23",
+    "https://mistral.ai/news/mistral-discovery": "2026-12-23",
+    "https://openai.com/index/introducing-gpt-6-2-cyber": "2026-12-23",
+    "https://huggingface.co/papers/2612.35428": "2026-12-23",
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": "2026-12-23",
+    "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad": "2026-12-23",
+    "https://openai.com/index/openai-safety-cases-update": "2026-12-23",
+    "https://huggingface.co/papers/2612.35527": "2026-12-23",
+    "https://openai.com/index/chatgpt-financial-services-updates": "2026-12-23"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -301,6 +311,26 @@
     "4k malicious agent skills on skills sh deliver a windows infostealer": "2026-12-22",
     "开源智能体平台惊现数千恶意窃密插件": "2026-12-22",
     "division free resultants all density modular subset sum and algebraic syzygies on elliptic curves": "2026-12-22",
-    "ai多模型协同形式化证明超两千条数学定理": "2026-12-22"
+    "ai多模型协同形式化证明超两千条数学定理": "2026-12-22",
+    "claude 5 6 sonnet and opus provided anthropic will let them work for you": "2026-12-23",
+    "anthropic发布claude5 6双旗舰": "2026-12-23",
+    "gpt ada helps physicists make progress on decades old problems": "2026-12-23",
+    "gpt ada助力物理学取得重大突破": "2026-12-23",
+    "mistral discovery frontier ai in the hands of scientists": "2026-12-23",
+    "法国mistral推出科学探索平台": "2026-12-23",
+    "introducing gpt 6 2 cyber and cyber critical models in daybreak": "2026-12-23",
+    "openai发布网安模型gpt 6 2": "2026-12-23",
+    "intellect 4": "2026-12-23",
+    "2840亿开源智能体模型亮相": "2026-12-23",
+    "bringing real time security oversight to ai agents": "2026-12-23",
+    "deepmind推出智能体安全看门狗": "2026-12-23",
+    "cognition brings its ai coding agent devin to iphone and ipad": "2026-12-23",
+    "编程智能体devin进驻苹果手机": "2026-12-23",
+    "an update on openai s approach to safety cases": "2026-12-23",
+    "openai披露大模型训练熔断红线": "2026-12-23",
+    "stridekv accelerating batched long context decoding via periodic reuse of retrieved kv cache": "2026-12-23",
+    "stridekv破解长上下文推理瓶颈": "2026-12-23",
+    "the new chatgpt for financial services gets smarter with gpt 6 3 astra": "2026-12-23",
+    "金融专属版chatgpt大幅升级": "2026-12-23"
   }
 }

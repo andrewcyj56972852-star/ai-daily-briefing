@@ -9,7 +9,7 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Tue, 22 Dec 2026 03:24:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:41:20 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -26,6 +26,44 @@
       <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
     </image>
     <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 12月23日｜Claude双旗舰突袭与AI破译宇宙难题</title>
+      <guid isPermaLink="false">ai-trend-radar-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 10:41:20 +0800</pubDate>
+      <description><![CDATA[<p>本期聚焦Anthropic岁末重磅发布Claude 5.6双旗舰模型及其隐私争议；OpenAI展示GPT-Ada在理论物理与网络安全前沿的突破；同时涵盖DeepMind安全看门狗、开源巨模Intellect-4以及Devin登陆移动端等精彩动态。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] Anthropic发布Claude5.6双旗舰</strong>：Anthropic压哨发布新旗舰，性能登顶基准榜首但伴随争议。 — <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">Hacker News</a></li>
+<li><strong>[前沿论文] GPT-Ada助力物理学取得重大突破</strong>：AI助力物理学家解开加速膨胀宇宙与粒子物理实时模拟数十年难题。 — <a href="https://openai.com/index/gpt-ada-physics">OpenAI Official</a></li>
+<li><strong>[行业动态] 法国Mistral推出科学探索平台</strong>：欧洲AI巨头Mistral发布新科研平台，旨在将前沿算力赋能一线学者。 — <a href="https://mistral.ai/news/mistral-discovery/">Hacker News</a></li>
+<li><strong>[大模型] OpenAI发布网安模型GPT-6.2</strong>：OpenAI专供网络安全攻防模型，主打漏洞深度挖掘与反向工程。 — <a href="https://openai.com/index/introducing-gpt-6-2-cyber">OpenAI Official</a></li>
+<li><strong>[开源生态] 2840亿开源智能体模型亮相</strong>：基于DeepSeek底座微调，针对超长任务智能体场景量身打造。 — <a href="https://huggingface.co/papers/2612.35428">Hugging Face Daily Papers</a></li>
+<li><strong>[AI Agent] DeepMind推出智能体安全看门狗</strong>：谷歌研发实时监测框架，防止自主AI在复杂任务中越权或失控。 — <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind Blog</a></li>
+<li><strong>[AI Agent] 编程智能体Devin进驻苹果手机</strong>：知名AI程序员工具上线移动端，手机上即可远程派活并合并代码。 — <a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">TechCrunch AI</a></li>
+<li><strong>[行业动态] OpenAI披露大模型训练熔断红线</strong>：官方首次系统性阐明决定何时叫停或重启超大规模训练的安全判据。 — <a href="https://openai.com/index/openai-safety-cases-update">OpenAI Official</a></li>
+<li><strong>[前沿论文] StrideKV破解长上下文推理瓶颈</strong>：新型缓存复用算法大幅降低内存开销，加速长文本批处理推理。 — <a href="https://huggingface.co/papers/2612.35527">Hugging Face Daily Papers</a></li>
+<li><strong>[大模型] 金融专属版ChatGPT大幅升级</strong>：搭载全新垂直模型，强化多步财报推演、穿透搜索与公司筛查能力。 — <a href="https://openai.com/index/chatgpt-financial-services-updates">OpenAI Official</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>本期聚焦Anthropic岁末重磅发布Claude 5.6双旗舰模型及其隐私争议；OpenAI展示GPT-Ada在理论物理与网络安全前沿的突破；同时涵盖DeepMind安全看门狗、开源巨模Intellect-4以及Devin登陆移动端等精彩动态。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] Anthropic发布Claude5.6双旗舰</strong>：Anthropic压哨发布新旗舰，性能登顶基准榜首但伴随争议。 — <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">Hacker News</a></li>
+<li><strong>[前沿论文] GPT-Ada助力物理学取得重大突破</strong>：AI助力物理学家解开加速膨胀宇宙与粒子物理实时模拟数十年难题。 — <a href="https://openai.com/index/gpt-ada-physics">OpenAI Official</a></li>
+<li><strong>[行业动态] 法国Mistral推出科学探索平台</strong>：欧洲AI巨头Mistral发布新科研平台，旨在将前沿算力赋能一线学者。 — <a href="https://mistral.ai/news/mistral-discovery/">Hacker News</a></li>
+<li><strong>[大模型] OpenAI发布网安模型GPT-6.2</strong>：OpenAI专供网络安全攻防模型，主打漏洞深度挖掘与反向工程。 — <a href="https://openai.com/index/introducing-gpt-6-2-cyber">OpenAI Official</a></li>
+<li><strong>[开源生态] 2840亿开源智能体模型亮相</strong>：基于DeepSeek底座微调，针对超长任务智能体场景量身打造。 — <a href="https://huggingface.co/papers/2612.35428">Hugging Face Daily Papers</a></li>
+<li><strong>[AI Agent] DeepMind推出智能体安全看门狗</strong>：谷歌研发实时监测框架，防止自主AI在复杂任务中越权或失控。 — <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind Blog</a></li>
+<li><strong>[AI Agent] 编程智能体Devin进驻苹果手机</strong>：知名AI程序员工具上线移动端，手机上即可远程派活并合并代码。 — <a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">TechCrunch AI</a></li>
+<li><strong>[行业动态] OpenAI披露大模型训练熔断红线</strong>：官方首次系统性阐明决定何时叫停或重启超大规模训练的安全判据。 — <a href="https://openai.com/index/openai-safety-cases-update">OpenAI Official</a></li>
+<li><strong>[前沿论文] StrideKV破解长上下文推理瓶颈</strong>：新型缓存复用算法大幅降低内存开销，加速长文本批处理推理。 — <a href="https://huggingface.co/papers/2612.35527">Hugging Face Daily Papers</a></li>
+<li><strong>[大模型] 金融专属版ChatGPT大幅升级</strong>：搭载全新垂直模型，强化多步财报推演、穿透搜索与公司筛查能力。 — <a href="https://openai.com/index/chatgpt-financial-services-updates">OpenAI Official</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>本期聚焦Anthropic岁末重磅发布Claude 5.6双旗舰模型及其隐私争议；OpenAI展示GPT-Ada在理论物理与网络安全前沿的突破；同时涵盖DeepMind安全看门狗、开源巨模Intellect-4以及Devin登陆移动端等精彩动态。</itunes:summary>
+      <itunes:duration>07:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-23.mp3" length="2648880" type="audio/mpeg" />
+    </item>
     <item>
       <title>AI早报 12月22日｜Claude 5.6发布与网安大论战</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-22</guid>
