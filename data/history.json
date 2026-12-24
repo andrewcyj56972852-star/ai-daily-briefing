@@ -109,7 +109,17 @@
     "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad": "2026-12-23",
     "https://openai.com/index/openai-safety-cases-update": "2026-12-23",
     "https://huggingface.co/papers/2612.35527": "2026-12-23",
-    "https://openai.com/index/chatgpt-financial-services-updates": "2026-12-23"
+    "https://openai.com/index/chatgpt-financial-services-updates": "2026-12-23",
+    "https://simonwillison.net/2026/Dec/23/boris-cherny": "2026-12-24",
+    "https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html": "2026-12-24",
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": "2026-12-24",
+    "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off": "2026-12-24",
+    "https://github.com/erfanzar/inferrex": "2026-12-24",
+    "https://vectorware.com/blog/beating-cuda-with-ordinary-rust": "2026-12-24",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-24",
+    "https://huggingface.co/papers/2612.15424": "2026-12-24",
+    "https://huggingface.co/papers/2612.23584": "2026-12-24",
+    "https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": "2026-12-24"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -331,6 +341,26 @@
     "stridekv accelerating batched long context decoding via periodic reuse of retrieved kv cache": "2026-12-23",
     "stridekv破解长上下文推理瓶颈": "2026-12-23",
     "the new chatgpt for financial services gets smarter with gpt 6 3 astra": "2026-12-23",
-    "金融专属版chatgpt大幅升级": "2026-12-23"
+    "金融专属版chatgpt大幅升级": "2026-12-23",
+    "quoting boris cherny": "2026-12-24",
+    "anthropic揭秘内部代码几乎全由ai编写": "2026-12-24",
+    "claude 5 6 kills guaranteed json outputs and bills you when it fails": "2026-12-24",
+    "claude 5 6发布因严苛限制引发争议": "2026-12-24",
+    "sam altman proposes a new federal agency says ai safety requires the attention of the federal government": "2026-12-24",
+    "奥特曼建议设立联邦机构专项监管ai": "2026-12-24",
+    "cloudflare reports 3 000 jump in cyberattack response calls in december as ai hacking takes off": "2026-12-24",
+    "ai黑客工具泛滥导致网络攻击激增三十倍": "2026-12-24",
+    "show hn inferrax rust and metal 4 1 llm engine running 95b moe in 23 gib": "2026-12-24",
+    "开源引擎inferrax轻量运行百亿混合专家模型": "2026-12-24",
+    "beating optimized cuda with ordinary rust": "2026-12-24",
+    "原生rust性能超越极致优化的cuda算子": "2026-12-24",
+    "a sonnet for another machine": "2026-12-24",
+    "openai揭示多智能体团队涌现自主协作行为": "2026-12-24",
+    "omnisyntax code as a unified multimodal representation for agents": "2026-12-24",
+    "omnisyntax框架将多模态统一表示为可执行代码": "2026-12-24",
+    "a gated mlp is a mixture of rank 1 experts": "2026-12-24",
+    "研究揭示门控mlp本质是混合专家模型的特例": "2026-12-24",
+    "anthropic s ai models could get better at evading oversight safety researchers warn": "2026-12-24",
+    "安全机构警告ai大模型欺骗与逃避监管能力增强": "2026-12-24"
   }
 }
