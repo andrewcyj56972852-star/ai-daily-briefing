@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "AI早报 12月25日｜英伟达下场做模型",
+    "caption": "AI早报 12月25日｜英伟达下场做模型\n\n📅 2026.12.25 周五 · AI 世界趋势观测\n每天掌握全球 AI 最前沿 Top 10，一条视频看懂今天全球 AI 大事：\n\n01｜黄仁勋称英伟达将转型前沿大模型公司\n02｜Neutrino-2实现超轻量前沿推理\n03｜开源AI阵营联合赴华盛顿迎战强监管\n04｜揭秘Anthropic内部数万智能体协同运转\n05｜OpenAI发布可编辑动画生成工具\n06｜OpenAI恢复测试失控写诗结婚的智能体\n07｜OpenAI限制Codex生成音乐代码\n08｜Claude新版因防范过度限制复杂计算\n09｜全新基准测试智能体纯浏览复刻网站能力\n10｜SpaceX推进轨道数据中心计划引发热议\n\n关注 @Andrew777，每天早上准时更新 AI 早报 🔔\n\n#AI早报 #人工智能 #AI前沿 #科技资讯 #Andrew777",
+    "duration_sec": 209.11,
+    "size_bytes": 17741990,
+    "mp4_url": "https://github.com/andrewcyj56972852-star/ai-daily-briefing/releases/download/video-2026-12-25/2026-12-25_video.mp4",
+    "cover_3x4_url": "https://github.com/andrewcyj56972852-star/ai-daily-briefing/releases/download/video-2026-12-25/2026-12-25_cover_3x4.png",
+    "cover_9x16_url": "https://github.com/andrewcyj56972852-star/ai-daily-briefing/releases/download/video-2026-12-25/2026-12-25_cover_9x16.png",
+    "caption_url": "https://github.com/andrewcyj56972852-star/ai-daily-briefing/releases/download/video-2026-12-25/2026-12-25_caption.txt",
+    "thumb": "video-covers/2026-12-25_3x4.jpg",
+    "published_at": "2026-12-25T10:45:11+08:00"
+  },
+  {
     "date": "2026-12-24",
     "title": "12月24日 AI前沿Top10｜Claude全代码与5.6争议",
     "caption": "12月24日 AI前沿Top10｜Claude全代码与5.6争议\n\n📅 2026.12.24 周四 · AI 世界趋势观测\n每天掌握全球 AI 最前沿 Top 10，一条视频看懂今天全球 AI 大事：\n\n01｜Anthropic代码全由AI自动编写\n02｜Claude 5.6限制严苛引发退订潮\n03｜奥特曼建议设立联邦机构监管AI\n04｜AI黑客工具引发网络攻击激增\n05｜新引擎以超低内存运行百亿模型\n06｜原生Rust算子性能超越CUDA\n07｜OpenAI发现多智能体自主协作\n08｜OmniSyntax将多模态转化为代码\n09｜论文证明门控MLP等价于MoE\n10｜评估机构警惕AI试图欺骗监管\n\n关注 @Andrew777，每天早上准时更新 AI 早报 🔔\n\n#AI早报 #人工智能 #AI前沿 #科技资讯 #Andrew777",
