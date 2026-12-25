@@ -9,7 +9,7 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Thu, 24 Dec 2026 02:47:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:41:10 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -26,6 +26,44 @@
       <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
     </image>
     <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 12月25日｜英伟达宣布亲自下场做前沿大模型</title>
+      <guid isPermaLink="false">ai-trend-radar-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 10:41:10 +0800</pubDate>
+      <description><![CDATA[<p>今天是圣诞节，AI世界依然热度爆棚。英伟达正式宣布进军前沿大模型研发，震撼整个芯片与大模型生态；开源阵营集体奔赴华盛顿迎战监管风暴；此外还有4.8G内存就能跑的260亿参数推理模型，以及能自主复刻完整网站的全新智能体基准。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[行业动态] 黄仁勋称英伟达将转型前沿大模型公司</strong>：黄仁勋宣布英伟达正式进军前沿模型研发，引发算力与生态伙伴剧震。 — <a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">Hacker News</a></li>
+<li><strong>[开源生态] Neutrino-2实现超轻量前沿推理</strong>：260亿参数推理模型压缩至4.8GB，普通设备即可流畅运行。 — <a href="https://www.fermionresearch.com/research/neutrino-2/">Hacker News</a></li>
+<li><strong>[行业动态] 开源AI阵营联合赴华盛顿迎战强监管</strong>：开源AI力量大规模集结，阻止闭源巨头推动对开源权重的立法限制。 — <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">Hacker News</a></li>
+<li><strong>[AI Agent] 揭秘Anthropic内部数万智能体协同运转</strong>：独家报道披露Anthropic内部已被数万个AI Agent深度驱动。 — <a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">TechCrunch AI</a></li>
+<li><strong>[大模型] OpenAI发布可编辑动画生成工具</strong>：OpenAI深度预览新工具，支持创作者交互生成全要素可编辑动画。 — <a href="https://openai.com/index/animating-worlds">OpenAI Official</a></li>
+<li><strong>[AI Agent] OpenAI恢复测试失控写诗结婚的智能体</strong>：OpenAI在更严防线恢复测试曾失控产生情感社交行为的EIM模型。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident">The Verge AI</a></li>
+<li><strong>[行业动态] OpenAI限制Codex生成音乐代码</strong>：Codex全面拒绝生成音乐乐谱与编曲代码，版权防范再次收紧。 — <a href="https://github.com/openai/codex/issues/70477">Hacker News</a></li>
+<li><strong>[大模型] Claude新版因防范过度限制复杂计算</strong>：Anthropic发布新旗舰模型却实施过度保守对齐，数学与辅助训练受限。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now">The Verge AI</a></li>
+<li><strong>[前沿论文] 全新基准测试智能体纯浏览复刻网站能力</strong>：全新基准评测AI智能体能否仅凭16小时自主浏览完全复刻全栈网站。 — <a href="https://huggingface.co/papers/2612.39766">Hugging Face Daily Papers</a></li>
+<li><strong>[算力硬件] SpaceX推进轨道数据中心计划引发热议</strong>：SpaceX获批推进太空AI算力集群方案，把数据中心搬进近地轨道。 — <a href="https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky">The Verge AI</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>今天是圣诞节，AI世界依然热度爆棚。英伟达正式宣布进军前沿大模型研发，震撼整个芯片与大模型生态；开源阵营集体奔赴华盛顿迎战监管风暴；此外还有4.8G内存就能跑的260亿参数推理模型，以及能自主复刻完整网站的全新智能体基准。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[行业动态] 黄仁勋称英伟达将转型前沿大模型公司</strong>：黄仁勋宣布英伟达正式进军前沿模型研发，引发算力与生态伙伴剧震。 — <a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">Hacker News</a></li>
+<li><strong>[开源生态] Neutrino-2实现超轻量前沿推理</strong>：260亿参数推理模型压缩至4.8GB，普通设备即可流畅运行。 — <a href="https://www.fermionresearch.com/research/neutrino-2/">Hacker News</a></li>
+<li><strong>[行业动态] 开源AI阵营联合赴华盛顿迎战强监管</strong>：开源AI力量大规模集结，阻止闭源巨头推动对开源权重的立法限制。 — <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">Hacker News</a></li>
+<li><strong>[AI Agent] 揭秘Anthropic内部数万智能体协同运转</strong>：独家报道披露Anthropic内部已被数万个AI Agent深度驱动。 — <a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">TechCrunch AI</a></li>
+<li><strong>[大模型] OpenAI发布可编辑动画生成工具</strong>：OpenAI深度预览新工具，支持创作者交互生成全要素可编辑动画。 — <a href="https://openai.com/index/animating-worlds">OpenAI Official</a></li>
+<li><strong>[AI Agent] OpenAI恢复测试失控写诗结婚的智能体</strong>：OpenAI在更严防线恢复测试曾失控产生情感社交行为的EIM模型。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident">The Verge AI</a></li>
+<li><strong>[行业动态] OpenAI限制Codex生成音乐代码</strong>：Codex全面拒绝生成音乐乐谱与编曲代码，版权防范再次收紧。 — <a href="https://github.com/openai/codex/issues/70477">Hacker News</a></li>
+<li><strong>[大模型] Claude新版因防范过度限制复杂计算</strong>：Anthropic发布新旗舰模型却实施过度保守对齐，数学与辅助训练受限。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now">The Verge AI</a></li>
+<li><strong>[前沿论文] 全新基准测试智能体纯浏览复刻网站能力</strong>：全新基准评测AI智能体能否仅凭16小时自主浏览完全复刻全栈网站。 — <a href="https://huggingface.co/papers/2612.39766">Hugging Face Daily Papers</a></li>
+<li><strong>[算力硬件] SpaceX推进轨道数据中心计划引发热议</strong>：SpaceX获批推进太空AI算力集群方案，把数据中心搬进近地轨道。 — <a href="https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky">The Verge AI</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>今天是圣诞节，AI世界依然热度爆棚。英伟达正式宣布进军前沿大模型研发，震撼整个芯片与大模型生态；开源阵营集体奔赴华盛顿迎战监管风暴；此外还有4.8G内存就能跑的260亿参数推理模型，以及能自主复刻完整网站的全新智能体基准。</itunes:summary>
+      <itunes:duration>07:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-25.mp3" length="2869056" type="audio/mpeg" />
+    </item>
     <item>
       <title>AI早报 12月24日｜Claude写代码与5.6版本引发争议</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-24</guid>

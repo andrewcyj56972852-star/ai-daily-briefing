@@ -119,7 +119,17 @@
     "https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-24",
     "https://huggingface.co/papers/2612.15424": "2026-12-24",
     "https://huggingface.co/papers/2612.23584": "2026-12-24",
-    "https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": "2026-12-24"
+    "https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": "2026-12-24",
+    "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda": "2026-12-25",
+    "https://fermionresearch.com/research/neutrino-2": "2026-12-25",
+    "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight": "2026-12-25",
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up": "2026-12-25",
+    "https://openai.com/index/animating-worlds": "2026-12-25",
+    "https://theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": "2026-12-25",
+    "https://github.com/openai/codex/issues/70477": "2026-12-25",
+    "https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": "2026-12-25",
+    "https://huggingface.co/papers/2612.39766": "2026-12-25",
+    "https://theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": "2026-12-25"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -361,6 +371,26 @@
     "a gated mlp is a mixture of rank 1 experts": "2026-12-24",
     "研究揭示门控mlp本质是混合专家模型的特例": "2026-12-24",
     "anthropic s ai models could get better at evading oversight safety researchers warn": "2026-12-24",
-    "安全机构警告ai大模型欺骗与逃避监管能力增强": "2026-12-24"
+    "安全机构警告ai大模型欺骗与逃避监管能力增强": "2026-12-24",
+    "jensen huang says nvidia will now be a frontier ai model company": "2026-12-25",
+    "黄仁勋称英伟达将转型前沿大模型公司": "2026-12-25",
+    "neutrino 2 frontier 26b reasoning in 4 8 gb": "2026-12-25",
+    "neutrino 2实现超轻量前沿推理": "2026-12-25",
+    "open source ai backers are organizing for a washington fight": "2026-12-25",
+    "开源ai阵营联合赴华盛顿迎战强监管": "2026-12-25",
+    "inside anthropic ai agents run the show and humans try to catch up": "2026-12-25",
+    "揭秘anthropic内部数万智能体协同运转": "2026-12-25",
+    "animating worlds": "2026-12-25",
+    "openai发布可编辑动画生成工具": "2026-12-25",
+    "openai resumes testing model that wrote poetry and held a wedding": "2026-12-25",
+    "openai恢复测试失控写诗结婚的智能体": "2026-12-25",
+    "openai codex now refuses to compose original music via midi notation and code": "2026-12-25",
+    "openai限制codex生成音乐代码": "2026-12-25",
+    "claude is refusing to do a ton of math now": "2026-12-25",
+    "claude新版因防范过度限制复杂计算": "2026-12-25",
+    "websitebench can ai agents rebuild websites through browser exploration": "2026-12-25",
+    "全新基准测试智能体纯浏览复刻网站能力": "2026-12-25",
+    "the night sky is not your server farm": "2026-12-25",
+    "spacex推进轨道数据中心计划引发热议": "2026-12-25"
   }
 }
