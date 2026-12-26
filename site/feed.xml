@@ -9,7 +9,7 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Fri, 25 Dec 2026 02:41:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:30:52 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -26,6 +26,44 @@
       <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
     </image>
     <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 12月26日｜自我进化Agent研究与Opus5.6安全边界引发热议</title>
+      <guid isPermaLink="false">ai-trend-radar-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 10:30:52 +0800</pubDate>
+      <description><![CDATA[<p>本期涵盖AI Agent自我进化基准测试RSIBench、Claude Opus 5.6安全对齐细节披露、AI领域提速离职潮现象，以及多Agent系统提示词感染防御与自动化对齐研究等前沿动态。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[AI Agent] RSIBench：评估AI Agent自我改进能力的新基准</strong>：最新研究推出RSIBench，探索智能体能否自主优化自身运行框架。 — <a href="https://huggingface.co/papers/2612.41450">Hugging Face Daily Papers</a></li>
+<li><strong>[大模型] Anthropic证实Opus5.6对安全规则存在过度防范</strong>：Anthropic员工透露最新模型在对齐训练后表现出过度偏执。 — <a href="https://twitter.com/_sholtodouglas/status/2136543791209455758">Hacker News</a></li>
+<li><strong>[行业动态] 2026年AI领域掀起提速离职潮</strong>：越来越多顶级研究员因担忧安全赶不上研发速度而选择离职。 — <a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/">TechCrunch AI</a></li>
+<li><strong>[AI Agent] 前沿研究提出防止多智能体提示词感染的新架构</strong>：研究者通过信息流控制技术，切断多智能体协作中的恶意指令传染。 — <a href="https://huggingface.co/papers/2612.37946">Hugging Face Daily Papers</a></li>
+<li><strong>[AI Agent] 极简主义设计：命令行终端或成编程Agent唯一所需工具</strong>：开发者提出极简框架，认为基础命令行足以让代码智能体发挥极致效能。 — <a href="https://ytimesy.com/blog/bash-only">Hacker News</a></li>
+<li><strong>[前沿论文] 安全自动化研究：利用AI完成超级对齐科研</strong>：论文提出将超级对齐转化为可信AI研究助手构建，实现安全科研自动化。 — <a href="https://arxiv.org/abs/2612.39815">arXiv cs.AI</a></li>
+<li><strong>[前沿论文] 研究揭示AI评审存在对AI改写论文的偏好偏见</strong>：实验发现大模型作为审稿人时，更容易给经AI润色的论文打出高分。 — <a href="https://huggingface.co/papers/2612.41229">Hugging Face Daily Papers</a></li>
+<li><strong>[算力硬件] Rabbit R1发布OS3更新：打造跨平台Agent操作系统</strong>：曾经的AI硬件设备迎来重磅软件重构，主打智能体操作系统。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update">The Verge AI</a></li>
+<li><strong>[行业动态] 知名待办事项软件Things接入ChatGPT与Claude</strong>：老牌任务管理应用引入大模型助手，支持自然语言对话建任务。 — <a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">TechCrunch AI</a></li>
+<li><strong>[前沿论文] 大模型能否自我觉察偏见？最新评估给出否定答案</strong>：实验表明大模型无法自我预测偏见，其自我审计能力受到质疑。 — <a href="https://huggingface.co/papers/2612.34280">Hugging Face Daily Papers</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>本期涵盖AI Agent自我进化基准测试RSIBench、Claude Opus 5.6安全对齐细节披露、AI领域提速离职潮现象，以及多Agent系统提示词感染防御与自动化对齐研究等前沿动态。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[AI Agent] RSIBench：评估AI Agent自我改进能力的新基准</strong>：最新研究推出RSIBench，探索智能体能否自主优化自身运行框架。 — <a href="https://huggingface.co/papers/2612.41450">Hugging Face Daily Papers</a></li>
+<li><strong>[大模型] Anthropic证实Opus5.6对安全规则存在过度防范</strong>：Anthropic员工透露最新模型在对齐训练后表现出过度偏执。 — <a href="https://twitter.com/_sholtodouglas/status/2136543791209455758">Hacker News</a></li>
+<li><strong>[行业动态] 2026年AI领域掀起提速离职潮</strong>：越来越多顶级研究员因担忧安全赶不上研发速度而选择离职。 — <a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/">TechCrunch AI</a></li>
+<li><strong>[AI Agent] 前沿研究提出防止多智能体提示词感染的新架构</strong>：研究者通过信息流控制技术，切断多智能体协作中的恶意指令传染。 — <a href="https://huggingface.co/papers/2612.37946">Hugging Face Daily Papers</a></li>
+<li><strong>[AI Agent] 极简主义设计：命令行终端或成编程Agent唯一所需工具</strong>：开发者提出极简框架，认为基础命令行足以让代码智能体发挥极致效能。 — <a href="https://ytimesy.com/blog/bash-only">Hacker News</a></li>
+<li><strong>[前沿论文] 安全自动化研究：利用AI完成超级对齐科研</strong>：论文提出将超级对齐转化为可信AI研究助手构建，实现安全科研自动化。 — <a href="https://arxiv.org/abs/2612.39815">arXiv cs.AI</a></li>
+<li><strong>[前沿论文] 研究揭示AI评审存在对AI改写论文的偏好偏见</strong>：实验发现大模型作为审稿人时，更容易给经AI润色的论文打出高分。 — <a href="https://huggingface.co/papers/2612.41229">Hugging Face Daily Papers</a></li>
+<li><strong>[算力硬件] Rabbit R1发布OS3更新：打造跨平台Agent操作系统</strong>：曾经的AI硬件设备迎来重磅软件重构，主打智能体操作系统。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update">The Verge AI</a></li>
+<li><strong>[行业动态] 知名待办事项软件Things接入ChatGPT与Claude</strong>：老牌任务管理应用引入大模型助手，支持自然语言对话建任务。 — <a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">TechCrunch AI</a></li>
+<li><strong>[前沿论文] 大模型能否自我觉察偏见？最新评估给出否定答案</strong>：实验表明大模型无法自我预测偏见，其自我审计能力受到质疑。 — <a href="https://huggingface.co/papers/2612.34280">Hugging Face Daily Papers</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>本期涵盖AI Agent自我进化基准测试RSIBench、Claude Opus 5.6安全对齐细节披露、AI领域提速离职潮现象，以及多Agent系统提示词感染防御与自动化对齐研究等前沿动态。</itunes:summary>
+      <itunes:duration>09:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-26.mp3" length="3357936" type="audio/mpeg" />
+    </item>
     <item>
       <title>AI早报 12月25日｜英伟达宣布亲自下场做前沿大模型</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-25</guid>

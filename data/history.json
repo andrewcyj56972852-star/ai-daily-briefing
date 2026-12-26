@@ -129,7 +129,17 @@
     "https://github.com/openai/codex/issues/70477": "2026-12-25",
     "https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": "2026-12-25",
     "https://huggingface.co/papers/2612.39766": "2026-12-25",
-    "https://theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": "2026-12-25"
+    "https://theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": "2026-12-25",
+    "https://huggingface.co/papers/2612.41450": "2026-12-26",
+    "https://twitter.com/_sholtodouglas/status/2136543791209455758": "2026-12-26",
+    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": "2026-12-26",
+    "https://huggingface.co/papers/2612.37946": "2026-12-26",
+    "https://ytimesy.com/blog/bash-only": "2026-12-26",
+    "https://arxiv.org/abs/2612.39815": "2026-12-26",
+    "https://huggingface.co/papers/2612.41229": "2026-12-26",
+    "https://theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": "2026-12-26",
+    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude": "2026-12-26",
+    "https://huggingface.co/papers/2612.34280": "2026-12-26"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -391,6 +401,26 @@
     "websitebench can ai agents rebuild websites through browser exploration": "2026-12-25",
     "全新基准测试智能体纯浏览复刻网站能力": "2026-12-25",
     "the night sky is not your server farm": "2026-12-25",
-    "spacex推进轨道数据中心计划引发热议": "2026-12-25"
+    "spacex推进轨道数据中心计划引发热议": "2026-12-25",
+    "rsibench can ai agents improve their own harnesses": "2026-12-26",
+    "rsibench 评估ai agent自我改进能力的新基准": "2026-12-26",
+    "anthropic employee confirms opus 5 6 s paranoia about rules and guardrails": "2026-12-26",
+    "anthropic证实opus5 6对安全规则存在过度防范": "2026-12-26",
+    "2026 was the year ai pace quitting became a thing": "2026-12-26",
+    "2026年ai领域掀起提速离职潮": "2026-12-26",
+    "beyond a single agent information flow control against prompt infection in multi agent llm systems": "2026-12-26",
+    "前沿研究提出防止多智能体提示词感染的新架构": "2026-12-26",
+    "bash is the only tool a coding agent needs": "2026-12-26",
+    "极简主义设计 命令行终端或成编程agent唯一所需工具": "2026-12-26",
+    "safe automated research": "2026-12-26",
+    "安全自动化研究 利用ai完成超级对齐科研": "2026-12-26",
+    "do llm reviewers favor llm rewritten papers evidence from neutral and acceptance maximizing rewrites": "2026-12-26",
+    "研究揭示ai评审存在对ai改写论文的偏好偏见": "2026-12-26",
+    "rabbit r1 gets a rebirth with os3 software overhaul": "2026-12-26",
+    "rabbit r1发布os3更新 打造跨平台agent操作系统": "2026-12-26",
+    "popular to do app things now works with chatgpt and claude": "2026-12-26",
+    "知名待办事项软件things接入chatgpt与claude": "2026-12-26",
+    "language models as observers of their own bias": "2026-12-26",
+    "大模型能否自我觉察偏见 最新评估给出否定答案": "2026-12-26"
   }
 }
