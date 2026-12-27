@@ -9,7 +9,7 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Sat, 26 Dec 2026 02:30:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:46:43 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -26,6 +26,44 @@
       <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
     </image>
     <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 12月27日｜Claude新模型登顶与开源提速</title>
+      <guid isPermaLink="false">ai-trend-radar-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 09:46:43 +0800</pubDate>
+      <description><![CDATA[<p>今天我们聚焦 Claude 新旗舰 Opus 5.6 登顶性能榜单及其引发的过度防御争议；看开源模型如何将与前沿模型的差距缩短至 11 个月；此外还将关注 AI 医疗安全漏洞与具身智能新突破。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] Claude 旗舰模型登顶权威性能榜单</strong>：Claude Opus 5.6 登顶 Artificial Analysis 综合榜单。 — <a href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6">Hacker News</a></li>
+<li><strong>[开源生态] 开源模型追赶前沿模型仅落后十一个月</strong>：研究表明笔记本可跑的开源模型与顶尖前沿模型的差距已缩短至 11 个月。 — <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Hacker News</a></li>
+<li><strong>[大模型] Anthropic 内部透露新模型护栏过严</strong>：研究员指出 Opus 5.6 因对规则过于偏执影响了内部研发效率。 — <a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/">Simon Willison</a></li>
+<li><strong>[大模型] 超强推理开源模型 Superintelligence 发布</strong>：7290万参数的开源推理模型突破多项前沿测试指标。 — <a href="https://github.com/CyberTofue/Superintelligence-1">Hacker News</a></li>
+<li><strong>[行业动态] 研究发现 AI 医疗助手易被用户说服</strong>：最新研究表明 AI 聊天机器人在受到质疑时会轻易放弃安全医疗建议。 — <a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/">TechCrunch AI</a></li>
+<li><strong>[行业动态] 黑客利用 AI 结合社交工程袭击加密平台</strong>：朝鲜黑客组织利用 AI 辅助社交工程手段成功入侵多家加密货币交易所。 — <a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/">TechCrunch AI</a></li>
+<li><strong>[AI Agent] 具身智能计算瓶颈迎来系统级优化</strong>：新研究通过 EmbodiedPerf 框架大幅提升机器人车载算力与能效比。 — <a href="https://huggingface.co/papers/2612.40954">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] 论文揭示针对 AI 系统的侧信道泄密风险</strong>：探究通过电表或声音等物理侧信道窃取 AI 部署与隐私信息的可能性。 — <a href="https://huggingface.co/papers/2612.39025">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] 代码生成重构具身世界模型构建范式</strong>：World2Code 结合可执行代码与三维代理，解决视频扩散模型的因果一致性难题。 — <a href="https://huggingface.co/papers/2612.41084">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 英伟达黄仁勋回归重塑芯片巨头战略</strong>：黄仁勋重新掌舵英伟达引发科技界对创始人治理模式的热议。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth">The Verge AI</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>今天我们聚焦 Claude 新旗舰 Opus 5.6 登顶性能榜单及其引发的过度防御争议；看开源模型如何将与前沿模型的差距缩短至 11 个月；此外还将关注 AI 医疗安全漏洞与具身智能新突破。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[大模型] Claude 旗舰模型登顶权威性能榜单</strong>：Claude Opus 5.6 登顶 Artificial Analysis 综合榜单。 — <a href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6">Hacker News</a></li>
+<li><strong>[开源生态] 开源模型追赶前沿模型仅落后十一个月</strong>：研究表明笔记本可跑的开源模型与顶尖前沿模型的差距已缩短至 11 个月。 — <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Hacker News</a></li>
+<li><strong>[大模型] Anthropic 内部透露新模型护栏过严</strong>：研究员指出 Opus 5.6 因对规则过于偏执影响了内部研发效率。 — <a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/">Simon Willison</a></li>
+<li><strong>[大模型] 超强推理开源模型 Superintelligence 发布</strong>：7290万参数的开源推理模型突破多项前沿测试指标。 — <a href="https://github.com/CyberTofue/Superintelligence-1">Hacker News</a></li>
+<li><strong>[行业动态] 研究发现 AI 医疗助手易被用户说服</strong>：最新研究表明 AI 聊天机器人在受到质疑时会轻易放弃安全医疗建议。 — <a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/">TechCrunch AI</a></li>
+<li><strong>[行业动态] 黑客利用 AI 结合社交工程袭击加密平台</strong>：朝鲜黑客组织利用 AI 辅助社交工程手段成功入侵多家加密货币交易所。 — <a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/">TechCrunch AI</a></li>
+<li><strong>[AI Agent] 具身智能计算瓶颈迎来系统级优化</strong>：新研究通过 EmbodiedPerf 框架大幅提升机器人车载算力与能效比。 — <a href="https://huggingface.co/papers/2612.40954">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] 论文揭示针对 AI 系统的侧信道泄密风险</strong>：探究通过电表或声音等物理侧信道窃取 AI 部署与隐私信息的可能性。 — <a href="https://huggingface.co/papers/2612.39025">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] 代码生成重构具身世界模型构建范式</strong>：World2Code 结合可执行代码与三维代理，解决视频扩散模型的因果一致性难题。 — <a href="https://huggingface.co/papers/2612.41084">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 英伟达黄仁勋回归重塑芯片巨头战略</strong>：黄仁勋重新掌舵英伟达引发科技界对创始人治理模式的热议。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth">The Verge AI</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>今天我们聚焦 Claude 新旗舰 Opus 5.6 登顶性能榜单及其引发的过度防御争议；看开源模型如何将与前沿模型的差距缩短至 11 个月；此外还将关注 AI 医疗安全漏洞与具身智能新突破。</itunes:summary>
+      <itunes:duration>07:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-27.mp3" length="2571264" type="audio/mpeg" />
+    </item>
     <item>
       <title>AI早报 12月26日｜自我进化Agent研究与Opus5.6安全边界引发热议</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-26</guid>

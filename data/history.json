@@ -139,7 +139,17 @@
     "https://huggingface.co/papers/2612.41229": "2026-12-26",
     "https://theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": "2026-12-26",
     "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude": "2026-12-26",
-    "https://huggingface.co/papers/2612.34280": "2026-12-26"
+    "https://huggingface.co/papers/2612.34280": "2026-12-26",
+    "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6": "2026-12-27",
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap": "2026-12-27",
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas": "2026-12-27",
+    "https://github.com/CyberTofue/Superintelligence-1": "2026-12-27",
+    "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": "2026-12-27",
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": "2026-12-27",
+    "https://huggingface.co/papers/2612.40954": "2026-12-27",
+    "https://huggingface.co/papers/2612.39025": "2026-12-27",
+    "https://huggingface.co/papers/2612.41084": "2026-12-27",
+    "https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": "2026-12-27"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -421,6 +431,26 @@
     "popular to do app things now works with chatgpt and claude": "2026-12-26",
     "知名待办事项软件things接入chatgpt与claude": "2026-12-26",
     "language models as observers of their own bias": "2026-12-26",
-    "大模型能否自我觉察偏见 最新评估给出否定答案": "2026-12-26"
+    "大模型能否自我觉察偏见 最新评估给出否定答案": "2026-12-26",
+    "claude opus 5 6 takes the 1 spot on the artificial analysis intelligence index": "2026-12-27",
+    "claude 旗舰模型登顶权威性能榜单": "2026-12-27",
+    "frontier ai arrives in laptop sized open models approximately 11 months later": "2026-12-27",
+    "开源模型追赶前沿模型仅落后十一个月": "2026-12-27",
+    "quoting sholto douglas anthropic": "2026-12-27",
+    "anthropic 内部透露新模型护栏过严": "2026-12-27",
+    "superintelligence 1 72 9m sota frontier reasoning language model": "2026-12-27",
+    "超强推理开源模型 superintelligence 发布": "2026-12-27",
+    "study finds ai chatbots abandon safe medical advice when users push back": "2026-12-27",
+    "研究发现 ai 医疗助手易被用户说服": "2026-12-27",
+    "north korean crypto hacks are reportedly powered by ai and social engineering": "2026-12-27",
+    "黑客利用 ai 结合社交工程袭击加密平台": "2026-12-27",
+    "from policies to systems characterizing and optimizing embodied ai execution with embodiedperf": "2026-12-27",
+    "具身智能计算瓶颈迎来系统级优化": "2026-12-27",
+    "big agent is watching you an empirical study of things that should probably not work": "2026-12-27",
+    "论文揭示针对 ai 系统的侧信道泄密风险": "2026-12-27",
+    "world2code rethinking the role of video diffusion in code world models": "2026-12-27",
+    "代码生成重构具身世界模型构建范式": "2026-12-27",
+    "jensen huang and the dark side of the founder myth": "2026-12-27",
+    "英伟达黄仁勋回归重塑芯片巨头战略": "2026-12-27"
   }
 }
