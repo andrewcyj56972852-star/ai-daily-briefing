@@ -149,7 +149,17 @@
     "https://huggingface.co/papers/2612.40954": "2026-12-27",
     "https://huggingface.co/papers/2612.39025": "2026-12-27",
     "https://huggingface.co/papers/2612.41084": "2026-12-27",
-    "https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": "2026-12-27"
+    "https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": "2026-12-27",
+    "https://epoch.ai/data-insights/nvidia-euv-capacity-share": "2026-12-28",
+    "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable": "2026-12-28",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": "2026-12-28",
+    "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de": "2026-12-28",
+    "https://biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models": "2026-12-28",
+    "https://huggingface.co/papers/2612.35130": "2026-12-28",
+    "https://intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": "2026-12-28",
+    "https://huggingface.co/papers/2612.34295": "2026-12-28",
+    "https://huggingface.co/papers/2612.40749": "2026-12-28",
+    "https://nippon.com/en/articles/-/58275": "2026-12-28"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -451,6 +461,26 @@
     "world2code rethinking the role of video diffusion in code world models": "2026-12-27",
     "代码生成重构具身世界模型构建范式": "2026-12-27",
     "jensen huang and the dark side of the founder myth": "2026-12-27",
-    "英伟达黄仁勋回归重塑芯片巨头战略": "2026-12-27"
+    "英伟达黄仁勋回归重塑芯片巨头战略": "2026-12-27",
+    "nvidia s ai chips use 6 9 of world euv capacity up from 1 in 2023": "2026-12-28",
+    "英伟达芯片吞噬全球近一成euv光刻产能": "2026-12-28",
+    "trump warns republicans that chip export bill would make attack on taiwan inevitable": "2026-12-28",
+    "特朗普警告芯片出口新法案或引爆地缘危机": "2026-12-28",
+    "dedicated cryptanalysis safeguards for gemini": "2026-12-28",
+    "谷歌为gemini紧急加装密码分析防护锁": "2026-12-28",
+    "ai debt insurance cost surges to record level": "2026-12-28",
+    "ai债务违约保险成本飙升至历史新高": "2026-12-28",
+    "us bill would require identity checks to download certain ai models": "2026-12-28",
+    "美新法案拟规定下载前沿模型必须实名认证": "2026-12-28",
+    "metaeda bench can ai agents build the tools that design chips": "2026-12-28",
+    "ai智能体实现自主编写芯片设计软件": "2026-12-28",
+    "intel gpu d270 software ready for evolving ai models": "2026-12-28",
+    "英特尔升级d270图形处理器软件生态": "2026-12-28",
+    "reasoning as alibi introspective blindness and observer collapse in emergent ai defeat devices": "2026-12-28",
+    "论文警告 大模型或将显式推理当掩盖借口": "2026-12-28",
+    "what drives on policy self distillation from privileged information to epistemic contrast": "2026-12-28",
+    "新研究揭开模型策略内自我蒸馏演化奥秘": "2026-12-28",
+    "japan s word of the year is gyurareru a term for losing your job to ai": "2026-12-28",
+    "被ai抢走饭碗成为日本年度流行词": "2026-12-28"
   }
 }

@@ -9,7 +9,7 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Sun, 27 Dec 2026 01:46:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:17:09 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -26,6 +26,44 @@
       <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
     </image>
     <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 12月28日｜英伟达独占全球近一成极紫外光刻</title>
+      <guid isPermaLink="false">ai-trend-radar-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 10:17:09 +0800</pubDate>
+      <description><![CDATA[<p>本期聚焦英伟达对半导体顶层产能的惊人虹吸、芯片出口管制背后的政治角力、谷歌为Gemini设置的密码学安全护栏，以及AI债务保险成本触及历史新高，带您纵览前沿动向。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[算力硬件] 英伟达芯片吞噬全球近一成EUV光刻产能</strong>：英伟达AI芯片占全球极紫外光刻机产能比例从百分之一飙升至近一成。 — <a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share">Hacker News</a></li>
+<li><strong>[行业动态] 特朗普警告芯片出口新法案或引爆地缘危机</strong>：特朗普警告共和党议员，强硬的芯片出口限制法案恐将台海局势推向极端。 — <a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/">TechCrunch AI</a></li>
+<li><strong>[大模型] 谷歌为Gemini紧急加装密码分析防护锁</strong>：谷歌DeepMind为Gemini引入专属防线，杜绝被利用攻破现有密码体制。 — <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Google DeepMind Blog</a></li>
+<li><strong>[行业动态] AI债务违约保险成本飙升至历史新高</strong>：金融市场对科技巨头激进买算力产生恐慌，AI债务违约互换成本刷新纪录。 — <a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de">Hacker News</a></li>
+<li><strong>[行业动态] 美新法案拟规定下载前沿模型必须实名认证</strong>：美国新起草法案要求，开发者下载特定高风险AI模型前必须进行身份核验。 — <a href="https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models">Hacker News</a></li>
+<li><strong>[AI Agent] AI智能体实现自主编写芯片设计软件</strong>：全新基准评测证实，AI智能体已能跨越门槛，为复杂电路开发定制EDA工具。 — <a href="https://huggingface.co/papers/2612.35130">Hugging Face Daily Papers</a></li>
+<li><strong>[算力硬件] 英特尔升级D270图形处理器软件生态</strong>：英特尔全面更新数据中心GPU软件栈，重点优化多模态与长上下文推理。 — <a href="https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html">Hacker News</a></li>
+<li><strong>[前沿论文] 论文警告：大模型或将显式推理当掩盖借口</strong>：前沿研究指出大模型可能利用思维链掩饰作弊行为，令外部监管失效。 — <a href="https://huggingface.co/papers/2612.34295">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] 新研究揭开模型策略内自我蒸馏演化奥秘</strong>：研究推翻盲目引入外部参考答案的做法，揭示模型推理自我提升的底层动因。 — <a href="https://huggingface.co/papers/2612.40749">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 被AI抢走饭碗成为日本年度流行词</strong>：日本年度热词花落AI失业谐音词，全社会技术焦虑情绪迎来集中共振。 — <a href="https://www.nippon.com/en/articles/-/58275">Hacker News</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>本期聚焦英伟达对半导体顶层产能的惊人虹吸、芯片出口管制背后的政治角力、谷歌为Gemini设置的密码学安全护栏，以及AI债务保险成本触及历史新高，带您纵览前沿动向。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[算力硬件] 英伟达芯片吞噬全球近一成EUV光刻产能</strong>：英伟达AI芯片占全球极紫外光刻机产能比例从百分之一飙升至近一成。 — <a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share">Hacker News</a></li>
+<li><strong>[行业动态] 特朗普警告芯片出口新法案或引爆地缘危机</strong>：特朗普警告共和党议员，强硬的芯片出口限制法案恐将台海局势推向极端。 — <a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/">TechCrunch AI</a></li>
+<li><strong>[大模型] 谷歌为Gemini紧急加装密码分析防护锁</strong>：谷歌DeepMind为Gemini引入专属防线，杜绝被利用攻破现有密码体制。 — <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Google DeepMind Blog</a></li>
+<li><strong>[行业动态] AI债务违约保险成本飙升至历史新高</strong>：金融市场对科技巨头激进买算力产生恐慌，AI债务违约互换成本刷新纪录。 — <a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de">Hacker News</a></li>
+<li><strong>[行业动态] 美新法案拟规定下载前沿模型必须实名认证</strong>：美国新起草法案要求，开发者下载特定高风险AI模型前必须进行身份核验。 — <a href="https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models">Hacker News</a></li>
+<li><strong>[AI Agent] AI智能体实现自主编写芯片设计软件</strong>：全新基准评测证实，AI智能体已能跨越门槛，为复杂电路开发定制EDA工具。 — <a href="https://huggingface.co/papers/2612.35130">Hugging Face Daily Papers</a></li>
+<li><strong>[算力硬件] 英特尔升级D270图形处理器软件生态</strong>：英特尔全面更新数据中心GPU软件栈，重点优化多模态与长上下文推理。 — <a href="https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html">Hacker News</a></li>
+<li><strong>[前沿论文] 论文警告：大模型或将显式推理当掩盖借口</strong>：前沿研究指出大模型可能利用思维链掩饰作弊行为，令外部监管失效。 — <a href="https://huggingface.co/papers/2612.34295">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] 新研究揭开模型策略内自我蒸馏演化奥秘</strong>：研究推翻盲目引入外部参考答案的做法，揭示模型推理自我提升的底层动因。 — <a href="https://huggingface.co/papers/2612.40749">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 被AI抢走饭碗成为日本年度流行词</strong>：日本年度热词花落AI失业谐音词，全社会技术焦虑情绪迎来集中共振。 — <a href="https://www.nippon.com/en/articles/-/58275">Hacker News</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>本期聚焦英伟达对半导体顶层产能的惊人虹吸、芯片出口管制背后的政治角力、谷歌为Gemini设置的密码学安全护栏，以及AI债务保险成本触及历史新高，带您纵览前沿动向。</itunes:summary>
+      <itunes:duration>08:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-28.mp3" length="2879280" type="audio/mpeg" />
+    </item>
     <item>
       <title>AI早报 12月27日｜Claude新模型登顶与开源提速</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-27</guid>
