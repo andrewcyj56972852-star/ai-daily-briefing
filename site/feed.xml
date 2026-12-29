@@ -9,7 +9,7 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Mon, 28 Dec 2026 02:17:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:17:13 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -26,6 +26,44 @@
       <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
     </image>
     <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 12月29日｜特朗普放行芯片限制法案</title>
+      <guid isPermaLink="false">ai-trend-radar-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 12:17:13 +0800</pubDate>
+      <description><![CDATA[<p>今天重点关注：特朗普允许更严格的 AI 芯片出口限制法案自动生效；Anthropic 桌面端隐私检测引发社区争议；FastAPI 官方宣布原生支持 MCP 智能体协议。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[算力硬件] 特朗普允许新 AI 芯片出口限制法案生效</strong>：美总统未签署但放行芯片出口新规，限制先进算力流向海外。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act">The Verge AI</a></li>
+<li><strong>[行业动态] Anthropic 桌面端隐蔽设备检测引争议</strong>：社区爆出 Claude 桌面应用后台检测用户设备，官方随后紧急说明。 — <a href="https://github.com/LayoutXML/Umber-Finch-check">Hacker News</a></li>
+<li><strong>[开源生态] FastAPI 宣布原生支持 MCP 智能体协议</strong>：热门 Python Web 框架原生接入 MCP，大幅降低智能体开发门槛。 — <a href="https://fastapi.tiangolo.com/tutorial/mcp/">Hacker News</a></li>
+<li><strong>[大模型] 深入剖析 DeepSeek 核心工程研发理念</strong>：深度访谈揭示 DeepSeek 在高效训练与架构优化上的工程智慧。 — <a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer">Hacker News</a></li>
+<li><strong>[前沿论文] Basil 1B：高性价比的扩散推理语言模型</strong>：最新研究推出十亿参数扩散模型，仅需极少算力即具备扎实推理力。 — <a href="https://huggingface.co/papers/2612.37545">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 谷歌为 Gemini 部署安全护栏防护密码学风险</strong>：针对潜在安全隐患，谷歌限制 Gemini 输出可能削弱加密强度的代码。 — <a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">TechCrunch AI</a></li>
+<li><strong>[AI Agent] Chronicle：实时双大脑语音智能体框架</strong>：创新性架构解决语音 Agent 实时交互与深度思考难以兼顾的痛点。 — <a href="https://huggingface.co/papers/2612.41890">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 巨头挤压下 AI 初创企业的生存法则</strong>：面对 OpenAI 与 Anthropic 的持续跨界，创业者亟需建立独家护城河。 — <a href="https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/">TechCrunch AI</a></li>
+<li><strong>[AI Agent] BenchSage：自然语言自动生成 Agent 评测</strong>：只需自然语言指令，即可自动构建可执行的高质量智能体测试基准。 — <a href="https://huggingface.co/papers/2612.40707">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 研报预警 AI 编程可能带来更多安全漏洞</strong>：AI 编程普及极大提升了代码量，却也带来了海量安全漏洞修复需求。 — <a href="https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/">TechCrunch AI</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>今天重点关注：特朗普允许更严格的 AI 芯片出口限制法案自动生效；Anthropic 桌面端隐私检测引发社区争议；FastAPI 官方宣布原生支持 MCP 智能体协议。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[算力硬件] 特朗普允许新 AI 芯片出口限制法案生效</strong>：美总统未签署但放行芯片出口新规，限制先进算力流向海外。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act">The Verge AI</a></li>
+<li><strong>[行业动态] Anthropic 桌面端隐蔽设备检测引争议</strong>：社区爆出 Claude 桌面应用后台检测用户设备，官方随后紧急说明。 — <a href="https://github.com/LayoutXML/Umber-Finch-check">Hacker News</a></li>
+<li><strong>[开源生态] FastAPI 宣布原生支持 MCP 智能体协议</strong>：热门 Python Web 框架原生接入 MCP，大幅降低智能体开发门槛。 — <a href="https://fastapi.tiangolo.com/tutorial/mcp/">Hacker News</a></li>
+<li><strong>[大模型] 深入剖析 DeepSeek 核心工程研发理念</strong>：深度访谈揭示 DeepSeek 在高效训练与架构优化上的工程智慧。 — <a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer">Hacker News</a></li>
+<li><strong>[前沿论文] Basil 1B：高性价比的扩散推理语言模型</strong>：最新研究推出十亿参数扩散模型，仅需极少算力即具备扎实推理力。 — <a href="https://huggingface.co/papers/2612.37545">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 谷歌为 Gemini 部署安全护栏防护密码学风险</strong>：针对潜在安全隐患，谷歌限制 Gemini 输出可能削弱加密强度的代码。 — <a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">TechCrunch AI</a></li>
+<li><strong>[AI Agent] Chronicle：实时双大脑语音智能体框架</strong>：创新性架构解决语音 Agent 实时交互与深度思考难以兼顾的痛点。 — <a href="https://huggingface.co/papers/2612.41890">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 巨头挤压下 AI 初创企业的生存法则</strong>：面对 OpenAI 与 Anthropic 的持续跨界，创业者亟需建立独家护城河。 — <a href="https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/">TechCrunch AI</a></li>
+<li><strong>[AI Agent] BenchSage：自然语言自动生成 Agent 评测</strong>：只需自然语言指令，即可自动构建可执行的高质量智能体测试基准。 — <a href="https://huggingface.co/papers/2612.40707">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 研报预警 AI 编程可能带来更多安全漏洞</strong>：AI 编程普及极大提升了代码量，却也带来了海量安全漏洞修复需求。 — <a href="https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/">TechCrunch AI</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>今天重点关注：特朗普允许更严格的 AI 芯片出口限制法案自动生效；Anthropic 桌面端隐私检测引发社区争议；FastAPI 官方宣布原生支持 MCP 智能体协议。</itunes:summary>
+      <itunes:duration>06:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-29.mp3" length="2427120" type="audio/mpeg" />
+    </item>
     <item>
       <title>AI早报 12月28日｜英伟达独占全球近一成极紫外光刻</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-28</guid>

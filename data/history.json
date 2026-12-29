@@ -159,7 +159,17 @@
     "https://intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": "2026-12-28",
     "https://huggingface.co/papers/2612.34295": "2026-12-28",
     "https://huggingface.co/papers/2612.40749": "2026-12-28",
-    "https://nippon.com/en/articles/-/58275": "2026-12-28"
+    "https://nippon.com/en/articles/-/58275": "2026-12-28",
+    "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": "2026-12-29",
+    "https://github.com/LayoutXML/Umber-Finch-check": "2026-12-29",
+    "https://fastapi.tiangolo.com/tutorial/mcp": "2026-12-29",
+    "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer": "2026-12-29",
+    "https://huggingface.co/papers/2612.37545": "2026-12-29",
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography": "2026-12-29",
+    "https://huggingface.co/papers/2612.41890": "2026-12-29",
+    "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": "2026-12-29",
+    "https://huggingface.co/papers/2612.40707": "2026-12-29",
+    "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch": "2026-12-29"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -481,6 +491,26 @@
     "what drives on policy self distillation from privileged information to epistemic contrast": "2026-12-28",
     "新研究揭开模型策略内自我蒸馏演化奥秘": "2026-12-28",
     "japan s word of the year is gyurareru a term for losing your job to ai": "2026-12-28",
-    "被ai抢走饭碗成为日本年度流行词": "2026-12-28"
+    "被ai抢走饭碗成为日本年度流行词": "2026-12-28",
+    "trump refuses to sign tougher ai export control bill but will let it become law": "2026-12-29",
+    "特朗普允许新 ai 芯片出口限制法案生效": "2026-12-29",
+    "check if claude desktop s hidden device check ran on your computer": "2026-12-29",
+    "anthropic 桌面端隐蔽设备检测引争议": "2026-12-29",
+    "fastapi now supports mcp powered by fastmcp": "2026-12-29",
+    "fastapi 宣布原生支持 mcp 智能体协议": "2026-12-29",
+    "the mind of a deepseek engineer": "2026-12-29",
+    "深入剖析 deepseek 核心工程研发理念": "2026-12-29",
+    "basil 1b building a reasoning diffusion language model with resource efficient training": "2026-12-29",
+    "basil 1b 高性价比的扩散推理语言模型": "2026-12-29",
+    "google says it s adding guardrails to prevent gemini from weakening cryptography": "2026-12-29",
+    "谷歌为 gemini 部署安全护栏防护密码学风险": "2026-12-29",
+    "chronicle a unified data post training and evaluation framework for real time dual brain voice agents": "2026-12-29",
+    "chronicle 实时双大脑语音智能体框架": "2026-12-29",
+    "when openai ships your roadmap 5 lessons for ai founders in 2027": "2026-12-29",
+    "巨头挤压下 ai 初创企业的生存法则": "2026-12-29",
+    "benchsage building executable agent benchmarks from plain language requests": "2026-12-29",
+    "benchsage 自然语言自动生成 agent 评测": "2026-12-29",
+    "ai s gift to workers in 2027 could be more security holes to patch": "2026-12-29",
+    "研报预警 ai 编程可能带来更多安全漏洞": "2026-12-29"
   }
 }

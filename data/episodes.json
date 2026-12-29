@@ -1,5 +1,118 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "AI早报 12月29日｜特朗普放行芯片限制法案",
+    "summary": "今天重点关注：特朗普允许更严格的 AI 芯片出口限制法案自动生效；Anthropic 桌面端隐私检测引发社区争议；FastAPI 官方宣布原生支持 MCP 智能体协议。",
+    "published_at": "2026-12-29T12:17:13.565426+08:00",
+    "audio_file": "episodes/2026-12-29.mp3",
+    "audio_bytes": 2427120,
+    "duration_sec": 405,
+    "voice": "zh-CN-YunxiNeural",
+    "items": [
+      {
+        "rank": 1,
+        "category": "算力硬件",
+        "title_zh": "特朗普允许新 AI 芯片出口限制法案生效",
+        "title_en": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "one_liner": "美总统未签署但放行芯片出口新规，限制先进算力流向海外。",
+        "spoken_segment": "首先来看算力监管方面的重大进展。美国总统特朗普宣布，虽然他认为新的 AI 芯片出口管制法案对外交关系有负面影响，因此拒绝亲自签字，但他选择顺应程序，允许该法案自动成为法律。这意味着针对先进 AI 芯片和算力的出口限制将进一步升级。对于全球算力供应链和芯片大厂来说，未来的合规压力和不确定性将显著增加，产业生态可能会迎来新一轮的调整与重构。",
+        "source": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      },
+      {
+        "rank": 2,
+        "category": "行业动态",
+        "title_zh": "Anthropic 桌面端隐蔽设备检测引争议",
+        "title_en": "Check if Claude Desktop's hidden device check ran on your computer",
+        "one_liner": "社区爆出 Claude 桌面应用后台检测用户设备，官方随后紧急说明。",
+        "spoken_segment": "接着是一条关于开发者社区的热点。近期有开发者在开源平台发布检测工具，指出 Anthropic 的 Claude 桌面客户端在后台默默运行了隐蔽的设备检测脚本。这一发现迅速在各大技术论坛引发了关于用户隐私和软件透明度的强烈讨论。虽然官方随后发布说明称这是出于反欺诈目的，并移除了相关测试，但这一事件依然引发了大家对于 AI 客户端安全边界的深刻反思。",
+        "source": "Hacker News",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check"
+      },
+      {
+        "rank": 3,
+        "category": "开源生态",
+        "title_zh": "FastAPI 宣布原生支持 MCP 智能体协议",
+        "title_en": "FastAPI now supports MCP (powered by FastMCP)",
+        "one_liner": "热门 Python Web 框架原生接入 MCP，大幅降低智能体开发门槛。",
+        "spoken_segment": "再来看开发工具的重磅升级。最受欢迎的 Python Web 框架 FastAPI 官方宣布接入模型上下文协议，也就是大家常说的 MCP。借助底层的 FastMCP 技术，开发者现在只需极少的代码，就能快速将已有的 API 服务包装成大模型可以直接调用的智能体工具。这一举措标志着 MCP 协议正在加速成为行业通用标准，极大地简化了应用层智能体的开发流程。",
+        "source": "Hacker News",
+        "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+      },
+      {
+        "rank": 4,
+        "category": "大模型",
+        "title_zh": "深入剖析 DeepSeek 核心工程研发理念",
+        "title_en": "The Mind of a DeepSeek Engineer",
+        "one_liner": "深度访谈揭示 DeepSeek 在高效训练与架构优化上的工程智慧。",
+        "spoken_segment": "大模型领域又有技术干货曝光。一份深入探讨 DeepSeek 核心工程师思考逻辑的文章引发了广泛关注。文中详细拆解了团队在极致算力利用率、混合专家架构优化以及低成本训练上的独特见解。与依赖暴力堆叠算力不同，DeepSeek 展现出了极其硬核的工程审美与数学直觉。这不仅为国内大模型路线提供了极具价值的范本，也为开源技术社区带来了诸多启发。",
+        "source": "Hacker News",
+        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+      },
+      {
+        "rank": 5,
+        "category": "前沿论文",
+        "title_zh": "Basil 1B：高性价比的扩散推理语言模型",
+        "title_en": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+        "one_liner": "最新研究推出十亿参数扩散模型，仅需极少算力即具备扎实推理力。",
+        "spoken_segment": "学术前沿方面，研究人员推出了名为 Basil 的十亿参数块扩散语言模型。该模型专注于数学、代码和科学领域的逻辑推理。令人瞩目的是，整个模型从零预训练到强化学习微调，仅仅消耗了大约一千五百个显卡小时，算力成本远低于同等性能的传统自回归模型。这一突破表明，扩散架构在语言推理任务上具有巨大的资源效率潜力，极具参考价值。",
+        "source": "Hugging Face Daily Papers",
+        "url": "https://huggingface.co/papers/2612.37545"
+      },
+      {
+        "rank": 6,
+        "category": "行业动态",
+        "title_zh": "谷歌为 Gemini 部署安全护栏防护密码学风险",
+        "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "one_liner": "针对潜在安全隐患，谷歌限制 Gemini 输出可能削弱加密强度的代码。",
+        "spoken_segment": "安全领域方面，谷歌官方宣布正在为旗下的 Gemini 大模型添加全新的安全护栏，专门防止模型生成可能削弱系统加密强度的代码或建议。此前有安全专家警告，大模型在辅助编程时可能会引入过时或存在漏洞的加密实现。谷歌这一举措表明，随着大模型深入核心基础设施开发，科技巨头正在主动提升对关键安全标准和密码学合规性的防护要求。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      },
+      {
+        "rank": 7,
+        "category": "AI Agent",
+        "title_zh": "Chronicle：实时双大脑语音智能体框架",
+        "title_en": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+        "one_liner": "创新性架构解决语音 Agent 实时交互与深度思考难以兼顾的痛点。",
+        "spoken_segment": "智能体方向又有新突破。全新发布的开源框架 Chronicle 提出了双大脑语音 Agent 架构。它将负责实时全双工对答的前台大脑，与负责复杂推理的后台大脑结合在一起，完美解决了语音交互中要速度还是要深度的两难抉择。配套发布的评测集涵盖了一千多个真实沙盒任务，为下一代兼具极致响应速度与高阶推理能力的语音助手奠定了坚实基础。",
+        "source": "Hugging Face Daily Papers",
+        "url": "https://huggingface.co/papers/2612.41890"
+      },
+      {
+        "rank": 8,
+        "category": "行业动态",
+        "title_zh": "巨头挤压下 AI 初创企业的生存法则",
+        "title_en": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "one_liner": "面对 OpenAI 与 Anthropic 的持续跨界，创业者亟需建立独家护城河。",
+        "spoken_segment": "商业生态方面，一篇针对 AI 创业公司的深度分析文章引人深思。随着 OpenAI 和 Anthropic 等头部厂商不断将触角伸向上层应用，许多初创公司的产品路线图直接变成了巨头的新功能。行业专家指出，在即将到来的二零二七年，创业者不能再仅凭简单的套壳界面生存，而必须紧密结合特定业务场景，构建私有数据壁垒与深度工作流，才能在巨头环伺中立于不败之地。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+      },
+      {
+        "rank": 9,
+        "category": "AI Agent",
+        "title_zh": "BenchSage：自然语言自动生成 Agent 评测",
+        "title_en": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+        "one_liner": "只需自然语言指令，即可自动构建可执行的高质量智能体测试基准。",
+        "spoken_segment": "评测基准也有新进展。评估智能体在复杂真实环境中的表现一直是个高昂且耗时难题。最新提出的 BenchSage 框架，能够将简单的自然语言需求，自动转化为包含真实环境配置与自动化验证手段的可执行测试集。这项技术省去了人工搭建测试沙盒的繁琐过程，极大地提升了 Agent 测试的准确性与迭代效率，有助于推动智能体技术的标准化落地。",
+        "source": "Hugging Face Daily Papers",
+        "url": "https://huggingface.co/papers/2612.40707"
+      },
+      {
+        "rank": 10,
+        "category": "行业动态",
+        "title_zh": "研报预警 AI 编程可能带来更多安全漏洞",
+        "title_en": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "one_liner": "AI 编程普及极大提升了代码量，却也带来了海量安全漏洞修复需求。",
+        "spoken_segment": "最后来看一条关于就业与安全趋势的研报。随着 AI 辅助编程工具的普及，开发人员产出代码的速度提升了数倍，但随之而来的副作用也日益显现。最新的分析预测，二零二七年企业将面临更多的代码安全漏洞。虽然初级程序员的岗位空间受到挤压，但市场上对能够审查 AI 代码、防御网络威胁的安全专家需求正在爆发式增长，程序员的技能重心正在加速转变。",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      }
+    ],
+    "transcript": "大家早上好！今天是2026年12月29日。欢迎收听今天的 AI 科技早报。今天 AI 圈可谓是风波不断：从美国芯片出口新规的最新动向，到 Anthropic 客户端隐私争议，再到 FastAPI 对 Agent 协议的重磅支持，每一条都值得关注。接下来，让我们快速梳理今天的十条核心资讯！\n\n来看今天的第一条重磅消息。特朗普允许新 AI 芯片出口限制法案生效。首先来看算力监管方面的重大进展。美国总统特朗普宣布，虽然他认为新的 AI 芯片出口管制法案对外交关系有负面影响，因此拒绝亲自签字，但他选择顺应程序，允许该法案自动成为法律。这意味着针对先进 AI 芯片和算力的出口限制将进一步升级。对于全球算力供应链和芯片大厂来说，未来的合规压力和不确定性将显著增加，产业生态可能会迎来新一轮的调整与重构。\n\n接着看第二条。Anthropic 桌面端隐蔽设备检测引争议。接着是一条关于开发者社区的热点。近期有开发者在开源平台发布检测工具，指出 Anthropic 的 Claude 桌面客户端在后台默默运行了隐蔽的设备检测脚本。这一发现迅速在各大技术论坛引发了关于用户隐私和软件透明度的强烈讨论。虽然官方随后发布说明称这是出于反欺诈目的，并移除了相关测试，但这一事件依然引发了大家对于 AI 客户端安全边界的深刻反思。\n\n第三条消息。FastAPI 宣布原生支持 MCP 智能体协议。再来看开发工具的重磅升级。最受欢迎的 Python Web 框架 FastAPI 官方宣布接入模型上下文协议，也就是大家常说的 MCP。借助底层的 FastMCP 技术，开发者现在只需极少的代码，就能快速将已有的 API 服务包装成大模型可以直接调用的智能体工具。这一举措标志着 MCP 协议正在加速成为行业通用标准，极大地简化了应用层智能体的开发流程。\n\n来看第四条。深入剖析 DeepSeek 核心工程研发理念。大模型领域又有技术干货曝光。一份深入探讨 DeepSeek 核心工程师思考逻辑的文章引发了广泛关注。文中详细拆解了团队在极致算力利用率、混合专家架构优化以及低成本训练上的独特见解。与依赖暴力堆叠算力不同，DeepSeek 展现出了极其硬核的工程审美与数学直觉。这不仅为国内大模型路线提供了极具价值的范本，也为开源技术社区带来了诸多启发。\n\n接下来是第五条。Basil 1B：高性价比的扩散推理语言模型。学术前沿方面，研究人员推出了名为 Basil 的十亿参数块扩散语言模型。该模型专注于数学、代码和科学领域的逻辑推理。令人瞩目的是，整个模型从零预训练到强化学习微调，仅仅消耗了大约一千五百个显卡小时，算力成本远低于同等性能的传统自回归模型。这一突破表明，扩散架构在语言推理任务上具有巨大的资源效率潜力，极具参考价值。\n\n现在进入下半场，第六条消息。谷歌为 Gemini 部署安全护栏防护密码学风险。安全领域方面，谷歌官方宣布正在为旗下的 Gemini 大模型添加全新的安全护栏，专门防止模型生成可能削弱系统加密强度的代码或建议。此前有安全专家警告，大模型在辅助编程时可能会引入过时或存在漏洞的加密实现。谷歌这一举措表明，随着大模型深入核心基础设施开发，科技巨头正在主动提升对关键安全标准和密码学合规性的防护要求。\n\n第七条。Chronicle：实时双大脑语音智能体框架。智能体方向又有新突破。全新发布的开源框架 Chronicle 提出了双大脑语音 Agent 架构。它将负责实时全双工对答的前台大脑，与负责复杂推理的后台大脑结合在一起，完美解决了语音交互中要速度还是要深度的两难抉择。配套发布的评测集涵盖了一千多个真实沙盒任务，为下一代兼具极致响应速度与高阶推理能力的语音助手奠定了坚实基础。\n\n接着看第八条。巨头挤压下 AI 初创企业的生存法则。商业生态方面，一篇针对 AI 创业公司的深度分析文章引人深思。随着 OpenAI 和 Anthropic 等头部厂商不断将触角伸向上层应用，许多初创公司的产品路线图直接变成了巨头的新功能。行业专家指出，在即将到来的二零二七年，创业者不能再仅凭简单的套壳界面生存，而必须紧密结合特定业务场景，构建私有数据壁垒与深度工作流，才能在巨头环伺中立于不败之地。\n\n第九条消息。BenchSage：自然语言自动生成 Agent 评测。评测基准也有新进展。评估智能体在复杂真实环境中的表现一直是个高昂且耗时难题。最新提出的 BenchSage 框架，能够将简单的自然语言需求，自动转化为包含真实环境配置与自动化验证手段的可执行测试集。这项技术省去了人工搭建测试沙盒的繁琐过程，极大地提升了 Agent 测试的准确性与迭代效率，有助于推动智能体技术的标准化落地。\n\n来看今天的最后一条，第十条。研报预警 AI 编程可能带来更多安全漏洞。最后来看一条关于就业与安全趋势的研报。随着 AI 辅助编程工具的普及，开发人员产出代码的速度提升了数倍，但随之而来的副作用也日益显现。最新的分析预测，二零二七年企业将面临更多的代码安全漏洞。虽然初级程序员的岗位空间受到挤压，但市场上对能够审查 AI 代码、防御网络威胁的安全专家需求正在爆发式增长，程序员的技能重心正在加速转变。\n\n好了，以上就是今天 AI 科技早报的全部内容。纵观今天的新闻，AI 正在加速从技术突破走向安全规范与工程落地。感谢收听，祝您今天顺心，我们明天同一时间再见！"
+  },
+  {
     "date": "2026-12-28",
     "title": "AI早报 12月28日｜英伟达独占全球近一成极紫外光刻",
     "summary": "本期聚焦英伟达对半导体顶层产能的惊人虹吸、芯片出口管制背后的政治角力、谷歌为Gemini设置的密码学安全护栏，以及AI债务保险成本触及历史新高，带您纵览前沿动向。",
