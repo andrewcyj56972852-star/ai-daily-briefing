@@ -9,7 +9,7 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Tue, 29 Dec 2026 04:17:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:49:41 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -26,6 +26,44 @@
       <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
     </image>
     <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 12月30日｜Claude暗扫设备惹议与索尼强制AI训练</title>
+      <guid isPermaLink="false">ai-trend-radar-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 10:49:41 +0800</pubDate>
+      <description><![CDATA[<p>今天是2026年12月30日。Anthropic因桌面端静默扫描系统硬件紧急撤回模块；索尼强推无法退出的AI训练隐私条款；Meta高管争议录音外泄；多款轻量级开源模型与机器人商业布局引爆前沿圈。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[行业动态] Anthropic紧急下线Claude设备扫描模块</strong>：Anthropic撤回Claude桌面端静默收集硬件信息的代码，化解间谍软件指责。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">The Verge AI</a></li>
+<li><strong>[行业动态] 索尼强制使用PlayStation玩家数据训练AI</strong>：索尼更新主机隐私协议，默认使用玩家个人数据训模型且不给退出选项。 — <a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html">Notebookcheck</a></li>
+<li><strong>[大模型] 谷歌年末AI发布周推出Gemini钛金版与新音频模型</strong>：谷歌收官十二月，密集端出新一代前沿旗舰与端侧创意大模型。 — <a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/">Google AI Blog</a></li>
+<li><strong>[行业动态] Meta高管私下言论外泄直言AI全面接管</strong>：内部闭门录音曝光，高管预测未来智能技术将使人类完全脱离体力劳动。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording">The Verge AI</a></li>
+<li><strong>[开源生态] 马林4B开源模型以微小体积逆袭大模型</strong>：仅两点六吉字节的开源小模型逆袭更大规模竞品，推理每秒超百词。 — <a href="https://github.com/simeronAI/marlin">GitHub</a></li>
+<li><strong>[开源生态] 极小语音模型Kanti发布仅需几百千字节</strong>：纯CPU即可运行的极轻量神经语音合成模型上线，极具极客范。 — <a href="https://kantiai.com/">Kanti AI</a></li>
+<li><strong>[行业动态] 何小鹏称人形机器人利润几年内将超越汽车</strong>：造车新势力高调押注具身智能，预言机器人商业化爆发即将到来。 — <a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/">TechCrunch AI</a></li>
+<li><strong>[AI Agent] 语音唤醒三维打印体验被指近乎贾维斯</strong>：用自然语言即可指挥三维建模与实体打印，智能体深度融入物理世界。 — <a href="https://simonwillison.net/2026/Dec/30/jarvis/">Simon Willison</a></li>
+<li><strong>[前沿论文] 一木模型实现高精度实时互动数字人导演</strong>：清华与前沿团队联手提出一木模型，攻克交互式长视频时序连贯难题。 — <a href="https://huggingface.co/papers/2612.45409">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 机构预测二零二七年模型调用更便宜研发更贵</strong>：明年AI推理调用单价将大幅下滑，但前沿算力基础设施门槛急剧攀升。 — <a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/">TechCrunch AI</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>今天是2026年12月30日。Anthropic因桌面端静默扫描系统硬件紧急撤回模块；索尼强推无法退出的AI训练隐私条款；Meta高管争议录音外泄；多款轻量级开源模型与机器人商业布局引爆前沿圈。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[行业动态] Anthropic紧急下线Claude设备扫描模块</strong>：Anthropic撤回Claude桌面端静默收集硬件信息的代码，化解间谍软件指责。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">The Verge AI</a></li>
+<li><strong>[行业动态] 索尼强制使用PlayStation玩家数据训练AI</strong>：索尼更新主机隐私协议，默认使用玩家个人数据训模型且不给退出选项。 — <a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html">Notebookcheck</a></li>
+<li><strong>[大模型] 谷歌年末AI发布周推出Gemini钛金版与新音频模型</strong>：谷歌收官十二月，密集端出新一代前沿旗舰与端侧创意大模型。 — <a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/">Google AI Blog</a></li>
+<li><strong>[行业动态] Meta高管私下言论外泄直言AI全面接管</strong>：内部闭门录音曝光，高管预测未来智能技术将使人类完全脱离体力劳动。 — <a href="https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording">The Verge AI</a></li>
+<li><strong>[开源生态] 马林4B开源模型以微小体积逆袭大模型</strong>：仅两点六吉字节的开源小模型逆袭更大规模竞品，推理每秒超百词。 — <a href="https://github.com/simeronAI/marlin">GitHub</a></li>
+<li><strong>[开源生态] 极小语音模型Kanti发布仅需几百千字节</strong>：纯CPU即可运行的极轻量神经语音合成模型上线，极具极客范。 — <a href="https://kantiai.com/">Kanti AI</a></li>
+<li><strong>[行业动态] 何小鹏称人形机器人利润几年内将超越汽车</strong>：造车新势力高调押注具身智能，预言机器人商业化爆发即将到来。 — <a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/">TechCrunch AI</a></li>
+<li><strong>[AI Agent] 语音唤醒三维打印体验被指近乎贾维斯</strong>：用自然语言即可指挥三维建模与实体打印，智能体深度融入物理世界。 — <a href="https://simonwillison.net/2026/Dec/30/jarvis/">Simon Willison</a></li>
+<li><strong>[前沿论文] 一木模型实现高精度实时互动数字人导演</strong>：清华与前沿团队联手提出一木模型，攻克交互式长视频时序连贯难题。 — <a href="https://huggingface.co/papers/2612.45409">Hugging Face Daily Papers</a></li>
+<li><strong>[行业动态] 机构预测二零二七年模型调用更便宜研发更贵</strong>：明年AI推理调用单价将大幅下滑，但前沿算力基础设施门槛急剧攀升。 — <a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/">TechCrunch AI</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>今天是2026年12月30日。Anthropic因桌面端静默扫描系统硬件紧急撤回模块；索尼强推无法退出的AI训练隐私条款；Meta高管争议录音外泄；多款轻量级开源模型与机器人商业布局引爆前沿圈。</itunes:summary>
+      <itunes:duration>07:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2026-12-30.mp3" length="2734272" type="audio/mpeg" />
+    </item>
     <item>
       <title>AI早报 12月29日｜特朗普放行芯片限制法案</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-29</guid>

@@ -169,7 +169,17 @@
     "https://huggingface.co/papers/2612.41890": "2026-12-29",
     "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": "2026-12-29",
     "https://huggingface.co/papers/2612.40707": "2026-12-29",
-    "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch": "2026-12-29"
+    "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch": "2026-12-29",
+    "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": "2026-12-30",
+    "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html": "2026-12-30",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026": "2026-12-30",
+    "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": "2026-12-30",
+    "https://github.com/simeronAI/marlin": "2026-12-30",
+    "https://kantiai.com": "2026-12-30",
+    "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars": "2026-12-30",
+    "https://simonwillison.net/2026/Dec/30/jarvis": "2026-12-30",
+    "https://huggingface.co/papers/2612.45409": "2026-12-30",
+    "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027": "2026-12-30"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -511,6 +521,26 @@
     "benchsage building executable agent benchmarks from plain language requests": "2026-12-29",
     "benchsage 自然语言自动生成 agent 评测": "2026-12-29",
     "ai s gift to workers in 2027 could be more security holes to patch": "2026-12-29",
-    "研报预警 ai 编程可能带来更多安全漏洞": "2026-12-29"
+    "研报预警 ai 编程可能带来更多安全漏洞": "2026-12-29",
+    "anthropic removes claude feature that silently scanned your devices": "2026-12-30",
+    "anthropic紧急下线claude设备扫描模块": "2026-12-30",
+    "sony updates playstation privacy policy with ai rules users can t opt out of": "2026-12-30",
+    "索尼强制使用playstation玩家数据训练ai": "2026-12-30",
+    "the latest ai news we announced in december 2026": "2026-12-30",
+    "谷歌年末ai发布周推出gemini钛金版与新音频模型": "2026-12-30",
+    "meta s ai chief called humans stupid and predicted a post ai society where humans don t work": "2026-12-30",
+    "meta高管私下言论外泄直言ai全面接管": "2026-12-30",
+    "marlin 4b 2 6 gb model beating mistral 24b and gemma 12b at 115t s": "2026-12-30",
+    "马林4b开源模型以微小体积逆袭大模型": "2026-12-30",
+    "show hn kanti tts 254kb cpu only open source neural tts model": "2026-12-30",
+    "极小语音模型kanti发布仅需几百千字节": "2026-12-30",
+    "xpeng ceo says humanoid robots could become more profitable than its cars": "2026-12-30",
+    "何小鹏称人形机器人利润几年内将超越汽车": "2026-12-30",
+    "jarvis": "2026-12-30",
+    "语音唤醒三维打印体验被指近乎贾维斯": "2026-12-30",
+    "yimu direct your avatar in real time with versatile control": "2026-12-30",
+    "一木模型实现高精度实时互动数字人导演": "2026-12-30",
+    "ai will get cheaper to use and pricier to build in 2027": "2026-12-30",
+    "机构预测二零二七年模型调用更便宜研发更贵": "2026-12-30"
   }
 }
