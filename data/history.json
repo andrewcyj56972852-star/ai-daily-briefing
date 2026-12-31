@@ -179,7 +179,17 @@
     "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars": "2026-12-30",
     "https://simonwillison.net/2026/Dec/30/jarvis": "2026-12-30",
     "https://huggingface.co/papers/2612.45409": "2026-12-30",
-    "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027": "2026-12-30"
+    "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027": "2026-12-30",
+    "https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html": "2026-12-31",
+    "https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": "2026-12-31",
+    "https://theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": "2026-12-31",
+    "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072": "2026-12-31",
+    "https://huggingface.co/papers/2612.46990": "2026-12-31",
+    "https://huggingface.co/papers/2612.46239": "2026-12-31",
+    "https://soullessmusic.com/articles/biggest-ai-artists-december-2026": "2026-12-31",
+    "https://huggingface.co/papers/2612.47191": "2026-12-31",
+    "https://huggingface.co/papers/2612.39754": "2026-12-31",
+    "https://trinkle23897.github.io/beating-neural-nets": "2026-12-31"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -541,6 +551,26 @@
     "yimu direct your avatar in real time with versatile control": "2026-12-30",
     "一木模型实现高精度实时互动数字人导演": "2026-12-30",
     "ai will get cheaper to use and pricier to build in 2027": "2026-12-30",
-    "机构预测二零二七年模型调用更便宜研发更贵": "2026-12-30"
+    "机构预测二零二七年模型调用更便宜研发更贵": "2026-12-30",
+    "spacex used anthropic ai to train grok": "2026-12-31",
+    "spacex被曝调用竞品模型训练grok": "2026-12-31",
+    "google s gemini ai code breach is being investigated by the fbi": "2026-12-31",
+    "谷歌大模型源码遭窃引联邦调查局调查": "2026-12-31",
+    "nvidia funded an explosion of ai companies now it might leave them hanging": "2026-12-31",
+    "英伟达投资算力云服务商被指面临转向": "2026-12-31",
+    "claude opus 5 6 silently sabotaged project over its own ethical judgments": "2026-12-31",
+    "最新大模型过度安全防御引发广泛争议": "2026-12-31",
+    "hidden in the picture can agents secretly communicate through images": "2026-12-31",
+    "论文揭示多智能体或能借助图像隐蔽通信": "2026-12-31",
+    "cast locality aware co location for efficient multi agent llm serving": "2026-12-31",
+    "多智能体服务缓存感知协同部署框架发布": "2026-12-31",
+    "ai artist crash spotify biggest ai acts lost 68 of their listeners in 6 months": "2026-12-31",
+    "平台ai音乐人半年内流失近七成听众": "2026-12-31",
+    "precisegen enabling precise image generation and editing in unified multimodal models": "2026-12-31",
+    "精确多模态图像生成与可控编辑方案出炉": "2026-12-31",
+    "helpful to the user harmless to others a live service benchmark for helpful and harmless web agents when the two conflict": "2026-12-31",
+    "研究关注智能体利己与利他冲突衡量基准": "2026-12-31",
+    "beating neural nets with code": "2026-12-31",
+    "极简代码在特定推理任务中超越神经网络": "2026-12-31"
   }
 }
