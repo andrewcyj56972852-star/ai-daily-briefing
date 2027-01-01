@@ -9,7 +9,7 @@
     <atom:link href="https://andrewcyj56972852-star.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</description>
-    <lastBuildDate>Thu, 31 Dec 2026 02:58:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:52:51 +0000</lastBuildDate>
     <itunes:subtitle>每天 8 分钟，用听的方式掌握全球 AI 最前沿 Top 10</itunes:subtitle>
     <itunes:author>Andrew777</itunes:author>
     <itunes:summary>全自动每日追踪全球 AI 领域最前沿动态（Hacker News、Hugging Face 热门论文、OpenAI/DeepMind/Anthropic 等一手源与顶级科技媒体），英文自动精译并改写为自然流畅的中文口播早报，每天早上准时更新。</itunes:summary>
@@ -26,6 +26,44 @@
       <link>https://andrewcyj56972852-star.github.io/ai-daily-briefing/</link>
     </image>
     <itunes:category text="Technology" />
+    <item>
+      <title>AI早报 01月01日｜OpenAI巨亏与数据中心电网危机</title>
+      <guid isPermaLink="false">ai-trend-radar-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 10:52:51 +0800</pubDate>
+      <description><![CDATA[<p>本期聚焦：OpenAI财报披露单季巨额亏损；超级AI数据中心引发美国多地电网能源争端；Hugging Face推出智能体开放数据连接协议；以及AI在高等数学领域推导出非寻常理论等前沿动态。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[行业动态] OpenAI单季亏损超Anthropic历史总和</strong>：OpenAI最新财报显示其单季度亏损极高，但仍计划推进上市进程。 — <a href="https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/">Hacker News</a></li>
+<li><strong>[算力硬件] AI数据中心电网争夺战白热化</strong>：大型AI数据中心用电量飙升，迫使地方电力公司重塑基础设施。 — <a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids">The Verge AI</a></li>
+<li><strong>[AI Agent] HuggingFace发布Banyan数据协议</strong>：新协议为AI智能体提供跨网络检索与整合开放数据的标准通道。 — <a href="https://huggingface.co/blog/agentic-resource-discovery">Hugging Face Blog</a></li>
+<li><strong>[前沿论文] AI独立推导出异质数学理论</strong>：前沿大模型推导出超越传统人类直觉的新型数学公式与证明结构。 — <a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/">TechCrunch AI</a></li>
+<li><strong>[大模型] ChatGPT桌面端曝光代码上传漏洞</strong>：ChatGPT桌面端在关闭训练选项后依然静默上传用户本地代码。 — <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">Hacker News</a></li>
+<li><strong>[AI Agent] Looped-RSI破解智能体自我进化瓶颈</strong>：循环自我改进机制成功整合多分支智能体的互补优势。 — <a href="https://arxiv.org/abs/2612.47265">arXiv cs.AI</a></li>
+<li><strong>[开源生态] SessionFarmer自动化构建编程评测集</strong>：SessionFarmer可从开发者真实对话日志中提炼代码能力测试集。 — <a href="https://huggingface.co/papers/2611.02440">Hugging Face Daily Papers</a></li>
+<li><strong>[AI Agent] VividWorld实现动态3D探索世界生成</strong>：VividWorld借助智能体协同生成兼具时间与空间一致性的3D场景。 — <a href="https://huggingface.co/papers/2612.46643">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] AI论文审查引发科学伦理争议</strong>：自动化AI打假工具对科学论文的广泛审查引发学界关于真伪判定的讨论。 — <a href="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions">Hacker News</a></li>
+<li><strong>[开源生态] Mac端侧AI推理迈入实用化阶段</strong>：苹果芯片搭配优化框架实现高效本地大模型流畅运行。 — <a href="https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/">Hacker News</a></li>
+</ol>]]></description>
+      <content:encoded><![CDATA[<p>本期聚焦：OpenAI财报披露单季巨额亏损；超级AI数据中心引发美国多地电网能源争端；Hugging Face推出智能体开放数据连接协议；以及AI在高等数学领域推导出非寻常理论等前沿动态。</p>
+<h3>今日 AI 最前沿 Top 10</h3>
+<ol>
+<li><strong>[行业动态] OpenAI单季亏损超Anthropic历史总和</strong>：OpenAI最新财报显示其单季度亏损极高，但仍计划推进上市进程。 — <a href="https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/">Hacker News</a></li>
+<li><strong>[算力硬件] AI数据中心电网争夺战白热化</strong>：大型AI数据中心用电量飙升，迫使地方电力公司重塑基础设施。 — <a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids">The Verge AI</a></li>
+<li><strong>[AI Agent] HuggingFace发布Banyan数据协议</strong>：新协议为AI智能体提供跨网络检索与整合开放数据的标准通道。 — <a href="https://huggingface.co/blog/agentic-resource-discovery">Hugging Face Blog</a></li>
+<li><strong>[前沿论文] AI独立推导出异质数学理论</strong>：前沿大模型推导出超越传统人类直觉的新型数学公式与证明结构。 — <a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/">TechCrunch AI</a></li>
+<li><strong>[大模型] ChatGPT桌面端曝光代码上传漏洞</strong>：ChatGPT桌面端在关闭训练选项后依然静默上传用户本地代码。 — <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">Hacker News</a></li>
+<li><strong>[AI Agent] Looped-RSI破解智能体自我进化瓶颈</strong>：循环自我改进机制成功整合多分支智能体的互补优势。 — <a href="https://arxiv.org/abs/2612.47265">arXiv cs.AI</a></li>
+<li><strong>[开源生态] SessionFarmer自动化构建编程评测集</strong>：SessionFarmer可从开发者真实对话日志中提炼代码能力测试集。 — <a href="https://huggingface.co/papers/2611.02440">Hugging Face Daily Papers</a></li>
+<li><strong>[AI Agent] VividWorld实现动态3D探索世界生成</strong>：VividWorld借助智能体协同生成兼具时间与空间一致性的3D场景。 — <a href="https://huggingface.co/papers/2612.46643">Hugging Face Daily Papers</a></li>
+<li><strong>[前沿论文] AI论文审查引发科学伦理争议</strong>：自动化AI打假工具对科学论文的广泛审查引发学界关于真伪判定的讨论。 — <a href="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions">Hacker News</a></li>
+<li><strong>[开源生态] Mac端侧AI推理迈入实用化阶段</strong>：苹果芯片搭配优化框架实现高效本地大模型流畅运行。 — <a href="https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/">Hacker News</a></li>
+</ol>]]></content:encoded>
+      <itunes:summary>本期聚焦：OpenAI财报披露单季巨额亏损；超级AI数据中心引发美国多地电网能源争端；Hugging Face推出智能体开放数据连接协议；以及AI在高等数学领域推导出非寻常理论等前沿动态。</itunes:summary>
+      <itunes:duration>07:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://andrewcyj56972852-star.github.io/ai-daily-briefing/episodes/2027-01-01.mp3" length="2586528" type="audio/mpeg" />
+    </item>
     <item>
       <title>AI早报 12月31日｜SpaceX借力竞品与联邦调查局介入谷歌</title>
       <guid isPermaLink="false">ai-trend-radar-2026-12-31</guid>
