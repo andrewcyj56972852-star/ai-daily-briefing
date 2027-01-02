@@ -199,7 +199,17 @@
     "https://huggingface.co/papers/2611.02440": "2027-01-01",
     "https://huggingface.co/papers/2612.46643": "2027-01-01",
     "https://science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions": "2027-01-01",
-    "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac": "2027-01-01"
+    "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac": "2027-01-01",
+    "https://theverge.com/policy/1062472/state-tech-ai-laws-2027": "2027-01-02",
+    "https://simonwillison.net/2027/Jan/1/2026-in-llms": "2027-01-02",
+    "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": "2027-01-02",
+    "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": "2027-01-02",
+    "https://news.ycombinator.com/item?id=51147014": "2027-01-02",
+    "https://arxiv.org/abs/2612.49335": "2027-01-02",
+    "https://huggingface.co/papers/2612.39189": "2027-01-02",
+    "https://huggingface.co/papers/2612.51119": "2027-01-02",
+    "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it": "2027-01-02",
+    "https://arxiv.org/abs/2612.49247": "2027-01-02"
   },
   "titles": {
     "gpt 6 3 astra": "2026-12-13",
@@ -601,6 +611,26 @@
     "honest errors or fraud ai audits of scientific papers raise host of questions": "2027-01-01",
     "ai论文审查引发科学伦理争议": "2027-01-01",
     "good enough local inference on mac": "2027-01-01",
-    "mac端侧ai推理迈入实用化阶段": "2027-01-01"
+    "mac端侧ai推理迈入实用化阶段": "2027-01-01",
+    "meet the new tech laws of 2027": "2027-01-02",
+    "多地ai监管新规今日起正式生效": "2027-01-02",
+    "2026 in llms the year of tools in a loop": "2027-01-02",
+    "回顾2026 agent与循环工具链重塑软件工程": "2027-01-02",
+    "anthropic says it unintentionally sent chat and location data to a third party": "2027-01-02",
+    "anthropic承认无意泄露用户聊天与定位数据": "2027-01-02",
+    "plaud says a hacker may have accessed your private recordings and conversations": "2027-01-02",
+    "热门ai录音硬件plaud确认遭受黑客数据泄露": "2027-01-02",
+    "ask hn what tools are you using to avoid ai lock in": "2027-01-02",
+    "开发者热议摆脱单一ai供应商锁定的应对方案": "2027-01-02",
+    "assayer aggressive compilation conservative release for tool using llm agents on edge devices": "2027-01-02",
+    "assayer架构实现边缘设备agent安全高效运行": "2027-01-02",
+    "metaenv learning to build an agent native world": "2027-01-02",
+    "metaenv推出面向agent原生的环境适配范式": "2027-01-02",
+    "it takes two learning from replayed robot failures via proactive and reactive takeovers": "2027-01-02",
+    "roboitt利用双重重放提升机器人失败恢复能力": "2027-01-02",
+    "the ai graveyard a running list of projects and startups that didn t make it": "2027-01-02",
+    "ai项目清算潮 techcrunch发布关停初创清单": "2027-01-02",
+    "an agent native compliance database verifiable records erasure and oversight for ai agents under the eu ai act dora and gdpr": "2027-01-02",
+    "针对严格法规的agent原生合规数据库方案问世": "2027-01-02"
   }
 }
