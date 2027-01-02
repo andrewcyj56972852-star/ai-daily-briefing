@@ -37,6 +37,7 @@ from src.video_assets import (
     load_font,
     pill,
     render_fallback_card,
+    render_intro_toc_card,
     text_width,
     vertical_gradient,
     wrap_text,
@@ -46,7 +47,7 @@ from src.video_script import COLUMN_NAME, SLOGAN, date_labels, spoken_segments
 W, H = 1080, 1920
 FPS = 24
 VIDEO_RATE = os.getenv("VIDEO_TTS_RATE", "+8%")
-INTRO_HOLD_SEC = 1.5
+INTRO_HOLD_SEC = 2.5
 TAIL_PAD_SEC = 0.45
 MAX_DURATION_SEC = 300
 
@@ -596,15 +597,11 @@ def render_video(
             visual = Path(vis["path"]) if vis else render_fallback_card(it, seg_dir / "card.png")
         elif seg["kind"] == "intro":
             base = render_frame_base(
-                date_str, f"TOP {total_items}", 0, total_items, "今日看点", CYAN, labels["dot"],
+                date_str, f"TOP {total_items}", 0, total_items, "今日目录", CYAN, labels["dot"],
                 script.get("cover_headline", "").replace("\n", ""), SLOGAN, f"作者：{PODCAST_AUTHOR}",
                 seg_dir / "base.png",
             )
-            visual = render_fallback_card(
-                {"category": "今日速览", "title_zh": script.get("cover_headline", "").replace("\n", ""),
-                 "title_en": " · ".join(x["title_zh"] for x in script["items"][:3]), "source": f"{labels['cn']} · {PODCAST_AUTHOR}"},
-                seg_dir / "card.png", tag=labels["cn"],
-            )
+            visual = render_intro_toc_card(script["items"], date_str, seg_dir / "card.png")
         else:
             base = render_frame_base(
                 date_str, "END", total_items, total_items, "明天见", INDIGO, f"关注 {PODCAST_AUTHOR}",

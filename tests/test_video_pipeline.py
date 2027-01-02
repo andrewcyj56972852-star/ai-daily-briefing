@@ -211,6 +211,9 @@ class TestVideoAssets(unittest.TestCase):
             card = va.render_fallback_card(script["items"][0], Path(tmp) / "card.png")
             with Image.open(card) as im:
                 self.assertEqual(im.size, (960, 540))
+            toc = va.render_intro_toc_card(script["items"], ep["date"], Path(tmp) / "toc.png")
+            with Image.open(toc) as im:
+                self.assertEqual(im.size, (960, 540))
             p34, p916 = va.render_video_covers(ep, script, Path(tmp))
             self.assertEqual(p34.name, "cover_3x4.png")
             with Image.open(p34) as im:

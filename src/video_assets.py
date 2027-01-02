@@ -463,79 +463,139 @@ def render_fallback_card(
     return out_path
 
 
+def render_intro_toc_card(
+    items: list[dict[str, Any]], date_str: str, out_path: Path, size: tuple[int, int] = (960, 540)
+) -> Path:
+    """开场口播配图卡（960×540）：双栏完整列出今日 01–10 全部 10 条目录，强化第一屏速览与收藏。"""
+    w, h = size
+    labels = date_labels(date_str)
+    img = vertical_gradient(size, (18, 30, 80), (6, 10, 30)).convert("RGBA")
+    add_glow(img, (int(w * 0.85), int(h * 0.15)), 240, CYAN, 55)
+    add_glow(img, (int(w * 0.12), int(h * 0.9)), 200, INDIGO, 50)
+    draw_grid(img, step=48, alpha=16)
+    d = ImageDraw.Draw(img)
+
+    # 顶部标题条
+    b = pill(d, (28, 22), f"今日 Top {len(items)} 目录", load_font(26, True), fill=(*CYAN, 255), color=(6, 12, 32), pad=(18, 7))
+    d.text((b[2] + 18, 28), f"{labels['cn']} · {labels['weekday']}", font=load_font(24, True), fill=(*WHITE, 255))
+    right_txt = f"{COLUMN_NAME}"
+    rf = load_font(22, False)
+    d.text((w - 28 - int(text_width(rf, right_txt)), 30), right_txt, font=rf, fill=(*SOFT, 255))
+
+    # 双栏 5×2 目录（左 01–05，右 06–10）
+    rows = items[:10]
+    col_w = (w - 28 * 2 - 18) // 2
+    row_h = 74
+    gap = 12
+    start_y = 84
+    num_font = load_font(22, True)
+    for idx, it in enumerate(rows):
+        col = 0 if idx < 5 else 1
+        row = idx if idx < 5 else idx - 5
+        rx = 28 + col * (col_w + 18)
+        ry = start_y + row * (row_h + gap)
+        color = category_color(it.get("category", ""))
+        d.rounded_rectangle((rx, ry, rx + col_w, ry + row_h), radius=16, fill=(*CARD, 235), outline=(*color, 210), width=2)
+        d.rounded_rectangle((rx + 10, ry + 16, rx + 54, ry + row_h - 16), radius=10, fill=(*color, 255))
+        num = f"{int(it.get('rank', idx + 1)):02d}"
+        d.text((rx + 32, ry + row_h // 2), num, font=num_font, fill=(6, 12, 32), anchor="mm")
+        title_txt = str(it.get("title_zh") or "").strip()
+        tf, lines = fit_text(title_txt, col_w - 76, 2, 24, 18, bold=True)
+        line_h = int(tf.size * 1.2)
+        ty = ry + (row_h - line_h * len(lines)) // 2
+        for ln in lines:
+            d.text((rx + 64, ty), ln, font=tf, fill=(*WHITE, 255))
+            ty += line_h
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.convert("RGB").save(out_path)
+    return out_path
+
+
 # ---------------------------------------------------------------------------
 # 固定栏目封面：3:4（1080×1440）与 9:16（1080×1920）
 # ---------------------------------------------------------------------------
 
 
 def _draw_cover_content(img: Image.Image, episode: dict[str, Any], script: dict[str, Any], y0: int) -> None:
-    """在 [y0, y0+1440] 区域内绘制封面核心内容（3:4 封面与 9:16 封面中央安全区共用）。"""
+    """在 [y0, y0+1420] 区域内绘制封面与视频第一页核心内容：顶部主题 + 完整 01–10 全部 10 条速览目录。"""
     d = ImageDraw.Draw(img)
     labels = date_labels(episode["date"])
     W = img.width
-    pad = 72
+    pad = 52
 
-    # 品牌头
-    brand_font = load_font(40, True)
-    draw_radar_icon(d, pad, y0 + 64, 60)
-    d.text((pad + 80, y0 + 70), f"{COLUMN_NAME} · {PODCAST_AUTHOR}", font=brand_font, fill=WHITE)
+    # 顶栏：左侧栏目标识 + 右侧醒目日期胶囊（紧凑单行，为 10 条完整目录腾出充足版面）
+    draw_radar_icon(d, pad, y0 + 28, 52)
+    d.text((pad + 68, y0 + 36), f"{COLUMN_NAME} · {PODCAST_AUTHOR}", font=load_font(32, True), fill=WHITE)
+    date_font = load_font(34, True)
+    dbox = pill(d, (W - pad, y0 + 24), labels["cn"], date_font, fill=CYAN, color=(6, 12, 32), pad=(22, 8), anchor_right=True)
+    sub_date = f"{labels['dot']} · {labels['weekday']}"
+    sd_font = load_font(24, False)
+    d.text((dbox[0] - 16 - int(text_width(sd_font, sub_date)), y0 + 40), sub_date, font=sd_font, fill=SOFT)
 
-    # 日期徽章
-    big_date = load_font(76, True)
-    box = pill(d, (pad, y0 + 168), labels["cn"], big_date, fill=CYAN, color=(6, 12, 32), pad=(34, 12))
-    small = load_font(38, True)
-    d.text((box[2] + 28, y0 + 178), labels["dot"], font=small, fill=WHITE)
-    d.text((box[2] + 28, y0 + 228), f"{labels['weekday']} · 今日 Top 10", font=load_font(30, False), fill=SOFT)
+    # Slogan 导语条
+    sy = y0 + 104
+    d.rectangle((pad, sy + 5, pad + 8, sy + 41), fill=INDIGO)
+    d.text((pad + 22, sy), SLOGAN, font=load_font(34, True), fill=(186, 230, 253))
 
-    # Slogan
-    slogan_font = load_font(46, True)
-    sy = y0 + 330
-    d.rectangle((pad, sy + 6, pad + 10, sy + 54), fill=INDIGO)
-    d.text((pad + 28, sy), SLOGAN, font=slogan_font, fill=(186, 230, 253))
-
-    # 主标题（大字，高对比度，自动缩放到 3 行内）
-    headline = str(script.get("cover_headline") or episode.get("title") or "").strip()
-    font, lines = fit_text(headline, W - pad * 2 - 20, 3, 116, 72)
-    hy = y0 + 440
-    line_h = int(font.size * 1.22)
-    block_h = line_h * len(lines) + 40
+    # 主标题卡片（高对比度 2 行精炼大字，y0+160 .. y0+326）
+    headline = str(script.get("cover_headline") or episode.get("title") or "").replace("\n", " ").strip()
+    hfont, hlines = fit_text(headline, W - pad * 2 - 48, 2, 64, 42, bold=True)
+    hy = y0 + 162
+    line_h = int(hfont.size * 1.18)
+    panel_h = max(136, line_h * len(hlines) + 38)
     panel = Image.new("RGBA", img.size, (0, 0, 0, 0))
     pd = ImageDraw.Draw(panel)
-    pd.rounded_rectangle((pad - 24, hy - 24, W - pad + 24, hy + block_h), radius=36, fill=(30, 64, 175, 70), outline=(*CYAN, 150), width=3)
+    pd.rounded_rectangle(
+        (pad, hy, W - pad, hy + panel_h), radius=28, fill=(30, 64, 175, 78), outline=(*CYAN, 155), width=3
+    )
     _merge(img, panel)
     d = ImageDraw.Draw(img)
-    for i, line in enumerate(lines):
-        ly = hy + i * line_h
-        d.text((pad + 4, ly + 5), line, font=font, fill=(2, 6, 23))
-        d.text((pad, ly), line, font=font, fill=WHITE if i % 2 == 0 else (103, 232, 249))
+    cy_mid = hy + panel_h // 2
+    for i, line in enumerate(hlines):
+        ly = cy_mid + int((i - (len(hlines) - 1) / 2) * line_h)
+        d.text((pad + 26 + 2, ly + 3), line, font=hfont, fill=(2, 6, 23), anchor="lm")
+        d.text((pad + 26, ly), line, font=hfont, fill=WHITE if i % 2 == 0 else (103, 232, 249), anchor="lm")
 
-    # 今日前 3 条要点胶囊
-    cap_font = load_font(40, True)
-    num_font = load_font(40, True)
-    items = script.get("items", [])[:3]
-    cap_h = 104
-    caps_total = len(items) * cap_h + max(0, len(items) - 1) * 24
-    top_free, bottom_free = hy + block_h + 40, y0 + 1440 - 130
-    cy = int(top_free + max(0, (bottom_free - top_free - caps_total) / 2))
-    for it in items:
+    # 今日 01–10 全部 10 条完整速览目录（每行清晰独立编号胶囊，文字右界严格避开抖音右侧图标区）
+    items = script.get("items", [])[:10]
+    list_top = hy + panel_h + 22
+    foot_y = y0 + 1368
+    avail_h = max(400, foot_y - 24 - list_top)
+    n_items = max(1, len(items))
+    gap = 12 if n_items >= 9 else 18
+    row_h = min(92, max(64, (avail_h - gap * (n_items - 1)) // n_items))
+    total_list_h = row_h * n_items + gap * (n_items - 1)
+    cy = list_top + max(0, (avail_h - total_list_h) // 2)
+
+    badge_w = 60
+    badge_h = max(44, row_h - 24)
+    num_font = load_font(30 if row_h >= 78 else 26, True)
+    # 卡片左右对称（pad=52 → 1028），文字宽度限定在 764px 内（右沿约 x=902 < 915），兼顾微信视频号对称美感与抖音右侧按钮安全区
+    max_title_w = min(W - pad * 2 - badge_w - 46, 764)
+
+    for idx, it in enumerate(items):
         color = category_color(it.get("category", ""))
-        d.rounded_rectangle((pad, cy, W - pad, cy + cap_h), radius=cap_h // 2, fill=CARD, outline=color, width=3)
-        d.ellipse((pad + 14, cy + 14, pad + 14 + cap_h - 28, cy + cap_h - 14), fill=color)
-        num = f"{int(it.get('rank', 0)):02d}"
-        nx = pad + 14 + (cap_h - 28 - text_width(num_font, num)) / 2
-        d.text((nx, cy + 24), num, font=num_font, fill=(6, 12, 32))
-        text = wrap_text(it.get("title_zh", ""), cap_font, W - pad * 2 - cap_h - 40, 1)[0]
-        d.text((pad + cap_h + 8, cy + 26), text, font=cap_font, fill=WHITE)
-        cy += cap_h + 24
+        d.rounded_rectangle((pad, cy, W - pad, cy + row_h), radius=20, fill=CARD, outline=color, width=2)
+        bx0 = pad + 14
+        by0 = cy + (row_h - badge_h) // 2
+        d.rounded_rectangle((bx0, by0, bx0 + badge_w, by0 + badge_h), radius=14, fill=color)
+        num = f"{int(it.get('rank', idx + 1)):02d}"
+        d.text((bx0 + badge_w // 2, cy + row_h // 2), num, font=num_font, fill=(6, 12, 32), anchor="mm")
+
+        title_raw = str(it.get("title_zh") or "").strip()
+        start_sz = 34 if row_h >= 78 else 30
+        tfont, tlines = fit_text(title_raw, max_title_w, 1, start_sz, 24, bold=True)
+        d.text((bx0 + badge_w + 18, cy + row_h // 2), tlines[0], font=tfont, fill=WHITE, anchor="lm")
+        cy += row_h + gap
 
     # 底部装饰条
-    foot = load_font(34, False)
-    fy = y0 + 1440 - 96
-    msg = "每日更新 · 竖屏精讲"
+    foot = load_font(30, False)
+    msg = f"今日 {len(items)} 条一屏速览 · 每日早间更新"
     tw = text_width(foot, msg)
-    d.line((pad, fy + 22, (W - tw) / 2 - 24, fy + 22), fill=(*CYAN,), width=2)
-    d.line(((W + tw) / 2 + 24, fy + 22, W - pad, fy + 22), fill=(*CYAN,), width=2)
-    d.text(((W - tw) / 2, fy), msg, font=foot, fill=SOFT)
+    d.line((pad, foot_y + 18, (W - tw) / 2 - 20, foot_y + 18), fill=(*CYAN,), width=2)
+    d.line(((W + tw) / 2 + 20, foot_y + 18, W - pad, foot_y + 18), fill=(*CYAN,), width=2)
+    d.text(((W - tw) / 2, foot_y), msg, font=foot, fill=SOFT)
 
 
 def _cover_background(size: tuple[int, int]) -> Image.Image:
@@ -559,13 +619,13 @@ def render_cover_3x4(episode: dict[str, Any], script: dict[str, Any], out_path: 
 def render_cover_9x16(episode: dict[str, Any], script: dict[str, Any], out_path: Path) -> Path:
     img = _cover_background((1080, 1920))
     d = ImageDraw.Draw(img)
-    # 顶部/底部装饰带（安全区外仅放装饰，不放核心文字）
+    # 顶部/底部装饰带（安全区外仅放装饰，不放核心文字；核心内容严格落在 y=150..1570，兼顾视频号与抖音上下安全区）
     d.rectangle((0, 0, 1080, 10), fill=CYAN)
     d.rectangle((0, 1910, 1080, 1920), fill=INDIGO)
     for i in range(12):
         x = 72 + i * 82
         d.rounded_rectangle((x, 1760, x + 56, 1768), radius=4, fill=(*CYAN,) if i < 10 else (51, 65, 85))
-    _draw_cover_content(img, episode, script, 240)
+    _draw_cover_content(img, episode, script, 150)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.convert("RGB").save(out_path, optimize=True)
     return out_path
